@@ -1,0 +1,29 @@
+# Environment variables (NEVER commit .env to GitHub)
+.env
+.env.local
+.env.*
+!.env.example
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+
+# Local SQLite database files
+*.db
+*.sqlite
+*.sqlite3
+
+# PySpark / Spark temporary files
+spark-warehouse/
+metastore_db/
+derby.log
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

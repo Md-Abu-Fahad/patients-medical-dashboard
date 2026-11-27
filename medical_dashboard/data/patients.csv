@@ -1,0 +1,1001 @@
+patient_id,age,gender,blood_group,height_cm,weight_kg,bmi,blood_pressure_systolic,blood_pressure_diastolic,heart_rate,temperature,glucose_level,cholesterol,smoking_status,diabetes,hypertension,medical_condition,medication,admission_type,hospital,city,admission_date,discharge_date,length_of_stay,insurance_type
+PAT-0001,26,Female,B+,148.5,44.9,20.4,117,79,70,37.1,101,125,Current,No,No,Routine Checkup,Multivitamin,Outpatient,Garden City Medical,Bengaluru,2025-07-13,2025-07-13,0,Government
+PAT-0002,65,Female,A+,159.1,79.1,31.2,107,71,80,36.9,89.3,173.8,Never,No,No,Migraine,Sumatriptan,Outpatient,Civic Medical Hub,Pune,2025-06-07,2025-06-07,0,Self-Pay
+PAT-0003,47,Male,O+,163.4,78.2,29.3,113,62,80,36.8,89.8,177.8,Never,No,No,Arthritis,Naproxen,Outpatient,Southview Hospital,Bengaluru,2025-11-04,2025-11-04,0,Employer
+PAT-0004,58,Female,A+,158.9,56.5,22.4,95,78,76,36.7,77.7,163,Never,No,No,Asthma,Albuterol Inhaler,Emergency,Metro Lifeline Institute,Delhi,2025-10-17,2025-10-23,6,Private
+PAT-0005,67,Male,O+,170.1,79.8,27.6,135,73,72,37.3,113.1,222.5,Never,No,No,Routine Checkup,Multivitamin,Outpatient,Metro Lifeline Institute,Delhi,2025-06-08,2025-06-08,0,Employer
+PAT-0006,34,Male,O+,172.4,63.7,21.4,112,70,83,36.7,85.2,125,Never,No,No,Routine Checkup,Multivitamin,Urgent,Pearl Valley Medical,Hyderabad,2025-10-24,2025-10-28,4,Self-Pay
+PAT-0007,66,Female,AB+,157.9,47.3,19,128,80,75,37.6,73.3,194.7,Current,No,No,Coronary Artery Disease,Atorvastatin,Urgent,Riverfront Medical,Kolkata,2025-08-07,2025-08-10,3,Government
+PAT-0008,59,Female,A+,159.3,74.7,29.4,132,99,70,37,105.4,175.4,Never,No,Yes,Hypertension,Amlodipine,Urgent,Sunrise Clinic,Chennai,2025-03-13,2025-03-18,5,Government
+PAT-0009,24,Male,A+,169.2,85.4,29.8,110,81,95,36.9,88.8,201.7,Never,No,No,Thyroid Disorder,Levothyroxine,Outpatient,Westside Medical Center,Mumbai,2025-07-25,2025-07-25,0,Government
+PAT-0010,81,Female,B+,156.6,55.5,22.6,146,90,86,36.1,158,176.5,Never,Yes,Yes,Hypertension,Amlodipine,Outpatient,Prime Care Hospital,Ahmedabad,2025-11-10,2025-11-10,0,Employer
+PAT-0011,40,Female,B+,150.6,50.5,22.3,120,73,70,36.7,91.7,162.9,Former,No,No,Asthma,Albuterol Inhaler,Elective,Sunrise Clinic,Chennai,2025-09-10,2025-09-12,2,Self-Pay
+PAT-0012,71,Male,O+,175,76,24.8,106,60,73,36.4,91.8,223.9,Never,No,No,Routine Checkup,Multivitamin,Outpatient,City Care Hospital,Mumbai,2025-11-02,2025-11-02,0,Government
+PAT-0013,57,Male,O+,173.2,71.4,23.8,130,80,74,36.5,83,204.7,Current,No,Yes,Coronary Artery Disease,Atorvastatin,Outpatient,City Care Hospital,Mumbai,2025-03-29,2025-03-29,0,Private
+PAT-0014,74,Female,AB+,155.1,58.8,24.4,140,107,68,36.8,106.5,224.9,Former,No,Yes,Migraine,Sumatriptan,Outpatient,Northstar Clinic,Delhi,2025-08-29,2025-08-29,0,Private
+PAT-0015,26,Male,O-,173.7,110,36.5,144,93,70,36.4,98.8,203.5,Former,No,Yes,Hypertension,Amlodipine,Elective,Sabarmati Health Center,Ahmedabad,2025-08-15,2025-08-19,4,Employer
+PAT-0016,52,Female,AB+,163.8,69.8,26,162,90,75,37.2,103.1,194.1,Never,No,Yes,Thyroid Disorder,Levothyroxine,Elective,Westside Medical Center,Mumbai,2025-07-07,2025-07-11,4,Employer
+PAT-0017,23,Male,B+,164.9,53.9,19.8,125,83,64,36.4,100,156,Former,No,No,Coronary Artery Disease,Atorvastatin,Outpatient,Riverfront Medical,Kolkata,2025-01-23,2025-01-23,0,Self-Pay
+PAT-0018,22,Female,A+,165,81,29.8,118,86,76,37.1,95.6,197.5,Current,No,No,Asthma,Albuterol Inhaler,Outpatient,Westgate Medical,Ahmedabad,2025-05-17,2025-05-17,0,Private
+PAT-0019,57,Male,O+,168.8,85.3,29.9,105,75,83,36.5,89.6,151.5,Never,No,No,Arthritis,Naproxen,Elective,Sabarmati Health Center,Ahmedabad,2025-08-24,2025-08-30,6,Private
+PAT-0020,24,Female,A+,164.4,70.3,26,109,75,112,37.4,124,204.8,Former,No,No,Migraine,Sumatriptan,Outpatient,Sahyadri Care Clinic,Pune,2025-05-07,2025-05-07,0,Government
+PAT-0021,41,Female,O+,155.4,56.3,23.3,121,71,73,36.9,82.3,154.3,Never,No,No,Coronary Artery Disease,Atorvastatin,Outpatient,Prime Care Hospital,Ahmedabad,2025-07-05,2025-07-05,0,Self-Pay
+PAT-0022,44,Male,O+,172.6,79.3,26.6,133,86,60,36.9,110.3,164.1,Former,No,No,Arthritis,Naproxen,Outpatient,TechPark Health Center,Bengaluru,2025-11-25,2025-11-25,0,Employer
+PAT-0023,27,Female,A+,157.4,52.9,21.4,123,69,69,37.5,92,125,Former,No,No,Migraine,Sumatriptan,Outpatient,Northstar Clinic,Delhi,2025-08-15,2025-08-15,0,Private
+PAT-0024,27,Female,A+,164.7,56.8,20.9,123,70,82,36.5,111.1,188.6,Current,No,No,Routine Checkup,Multivitamin,Elective,Eastern General Hospital,Kolkata,2025-08-07,2025-08-14,7,Employer
+PAT-0025,34,Female,O-,163.9,87.5,32.6,111,70,81,36.8,82.7,185.7,Never,No,No,Arthritis,Naproxen,Outpatient,Central Health Hub,Hyderabad,2025-01-16,2025-01-16,0,Employer
+PAT-0026,76,Male,O+,168.6,60.8,21.4,117,66,87,36.7,115.6,194,Current,No,No,Arthritis,Naproxen,Emergency,Westside Medical Center,Mumbai,2025-11-04,2025-11-08,4,Private
+PAT-0027,39,Male,O+,183.7,65,19.3,118,80,77,36.8,168.4,151.7,Never,Yes,No,Routine Checkup,Multivitamin,Emergency,Harbor Health Clinic,Mumbai,2025-03-24,2025-03-27,3,Self-Pay
+PAT-0028,85,Female,B+,151.1,60.9,26.7,139,90,80,36.9,104.6,256.6,Never,No,Yes,Hypertension,Amlodipine,Urgent,Prime Care Hospital,Ahmedabad,2025-05-12,2025-05-14,2,Private
+PAT-0029,16,Female,A+,152.6,78.2,33.6,122,64,95,36.9,85.5,162.9,Never,No,No,Asthma,Albuterol Inhaler,Urgent,TechPark Health Center,Bengaluru,2025-08-16,2025-08-21,5,Private
+PAT-0030,55,Female,A+,163.9,60,22.3,113,77,54,36.8,179.4,186.3,Never,Yes,No,Type 2 Diabetes,Metformin,Emergency,Sabarmati Health Center,Ahmedabad,2025-06-17,2025-06-22,5,Government
+PAT-0031,23,Male,O+,169,72,25.2,139,88,67,36.9,93.6,149.9,Never,No,Yes,Hypertension,Amlodipine,Outpatient,Sunrise Clinic,Chennai,2025-05-31,2025-05-31,0,Employer
+PAT-0032,31,Male,O+,175.8,94.4,30.5,108,75,56,37.5,98.3,212.1,Current,No,No,Asthma,Albuterol Inhaler,Urgent,Westgate Medical,Ahmedabad,2025-10-23,2025-10-25,2,Government
+PAT-0033,36,Male,O+,174.1,70.9,23.4,130,72,65,36.7,95.4,219.1,Never,No,No,Migraine,Sumatriptan,Outpatient,Eastern General Hospital,Kolkata,2025-05-24,2025-05-24,0,Government
+PAT-0034,56,Male,A+,182.1,108.4,32.7,132,74,91,36.8,98.5,246.3,Current,No,No,Coronary Artery Disease,Atorvastatin,Urgent,Western Heights Hospital,Pune,2025-07-30,2025-08-03,4,Private
+PAT-0035,32,Male,A+,169.2,64,22.4,156,96,75,37.4,105.7,156.1,Current,No,Yes,Hypertension,Amlodipine,Elective,Coastal General Hospital,Chennai,2025-12-24,2025-12-26,2,Government
+PAT-0036,72,Female,A+,158.9,71.5,28.3,147,99,82,36.8,156.3,240.1,Never,Yes,Yes,Hypertension,Amlodipine,Emergency,Marina Medical Center,Chennai,2025-09-21,2025-10-03,12,Self-Pay
+PAT-0037,52,Male,O+,168.3,72.5,25.6,121,81,62,36.2,92.7,171,Former,No,No,Routine Checkup,Multivitamin,Outpatient,Eastern General Hospital,Kolkata,2025-03-11,2025-03-11,0,Private
+PAT-0038,49,Male,O+,173.9,65.6,21.7,120,74,75,36.3,112.3,143.3,Never,No,No,Thyroid Disorder,Levothyroxine,Emergency,Southview Hospital,Bengaluru,2025-03-09,2025-03-13,4,Government
+PAT-0039,59,Male,AB+,191,80.9,22.2,133,81,91,36.7,87.5,197.3,Never,No,No,Routine Checkup,Multivitamin,Elective,Western Heights Hospital,Pune,2025-07-15,2025-07-16,1,Self-Pay
+PAT-0040,35,Female,O+,148.3,55.3,25.1,110,67,54,37,88,130.8,Never,No,No,Coronary Artery Disease,Atorvastatin,Outpatient,Westgate Medical,Ahmedabad,2025-03-21,2025-03-21,0,Employer
+PAT-0041,45,Female,AB+,155.1,52.6,21.9,105,81,69,36.4,94.7,212,Never,No,No,Asthma,Albuterol Inhaler,Elective,Riverfront Medical,Kolkata,2025-07-25,2025-07-26,1,Private
+PAT-0042,58,Male,A+,175.2,63.7,20.8,111,77,77,36.9,108.6,190.3,Current,No,No,Arthritis,Naproxen,Elective,Marina Medical Center,Chennai,2025-04-25,2025-04-28,3,Self-Pay
+PAT-0043,44,Female,O+,167.7,89.3,31.8,121,82,73,36.6,97.7,202.9,Never,No,No,Asthma,Albuterol Inhaler,Elective,Capital General Hospital,Delhi,2025-10-11,2025-10-15,4,Private
+PAT-0044,59,Female,B+,166.8,101.9,36.6,142,84,74,36.7,140.1,270,Former,Yes,Yes,Type 2 Diabetes,Metformin,Outpatient,Capital General Hospital,Delhi,2025-09-23,2025-09-23,0,Private
+PAT-0045,32,Male,A+,178.2,55.3,17.4,173,101,64,37.2,90.4,219.6,Current,No,Yes,Arthritis,Naproxen,Urgent,Deccan Care Hospital,Hyderabad,2025-03-09,2025-03-14,5,Private
+PAT-0046,38,Female,O+,159.1,52.1,20.6,110,85,82,37.2,93.8,153.6,Never,No,No,Migraine,Sumatriptan,Outpatient,Civic Medical Hub,Pune,2025-06-07,2025-06-07,0,Government
+PAT-0047,63,Female,A+,149.2,71.6,32.2,124,70,87,37,95,197.8,Current,No,No,Arthritis,Naproxen,Outpatient,Deccan Care Hospital,Hyderabad,2025-02-08,2025-02-08,0,Private
+PAT-0048,45,Male,O+,186.7,68.9,19.8,110,84,87,36.8,85.9,177.4,Former,No,No,Arthritis,Naproxen,Emergency,Sahyadri Care Clinic,Pune,2025-01-17,2025-01-22,5,Self-Pay
+PAT-0049,34,Male,O+,178.7,86.1,27,133,65,83,36.8,93.8,168.9,Never,No,No,Routine Checkup,Multivitamin,Urgent,Westgate Medical,Ahmedabad,2025-11-22,2025-11-26,4,Private
+PAT-0050,52,Female,O+,173.8,76.8,25.4,161,91,70,36.6,78.1,186.2,Never,No,Yes,Routine Checkup,Multivitamin,Urgent,TechPark Health Center,Bengaluru,2025-11-16,2025-11-21,5,Private
+PAT-0051,32,Female,A-,173.4,85.3,28.4,138,76,96,37.1,86.3,192,Current,No,No,Coronary Artery Disease,Atorvastatin,Emergency,Sabarmati Health Center,Ahmedabad,2025-04-20,2025-04-30,10,Private
+PAT-0052,36,Female,O+,165,70.6,25.9,114,83,78,36.6,88.5,145.3,Current,No,No,Asthma,Albuterol Inhaler,Outpatient,Sahyadri Care Clinic,Pune,2025-06-15,2025-06-15,0,Private
+PAT-0053,22,Female,O+,167.3,95.9,34.3,117,68,74,36.6,83.4,146.7,Never,No,No,Coronary Artery Disease,Atorvastatin,Emergency,Capital General Hospital,Delhi,2025-03-26,2025-03-28,2,Government
+PAT-0054,33,Male,B+,182.6,98.3,29.5,111,84,81,36.5,89.5,216.6,Current,No,No,Arthritis,Naproxen,Outpatient,Heritage Care Center,Kolkata,2025-07-31,2025-07-31,0,Self-Pay
+PAT-0055,59,Female,O-,150.7,47.2,20.8,132,81,84,36.5,109.6,178.4,Never,No,No,Migraine,Sumatriptan,Urgent,Metro Lifeline Institute,Delhi,2025-10-17,2025-10-18,1,Private
+PAT-0056,27,Female,O+,145.2,51.9,24.6,110,73,89,37,108,140.6,Never,No,No,Asthma,Albuterol Inhaler,Outpatient,TechPark Health Center,Bengaluru,2025-04-11,2025-04-11,0,Self-Pay
+PAT-0057,54,Female,O+,158.5,56.7,22.6,141,95,84,37.4,103.5,176.7,Current,No,Yes,Migraine,Sumatriptan,Outpatient,Western Heights Hospital,Pune,2025-11-12,2025-11-12,0,Private
+PAT-0058,14,Female,O+,155.5,47,19.4,131,75,81,36.8,104.2,178.4,Never,No,No,Routine Checkup,Multivitamin,Emergency,Capital General Hospital,Delhi,2025-04-02,2025-04-04,2,Government
+PAT-0059,85,Female,AB+,159.3,70.9,27.9,95,72,74,37,179.1,182.5,Former,Yes,No,Type 2 Diabetes,Metformin,Elective,Western Heights Hospital,Pune,2025-03-17,2025-03-18,1,Private
+PAT-0060,55,Male,O+,171.2,70.8,24.2,136,76,57,36.3,84.1,171,Never,No,No,Asthma,Albuterol Inhaler,Outpatient,Deccan Care Hospital,Hyderabad,2025-06-10,2025-06-10,0,Private
+PAT-0061,80,Male,O+,181.5,92.6,28.1,126,69,83,36.8,110.3,180.8,Never,No,No,Arthritis,Naproxen,Outpatient,Sahyadri Care Clinic,Pune,2025-04-09,2025-04-09,0,Private
+PAT-0062,38,Male,O+,174.3,99.4,32.7,111,82,59,36.7,95.5,191.9,Never,No,No,Coronary Artery Disease,Atorvastatin,Outpatient,Garden City Medical,Bengaluru,2025-12-24,2025-12-24,0,Private
+PAT-0063,57,Female,A+,167.3,76.9,27.5,107,82,86,36.5,81.6,223.1,Current,No,No,Coronary Artery Disease,Atorvastatin,Outpatient,Capital General Hospital,Delhi,2025-10-10,2025-10-10,0,Private
+PAT-0064,14,Female,A-,159.6,66.2,26,132,99,58,37.4,102.2,205.4,Never,No,Yes,Arthritis,Naproxen,Emergency,Central Health Hub,Hyderabad,2025-07-23,2025-07-27,4,Government
+PAT-0065,46,Male,B+,170.6,52.9,18.2,116,88,92,36.6,90.1,200.2,Current,No,No,Routine Checkup,Multivitamin,Urgent,Deccan Care Hospital,Hyderabad,2025-01-08,2025-01-13,5,Employer
+PAT-0066,41,Male,B+,171,73.8,25.2,138,81,68,37.2,157.9,155.3,Current,Yes,No,Arthritis,Naproxen,Outpatient,Metro Lifeline Institute,Delhi,2025-09-06,2025-09-06,0,Private
+PAT-0067,48,Male,B+,187.5,82.6,23.5,119,79,85,36.6,87.3,167.6,Never,No,No,Thyroid Disorder,Levothyroxine,Elective,Western Heights Hospital,Pune,2025-01-27,2025-01-31,4,Employer
+PAT-0068,29,Female,AB+,167.2,77.4,27.7,113,80,80,37,96.2,163.9,Never,No,No,Migraine,Sumatriptan,Outpatient,Westgate Medical,Ahmedabad,2025-01-22,2025-01-22,0,Private
+PAT-0069,45,Male,AB+,168.9,82.4,28.9,171,95,72,37.4,104.4,253.7,Never,No,Yes,Asthma,Albuterol Inhaler,Emergency,Sabarmati Health Center,Ahmedabad,2025-03-25,2025-03-27,2,Self-Pay
+PAT-0070,57,Other,O+,157.2,67.4,27.3,138,68,70,36.7,102.3,220.5,Current,No,No,Routine Checkup,Multivitamin,Outpatient,Garden City Medical,Bengaluru,2025-08-24,2025-08-24,0,Employer
+PAT-0071,31,Male,O+,170.1,75.8,26.2,101,80,71,36.5,92.9,255.4,Current,No,No,Thyroid Disorder,Levothyroxine,Elective,Sunrise Clinic,Chennai,2025-07-17,2025-07-19,2,Employer
+PAT-0072,37,Female,O-,165.6,43.9,16,124,67,72,36.9,90.3,182.2,Never,No,No,Migraine,Sumatriptan,Outpatient,Civic Medical Hub,Pune,2025-09-11,2025-09-11,0,Private
+PAT-0073,30,Female,B+,150.8,57.6,25.3,113,66,63,37,96.1,192.3,Never,No,No,Arthritis,Naproxen,Outpatient,Riverfront Medical,Kolkata,2025-05-15,2025-05-15,0,Government
+PAT-0074,42,Female,O+,155.3,52.7,21.9,114,75,81,36.6,116.2,210.9,Never,No,No,Asthma,Albuterol Inhaler,Outpatient,Westside Medical Center,Mumbai,2025-06-02,2025-06-02,0,Private
+PAT-0075,54,Female,AB+,167.2,62.5,22.4,105,70,71,36.7,93.2,183.9,Current,No,No,Coronary Artery Disease,Atorvastatin,Elective,City Care Hospital,Mumbai,2025-01-20,2025-01-25,5,Self-Pay
+PAT-0076,77,Female,A+,156,56.3,23.1,121,75,82,36.9,193.3,228.6,Current,Yes,No,Type 2 Diabetes,Metformin,Elective,Sahyadri Care Clinic,Pune,2025-12-24,2025-12-28,4,Private
+PAT-0077,40,Male,AB+,175.9,112.2,36.3,113,67,57,37.3,88.8,150.7,Current,No,No,Migraine,Sumatriptan,Outpatient,Metro Lifeline Institute,Delhi,2025-12-26,2025-12-26,0,Private
+PAT-0078,60,Male,A+,172.4,63.6,21.4,119,74,77,37,103.8,211.1,Current,No,No,Migraine,Sumatriptan,Outpatient,Marina Medical Center,Chennai,2025-10-20,2025-10-20,0,Self-Pay
+PAT-0079,18,Female,A+,152.6,65.7,28.2,146,99,80,37,90.5,130.1,Former,No,Yes,Hypertension,Amlodipine,Urgent,City Care Hospital,Mumbai,2025-08-29,2025-08-30,1,Employer
+PAT-0080,33,Female,O+,161.4,61.9,23.8,122,64,84,36.8,96,180.1,Never,No,No,Routine Checkup,Multivitamin,Elective,Garden City Medical,Bengaluru,2025-09-15,2025-09-19,4,Private
+PAT-0081,52,Female,B+,164.7,73.6,27.1,133,79,86,37.2,99.7,178,Never,No,No,Asthma,Albuterol Inhaler,Outpatient,Coastal General Hospital,Chennai,2025-05-05,2025-05-05,0,Self-Pay
+PAT-0082,71,Female,O-,154.2,68.8,28.9,130,89,74,37.1,91.5,176.1,Current,No,Yes,Thyroid Disorder,Levothyroxine,Outpatient,Eastern General Hospital,Kolkata,2025-05-10,2025-05-10,0,Self-Pay
+PAT-0083,67,Other,O+,170.4,69.7,24,110,73,83,36.6,102.9,175.7,Former,No,No,Routine Checkup,Multivitamin,Outpatient,Northstar Clinic,Delhi,2025-12-12,2025-12-12,0,Employer
+PAT-0084,21,Female,A+,151.8,65.3,28.3,117,77,54,36.9,99.6,154.4,Never,No,No,Coronary Artery Disease,Atorvastatin,Urgent,Riverfront Medical,Kolkata,2025-02-06,2025-02-09,3,Private
+PAT-0085,66,Female,O+,153.1,67.2,28.7,131,81,80,37,101,155.3,Never,No,No,Thyroid Disorder,Levothyroxine,Outpatient,Sabarmati Health Center,Ahmedabad,2025-03-04,2025-03-04,0,Government
+PAT-0086,63,Male,O+,176.8,85.7,27.4,124,77,86,36.7,97.1,170.6,Never,No,No,Thyroid Disorder,Levothyroxine,Emergency,Northstar Clinic,Delhi,2025-12-29,2026-01-08,10,Private
+PAT-0087,35,Male,O+,189.1,94.7,26.5,113,67,82,36.6,103.2,195.4,Never,No,No,Asthma,Albuterol Inhaler,Outpatient,Western Heights Hospital,Pune,2025-04-01,2025-04-01,0,Government
+PAT-0088,47,Female,O+,178.3,78.3,24.6,112,77,78,37,97.6,201.8,Never,No,No,Migraine,Sumatriptan,Elective,Sunrise Clinic,Chennai,2025-12-26,2025-12-27,1,Government
+PAT-0089,17,Other,A+,159.1,87.6,34.6,150,81,67,36.5,103.6,192.9,Never,No,Yes,Asthma,Albuterol Inhaler,Outpatient,Western Heights Hospital,Pune,2025-04-19,2025-04-19,0,Self-Pay
+PAT-0090,56,Male,A+,179.1,71.5,22.3,116,85,74,36.5,71,237.6,Former,No,No,Migraine,Sumatriptan,Elective,Southview Hospital,Bengaluru,2025-10-04,2025-10-11,7,Private
+PAT-0091,45,Male,AB+,169.7,95.9,33.3,119,68,81,36.2,82.5,200.1,Current,No,No,Migraine,Sumatriptan,Outpatient,City Care Hospital,Mumbai,2025-11-15,2025-11-15,0,Employer
+PAT-0092,42,Male,O+,165.8,75.5,27.5,114,75,75,37.2,102.9,140.7,Never,No,No,Thyroid Disorder,Levothyroxine,Outpatient,Sunrise Clinic,Chennai,2025-01-29,2025-01-29,0,Private
+PAT-0093,42,Male,A-,177.8,93.4,29.5,134,89,66,36.8,96.1,164.7,Never,No,Yes,Hypertension,Amlodipine,Urgent,Southview Hospital,Bengaluru,2025-10-04,2025-10-10,6,Employer
+PAT-0094,49,Female,A+,160.2,59.5,23.2,106,79,64,37.2,90.7,182.2,Former,No,No,Routine Checkup,Multivitamin,Urgent,Riverfront Medical,Kolkata,2025-12-12,2025-12-17,5,Government
+PAT-0095,38,Male,A+,171.1,58.4,19.9,134,95,55,36.6,105.8,220.5,Current,No,Yes,Hypertension,Amlodipine,Elective,Western Heights Hospital,Pune,2025-06-30,2025-07-03,3,Employer
+PAT-0096,48,Male,B+,182.2,89.9,27.1,175,94,77,37.1,90.6,199.2,Never,No,Yes,Arthritis,Naproxen,Elective,Sabarmati Health Center,Ahmedabad,2025-05-04,2025-05-11,7,Self-Pay
+PAT-0097,57,Male,B+,175.9,49.5,16,115,76,71,36.8,133.2,224,Current,Yes,No,Arthritis,Naproxen,Outpatient,Coastal General Hospital,Chennai,2025-08-24,2025-08-24,0,Private
+PAT-0098,62,Male,O+,178.3,82.4,25.9,113,69,80,36.9,86,168.2,Never,No,No,Arthritis,Naproxen,Urgent,Capital General Hospital,Delhi,2025-12-04,2025-12-10,6,Employer
+PAT-0099,20,Female,B-,155.5,48.4,20,106,77,68,37,115.3,220.8,Never,No,No,Coronary Artery Disease,Atorvastatin,Outpatient,Civic Medical Hub,Pune,2025-05-27,2025-05-27,0,Private
+PAT-0100,53,Male,B+,184.2,79.6,23.5,109,85,56,37.6,97,228.1,Former,No,No,Routine Checkup,Multivitamin,Outpatient,Heritage Care Center,Kolkata,2025-12-31,2025-12-31,0,Government
+PAT-0101,20,Female,A+,157.6,48.2,19.4,138,68,77,36.9,78,142.6,Former,No,No,Routine Checkup,Multivitamin,Outpatient,Garden City Medical,Bengaluru,2025-02-07,2025-02-07,0,Private
+PAT-0102,38,Female,B+,165.6,74.8,27.3,107,73,57,37.3,96.8,189,Never,No,No,Arthritis,Naproxen,Outpatient,Harbor Health Clinic,Mumbai,2025-09-06,2025-09-06,0,Employer
+PAT-0103,36,Female,B+,160.4,69.4,27,112,66,72,37.2,88.8,161.1,Former,No,No,Thyroid Disorder,Levothyroxine,Urgent,Capital General Hospital,Delhi,2025-01-29,2025-02-05,7,Private
+PAT-0104,37,Female,O+,168.1,53.5,18.9,131,73,101,37.3,99.4,200.9,Never,No,No,Thyroid Disorder,Levothyroxine,Outpatient,Western Heights Hospital,Pune,2025-11-07,2025-11-07,0,Private
+PAT-0105,40,Male,B+,180.2,85.8,26.4,137,75,67,36.1,101,125,Never,No,No,Thyroid Disorder,Levothyroxine,Urgent,Civic Medical Hub,Pune,2025-10-03,2025-10-04,1,Self-Pay
+PAT-0106,23,Male,B-,160.2,63.4,24.7,110,73,54,37.2,86.7,161.4,Former,No,No,Routine Checkup,Multivitamin,Outpatient,Southview Hospital,Bengaluru,2025-07-03,2025-07-03,0,Government
+PAT-0107,30,Male,O+,167.4,58.6,20.9,125,85,72,36.7,85.5,185,Never,No,No,Asthma,Albuterol Inhaler,Elective,Capital General Hospital,Delhi,2025-06-12,2025-06-16,4,Government
+PAT-0108,18,Male,A+,181.5,71.7,21.8,108,80,89,36.6,177.8,179.9,Never,Yes,No,Migraine,Sumatriptan,Elective,Northstar Clinic,Delhi,2025-10-02,2025-10-05,3,Private
+PAT-0109,57,Male,B+,156.2,72,29.5,154,93,70,36.9,87.9,183.7,Never,No,Yes,Hypertension,Amlodipine,Elective,Eastern General Hospital,Kolkata,2025-12-14,2025-12-17,3,Government
+PAT-0110,36,Male,A+,182.4,74.7,22.5,156,103,76,36.5,102.8,188.5,Current,No,Yes,Asthma,Albuterol Inhaler,Outpatient,Heritage Care Center,Kolkata,2025-03-10,2025-03-10,0,Employer
+PAT-0111,22,Male,O+,180.6,83.6,25.6,107,80,79,36.5,101.9,197,Never,No,No,Routine Checkup,Multivitamin,Urgent,Deccan Care Hospital,Hyderabad,2025-03-04,2025-03-08,4,Employer
+PAT-0112,48,Female,B+,173.1,81.6,27.2,115,66,72,37.2,92,240.4,Former,No,No,Asthma,Albuterol Inhaler,Emergency,Sahyadri Care Clinic,Pune,2025-08-17,2025-08-28,11,Self-Pay
+PAT-0113,63,Male,B+,174.1,77.9,25.7,133,82,71,37,156.4,254.4,Current,Yes,Yes,Type 2 Diabetes,Metformin,Elective,Capital General Hospital,Delhi,2025-11-21,2025-11-28,7,Self-Pay
+PAT-0114,37,Male,A-,167.4,57.8,20.6,118,77,93,36.6,101.9,225.8,Current,No,No,Migraine,Sumatriptan,Outpatient,Coastal General Hospital,Chennai,2025-05-04,2025-05-04,0,Private
+PAT-0115,37,Male,A+,178.3,77.5,24.4,116,64,89,37,140.2,205.1,Never,Yes,No,Type 2 Diabetes,Metformin,Emergency,Pearl Valley Medical,Hyderabad,2025-05-23,2025-05-30,7,Government
+PAT-0116,55,Female,A+,164.9,84.8,31.2,107,69,72,37.2,96.5,228.4,Never,No,No,Arthritis,Naproxen,Outpatient,Southview Hospital,Bengaluru,2025-04-27,2025-04-27,0,Private
+PAT-0117,41,Male,O+,175.2,69.9,22.8,112,61,68,37.1,90.7,155.9,Never,No,No,Thyroid Disorder,Levothyroxine,Outpatient,Sabarmati Health Center,Ahmedabad,2025-09-16,2025-09-16,0,Private
+PAT-0118,48,Male,A+,171.7,75.8,25.7,143,106,78,36.3,107.1,142.7,Never,No,Yes,Hypertension,Amlodipine,Emergency,Civic Medical Hub,Pune,2025-03-02,2025-03-07,5,Government
+PAT-0119,56,Female,A+,158,61.1,24.5,122,76,85,36.5,98.8,206.6,Never,No,No,Asthma,Albuterol Inhaler,Outpatient,Coastal General Hospital,Chennai,2025-01-22,2025-01-22,0,Self-Pay
+PAT-0120,36,Male,O+,175.5,70.9,23,155,104,65,36.9,85.2,219.4,Current,No,Yes,Routine Checkup,Multivitamin,Outpatient,Deccan Care Hospital,Hyderabad,2025-05-23,2025-05-23,0,Employer
+PAT-0121,24,Male,B+,162.6,57,21.6,114,83,65,37.5,73,177.8,Current,No,No,Arthritis,Naproxen,Outpatient,Prime Care Hospital,Ahmedabad,2025-03-12,2025-03-12,0,Private
+PAT-0122,23,Male,AB+,167.8,76.4,27.1,156,91,74,36.7,71.8,173.2,Never,No,Yes,Arthritis,Naproxen,Emergency,Pearl Valley Medical,Hyderabad,2025-04-06,2025-04-14,8,Private
+PAT-0123,30,Male,O+,166.2,88.1,31.9,100,81,79,37.4,137.6,199.5,Never,Yes,No,Type 2 Diabetes,Metformin,Emergency,Deccan Care Hospital,Hyderabad,2025-07-15,2025-07-17,2,Private
+PAT-0124,47,Female,O+,161.2,71.8,27.6,136,107,76,36.7,93.9,178.5,Never,No,Yes,Hypertension,Amlodipine,Outpatient,Sabarmati Health Center,Ahmedabad,2025-05-10,2025-05-10,0,Private
+PAT-0125,44,Other,O-,178.4,60.5,19,111,82,70,36.8,93.2,160.4,Never,No,No,Thyroid Disorder,Levothyroxine,Elective,Central Health Hub,Hyderabad,2025-05-24,2025-05-26,2,Government
+PAT-0126,28,Male,B+,176,71.6,23.1,119,64,84,36.5,99.8,141.2,Never,No,No,Arthritis,Naproxen,Outpatient,Sunrise Clinic,Chennai,2025-04-22,2025-04-22,0,Private
+PAT-0127,25,Male,O+,167.2,76.5,27.4,118,81,71,37,103.5,162.1,Never,No,No,Asthma,Albuterol Inhaler,Emergency,City Care Hospital,Mumbai,2025-01-25,2025-01-30,5,Government
+PAT-0128,58,Male,O+,170.2,63.1,21.8,135,80,68,36.7,77.8,196.4,Never,No,Yes,Hypertension,Amlodipine,Outpatient,Northstar Clinic,Delhi,2025-01-30,2025-01-30,0,Private
+PAT-0129,40,Female,O+,169.8,61.9,21.5,124,73,68,36.8,82.8,179.8,Former,No,No,Migraine,Sumatriptan,Emergency,Pearl Valley Medical,Hyderabad,2025-01-24,2025-01-31,7,Private
+PAT-0130,28,Male,A+,170.5,81.4,28,112,86,98,37.4,99.4,171.2,Current,No,No,Routine Checkup,Multivitamin,Outpatient,City Care Hospital,Mumbai,2025-11-20,2025-11-20,0,Government
+PAT-0131,41,Male,B+,166.6,55.8,20.1,112,72,88,36.1,95.3,158.8,Former,No,No,Routine Checkup,Multivitamin,Elective,Sunrise Clinic,Chennai,2025-03-24,2025-03-31,7,Government
+PAT-0132,61,Female,A+,163.5,66.6,24.9,109,79,91,36.1,105.3,180.7,Never,No,No,Arthritis,Naproxen,Outpatient,Deccan Care Hospital,Hyderabad,2025-02-26,2025-02-26,0,Employer
+PAT-0133,45,Female,A+,160.9,82.7,31.9,135,78,85,36.1,88,213,Never,No,No,Routine Checkup,Multivitamin,Urgent,Sahyadri Care Clinic,Pune,2025-09-13,2025-09-18,5,Government
+PAT-0134,36,Male,AB+,167,60.4,21.7,113,79,73,36.8,103.2,198.4,Never,No,No,Arthritis,Naproxen,Elective,Southview Hospital,Bengaluru,2025-09-17,2025-09-21,4,Employer
+PAT-0135,73,Male,B+,184,96.3,28.4,112,62,67,36.6,92.9,207.2,Former,No,No,Asthma,Albuterol Inhaler,Elective,Prime Care Hospital,Ahmedabad,2025-10-25,2025-10-31,6,Private
+PAT-0136,33,Female,B+,157.4,77.5,31.3,131,77,85,37.3,120.8,201.3,Never,No,No,Asthma,Albuterol Inhaler,Elective,Westgate Medical,Ahmedabad,2025-08-16,2025-08-20,4,Self-Pay
+PAT-0137,10,Male,B+,145.1,67.2,31.9,100,83,79,36.5,96,197.7,Never,No,No,Migraine,Sumatriptan,Outpatient,Pearl Valley Medical,Hyderabad,2025-10-06,2025-10-06,0,Private
+PAT-0138,56,Female,O+,165.8,50.5,18.4,112,76,54,36.7,88,227.8,Never,No,No,Thyroid Disorder,Levothyroxine,Outpatient,Westgate Medical,Ahmedabad,2025-12-21,2025-12-21,0,Government
+PAT-0139,37,Female,A-,169.3,71.2,24.8,140,87,78,36.8,95.7,182.2,Never,No,Yes,Migraine,Sumatriptan,Emergency,Garden City Medical,Bengaluru,2025-03-04,2025-03-14,10,Private
+PAT-0140,24,Other,A+,168.1,79.7,28.2,116,84,67,36.6,78.5,182.6,Never,No,No,Arthritis,Naproxen,Outpatient,Southview Hospital,Bengaluru,2025-10-15,2025-10-15,0,Private
+PAT-0141,20,Female,AB+,154.8,61.2,25.5,175,98,73,36.1,102.7,168.7,Never,No,Yes,Migraine,Sumatriptan,Urgent,Central Health Hub,Hyderabad,2025-06-07,2025-06-12,5,Private
+PAT-0142,34,Male,O+,178.3,69.7,21.9,108,78,76,36.9,97.1,144.3,Former,No,No,Routine Checkup,Multivitamin,Outpatient,TechPark Health Center,Bengaluru,2025-10-25,2025-10-25,0,Private
+PAT-0143,68,Female,A+,165.1,64.6,23.7,99,74,77,36.9,120,195.2,Never,Yes,No,Coronary Artery Disease,Atorvastatin,Outpatient,Marina Medical Center,Chennai,2025-06-19,2025-06-19,0,Self-Pay
+PAT-0144,41,Male,B+,173.1,93.1,31.1,128,75,72,36.7,91,155.2,Never,No,No,Asthma,Albuterol Inhaler,Elective,Metro Lifeline Institute,Delhi,2025-05-23,2025-05-29,6,Employer
+PAT-0145,27,Male,B+,177.1,100.3,32,132,80,65,36.6,90.8,221.6,Never,No,No,Routine Checkup,Multivitamin,Outpatient,Central Health Hub,Hyderabad,2025-09-16,2025-09-16,0,Private
+PAT-0146,66,Female,A+,167.1,77.2,27.6,117,76,72,36.7,210.5,175,Never,Yes,No,Routine Checkup,Multivitamin,Emergency,Harbor Health Clinic,Mumbai,2025-09-23,2025-10-02,9,Self-Pay
+PAT-0147,47,Male,A+,175.9,49.5,16,138,74,80,36.4,97,177.7,Current,No,No,Asthma,Albuterol Inhaler,Outpatient,Sabarmati Health Center,Ahmedabad,2025-01-10,2025-01-10,0,Government
+PAT-0148,43,Female,A+,181.1,86.2,26.3,107,73,83,36.4,98.2,150.2,Never,No,No,Routine Checkup,Multivitamin,Urgent,Eastern General Hospital,Kolkata,2025-06-30,2025-07-04,4,Self-Pay
+PAT-0149,62,Male,O+,171,68.1,23.3,165,99,80,36.6,92.7,192.5,Never,No,Yes,Hypertension,Amlodipine,Emergency,Westgate Medical,Ahmedabad,2025-09-21,2025-09-24,3,Private
+PAT-0150,56,Female,O-,159.1,73.8,29.2,160,96,75,36.9,106.7,186.6,Never,No,Yes,Hypertension,Amlodipine,Elective,Pearl Valley Medical,Hyderabad,2025-12-14,2025-12-21,7,Government
+PAT-0151,46,Male,B+,166,85.1,30.9,163,89,81,37,90.8,173.4,Never,No,Yes,Hypertension,Amlodipine,Elective,Riverfront Medical,Kolkata,2025-02-24,2025-02-25,1,Private
+PAT-0152,52,Male,O+,183.1,100.4,29.9,119,67,62,36.6,70,233.6,Never,No,No,Migraine,Sumatriptan,Elective,Marina Medical Center,Chennai,2025-10-26,2025-11-02,7,Government
+PAT-0153,81,Female,O+,159,58.3,23.1,131,88,72,37.1,85.9,246.9,Never,No,Yes,Asthma,Albuterol Inhaler,Elective,Civic Medical Hub,Pune,2025-07-20,2025-07-25,5,Self-Pay
+PAT-0154,59,Female,A+,170,76.5,26.5,104,74,65,37.3,107.9,239.3,Former,No,No,Routine Checkup,Multivitamin,Outpatient,Westside Medical Center,Mumbai,2025-04-26,2025-04-26,0,Private
+PAT-0155,76,Female,B+,149.8,56,25,144,91,81,36.6,120,174.8,Current,Yes,Yes,Type 2 Diabetes,Metformin,Elective,Metro Lifeline Institute,Delhi,2025-04-19,2025-04-23,4,Employer
+PAT-0156,62,Female,A+,166.5,76.6,27.6,121,87,73,37,225.5,180.5,Never,Yes,No,Routine Checkup,Multivitamin,Outpatient,Northstar Clinic,Delhi,2025-09-09,2025-09-09,0,Self-Pay
+PAT-0157,50,Male,B+,171.3,82.3,28,121,81,64,36.9,92.9,211,Current,No,No,Migraine,Sumatriptan,Urgent,Deccan Care Hospital,Hyderabad,2025-09-23,2025-09-26,3,Private
+PAT-0158,61,Female,O+,163.8,72.1,26.9,121,75,77,37,91.7,254.5,Current,No,No,Routine Checkup,Multivitamin,Urgent,Central Health Hub,Hyderabad,2025-05-16,2025-05-21,5,Private
+PAT-0159,43,Male,O+,164.1,77.8,28.9,122,66,63,36.8,87.4,158.3,Former,No,No,Arthritis,Naproxen,Outpatient,Capital General Hospital,Delhi,2025-12-09,2025-12-09,0,Employer
+PAT-0160,63,Female,A+,168.4,67.2,23.7,105,79,61,36.5,81,246.7,Never,No,No,Coronary Artery Disease,Atorvastatin,Emergency,Marina Medical Center,Chennai,2025-09-21,2025-10-03,12,Private
+PAT-0161,12,Female,A+,158.6,63.7,25.3,130,66,72,37.1,79.1,176.3,Never,No,No,Thyroid Disorder,Levothyroxine,Urgent,Central Health Hub,Hyderabad,2025-12-14,2025-12-21,7,Employer
+PAT-0162,76,Female,O+,171.4,62.5,21.3,122,76,59,36.7,94.1,206.7,Never,No,No,Arthritis,Naproxen,Emergency,Civic Medical Hub,Pune,2025-09-17,2025-09-29,12,Government
+PAT-0163,22,Female,B+,170.1,96.8,33.5,137,80,80,37.2,88.5,224.6,Current,No,Yes,Arthritis,Naproxen,Emergency,Prime Care Hospital,Ahmedabad,2025-09-09,2025-09-14,5,Private
+PAT-0164,38,Male,B+,171.5,64.5,21.9,128,76,78,36.9,84,154.7,Current,No,No,Thyroid Disorder,Levothyroxine,Outpatient,Metro Lifeline Institute,Delhi,2025-03-31,2025-03-31,0,Private
+PAT-0165,34,Female,A-,169.5,66.6,23.2,109,77,76,36.9,100.7,196.8,Never,No,No,Routine Checkup,Multivitamin,Outpatient,Central Health Hub,Hyderabad,2025-08-13,2025-08-13,0,Private
+PAT-0166,62,Female,A+,167.7,52.4,18.6,151,93,71,36.7,97.6,209.9,Never,No,Yes,Coronary Artery Disease,Atorvastatin,Emergency,Metro Lifeline Institute,Delhi,2025-09-01,2025-09-03,2,Government
+PAT-0167,63,Male,O+,182,117.1,35.4,132,81,61,36.9,145.4,182.7,Former,Yes,No,Type 2 Diabetes,Metformin,Urgent,Sabarmati Health Center,Ahmedabad,2025-05-17,2025-05-24,7,Private
+PAT-0168,34,Male,O-,185.4,89.5,26,118,60,83,36.8,93.6,193.4,Never,No,No,Arthritis,Naproxen,Emergency,Garden City Medical,Bengaluru,2025-04-09,2025-04-16,7,Private
+PAT-0169,10,Female,A+,157.5,53.8,21.7,122,88,80,36.7,106.8,182.4,Never,No,No,Routine Checkup,Multivitamin,Urgent,Coastal General Hospital,Chennai,2025-01-17,2025-01-20,3,Private
+PAT-0170,40,Male,A+,184.2,65.3,19.2,122,86,80,36.7,75.9,125,Current,No,No,Thyroid Disorder,Levothyroxine,Outpatient,Metro Lifeline Institute,Delhi,2025-09-11,2025-09-11,0,Employer
+PAT-0171,37,Female,B+,171.2,52.4,17.9,124,82,82,37.2,173.3,203.6,Former,Yes,No,Type 2 Diabetes,Metformin,Outpatient,Westside Medical Center,Mumbai,2025-03-28,2025-03-28,0,Government
+PAT-0172,45,Female,O+,159.6,69.2,27.2,121,83,73,36.6,143.3,196.6,Never,Yes,No,Thyroid Disorder,Levothyroxine,Outpatient,TechPark Health Center,Bengaluru,2025-05-23,2025-05-23,0,Private
+PAT-0173,25,Other,A+,162.6,81.9,31,113,66,91,36.6,212.4,230.6,Never,Yes,No,Type 2 Diabetes,Metformin,Outpatient,Garden City Medical,Bengaluru,2025-10-10,2025-10-10,0,Private
+PAT-0174,52,Male,O+,167.6,81.3,28.9,120,72,54,36.1,80.8,173.6,Never,No,No,Asthma,Albuterol Inhaler,Urgent,Westgate Medical,Ahmedabad,2025-06-21,2025-06-28,7,Private
+PAT-0175,54,Female,A+,158.7,63.7,25.3,170,108,79,36.6,87.9,172,Never,No,Yes,Hypertension,Amlodipine,Elective,Western Heights Hospital,Pune,2025-06-05,2025-06-06,1,Private
+PAT-0176,38,Other,O+,181.8,99.8,30.2,136,86,80,36.5,100.6,195.6,Former,No,No,Coronary Artery Disease,Atorvastatin,Outpatient,Metro Lifeline Institute,Delhi,2025-07-14,2025-07-14,0,Private
+PAT-0177,33,Female,B+,152.3,72.5,31.3,100,74,85,37.2,97.4,211.5,Never,No,No,Routine Checkup,Multivitamin,Emergency,Marina Medical Center,Chennai,2025-09-07,2025-09-15,8,Government
+PAT-0178,85,Male,B-,173.4,68.3,22.7,121,82,77,36.7,92.4,214,Former,No,No,Asthma,Albuterol Inhaler,Elective,Heritage Care Center,Kolkata,2025-05-24,2025-05-25,1,Private
+PAT-0179,27,Male,O+,168.1,58.9,20.8,113,76,65,36.4,82.1,143.6,Never,No,No,Asthma,Albuterol Inhaler,Outpatient,Sabarmati Health Center,Ahmedabad,2025-06-27,2025-06-27,0,Private
+PAT-0180,5,Male,A+,132.5,32.3,18.4,112,84,94,36.6,187.8,199,Never,Yes,No,Type 2 Diabetes,Metformin,Urgent,Western Heights Hospital,Pune,2025-10-23,2025-10-26,3,Employer
+PAT-0181,44,Male,B+,159.1,53,20.9,115,81,82,37.1,90.2,189.5,Former,No,No,Thyroid Disorder,Levothyroxine,Urgent,Eastern General Hospital,Kolkata,2025-06-04,2025-06-07,3,Self-Pay
+PAT-0182,33,Female,O+,161.7,47.9,18.3,110,71,70,36.7,117.2,169.4,Never,No,No,Thyroid Disorder,Levothyroxine,Emergency,Riverfront Medical,Kolkata,2025-01-05,2025-01-17,12,Private
+PAT-0183,17,Male,AB+,158.5,73.5,29.3,129,77,77,36.6,100.5,178.9,Never,No,No,Arthritis,Naproxen,Elective,Southview Hospital,Bengaluru,2025-12-02,2025-12-06,4,Private
+PAT-0184,51,Female,A-,172.2,82.8,27.9,130,94,71,37.1,101.1,217.4,Never,No,Yes,Coronary Artery Disease,Atorvastatin,Emergency,Metro Lifeline Institute,Delhi,2025-09-02,2025-09-07,5,Private
+PAT-0185,53,Female,B-,153.1,64.4,27.5,148,95,77,36.4,95.8,179,Current,No,Yes,Routine Checkup,Multivitamin,Outpatient,Western Heights Hospital,Pune,2025-06-12,2025-06-12,0,Private
+PAT-0186,34,Female,AB+,144.1,50.6,24.4,95,67,82,36.6,172.9,214.8,Former,Yes,No,Type 2 Diabetes,Metformin,Outpatient,TechPark Health Center,Bengaluru,2025-12-20,2025-12-20,0,Government
+PAT-0187,55,Male,O+,174.6,65.3,21.4,167,91,88,36.7,98,186.7,Former,No,Yes,Hypertension,Amlodipine,Elective,Northstar Clinic,Delhi,2025-01-29,2025-01-30,1,Employer
+PAT-0188,51,Male,O+,175.9,86.7,28,166,107,83,37.2,97.8,209.8,Never,No,Yes,Hypertension,Amlodipine,Outpatient,Civic Medical Hub,Pune,2025-02-21,2025-02-21,0,Employer
+PAT-0189,70,Male,A+,169.1,80.9,28.3,111,80,54,37.5,100.5,156,Never,No,No,Routine Checkup,Multivitamin,Emergency,Southview Hospital,Bengaluru,2025-11-15,2025-11-17,2,Private
+PAT-0190,30,Female,A+,164.6,54,19.9,107,79,62,36.8,97.2,149.5,Former,No,No,Asthma,Albuterol Inhaler,Urgent,Sunrise Clinic,Chennai,2025-02-15,2025-02-22,7,Government
+PAT-0191,44,Male,O+,178.1,64.4,20.3,138,67,64,36.8,93.1,188.4,Former,No,No,Routine Checkup,Multivitamin,Elective,Harbor Health Clinic,Mumbai,2025-01-21,2025-01-28,7,Government
+PAT-0192,29,Female,O+,157.7,63.8,25.7,135,92,80,36.7,86.4,229.6,Never,No,Yes,Hypertension,Amlodipine,Outpatient,Capital General Hospital,Delhi,2025-08-12,2025-08-12,0,Government
+PAT-0193,41,Female,A+,159,61.1,24.2,122,69,92,37.4,95,178,Current,No,No,Coronary Artery Disease,Atorvastatin,Outpatient,Garden City Medical,Bengaluru,2025-01-05,2025-01-05,0,Self-Pay
+PAT-0194,24,Female,A+,166,80.8,29.3,127,80,85,36.9,93.8,211.8,Never,No,No,Migraine,Sumatriptan,Elective,Sunrise Clinic,Chennai,2025-06-17,2025-06-18,1,Private
+PAT-0195,61,Female,B-,144.8,58.2,27.8,120,84,81,37,96.8,185.3,Former,No,No,Asthma,Albuterol Inhaler,Outpatient,TechPark Health Center,Bengaluru,2025-11-14,2025-11-14,0,Employer
+PAT-0196,44,Male,B+,164.6,71.9,26.5,130,87,65,36.9,93,222.3,Current,No,Yes,Migraine,Sumatriptan,Outpatient,Coastal General Hospital,Chennai,2025-07-15,2025-07-15,0,Government
+PAT-0197,85,Male,O+,187.6,116.8,33.2,121,82,58,36.9,90,194.1,Never,No,No,Migraine,Sumatriptan,Outpatient,Northstar Clinic,Delhi,2025-04-06,2025-04-06,0,Employer
+PAT-0198,14,Male,A+,160,41,16,132,67,93,36.5,90.5,170.1,Never,No,No,Coronary Artery Disease,Atorvastatin,Emergency,Riverfront Medical,Kolkata,2025-06-19,2025-06-28,9,Employer
+PAT-0199,43,Male,A+,168.3,84.9,30,118,82,79,36.1,90.1,154,Never,No,No,Migraine,Sumatriptan,Emergency,Metro Lifeline Institute,Delhi,2025-02-06,2025-02-13,7,Private
+PAT-0200,36,Male,A+,180.8,80.1,24.5,114,71,54,37.7,89.3,188.9,Never,No,No,Thyroid Disorder,Levothyroxine,Urgent,Westside Medical Center,Mumbai,2025-05-01,2025-05-04,3,Government
+PAT-0201,65,Female,A+,152.9,40.3,17.2,127,69,86,36.7,109.7,180.4,Current,No,No,Arthritis,Naproxen,Outpatient,Pearl Valley Medical,Hyderabad,2025-10-21,2025-10-21,0,Employer
+PAT-0202,47,Male,B+,165.9,74.8,27.2,133,74,62,36.8,84.7,147.3,Never,No,No,Arthritis,Naproxen,Outpatient,Northstar Clinic,Delhi,2025-04-25,2025-04-25,0,Private
+PAT-0203,35,Female,B+,167.6,61.8,22,121,74,93,37,100.1,141.5,Never,No,No,Asthma,Albuterol Inhaler,Outpatient,Capital General Hospital,Delhi,2025-07-07,2025-07-07,0,Employer
+PAT-0204,58,Female,O+,145.4,57.4,27.2,111,77,75,37.6,93.1,190.5,Current,No,No,Thyroid Disorder,Levothyroxine,Urgent,Prime Care Hospital,Ahmedabad,2025-12-01,2025-12-08,7,Employer
+PAT-0205,36,Female,A+,161.2,64.7,24.9,117,63,63,37.2,110.4,173.8,Former,No,No,Arthritis,Naproxen,Elective,Western Heights Hospital,Pune,2025-07-10,2025-07-16,6,Government
+PAT-0206,34,Male,A-,172.2,91.5,30.9,103,80,81,37,76.3,188.8,Never,No,No,Routine Checkup,Multivitamin,Outpatient,Prime Care Hospital,Ahmedabad,2025-09-19,2025-09-19,0,Government
+PAT-0207,36,Female,O+,157.3,73.2,29.6,112,88,54,37.1,104.3,188.5,Current,No,No,Asthma,Albuterol Inhaler,Elective,Deccan Care Hospital,Hyderabad,2025-12-22,2025-12-26,4,Employer
+PAT-0208,58,Female,B+,156.6,70.2,28.6,154,85,75,36.5,87.3,227.2,Former,No,Yes,Routine Checkup,Multivitamin,Elective,Civic Medical Hub,Pune,2025-08-09,2025-08-15,6,Employer
+PAT-0209,66,Male,O+,172.1,68.4,23.1,121,70,94,36.8,85.2,165,Never,No,No,Arthritis,Naproxen,Elective,Southview Hospital,Bengaluru,2025-12-22,2025-12-23,1,Private
+PAT-0210,57,Female,O-,152.8,48.3,20.7,121,76,72,36.7,157.7,225.4,Never,Yes,No,Routine Checkup,Multivitamin,Urgent,Westside Medical Center,Mumbai,2025-07-23,2025-07-27,4,Government
+PAT-0211,37,Female,A+,165.2,73.5,26.9,127,76,74,36.6,102.6,199.4,Never,No,No,Routine Checkup,Multivitamin,Elective,Sahyadri Care Clinic,Pune,2025-04-13,2025-04-14,1,Employer
+PAT-0212,60,Other,AB+,172,93,31.4,150,86,86,36.3,78.9,183.7,Never,No,Yes,Thyroid Disorder,Levothyroxine,Emergency,Western Heights Hospital,Pune,2025-01-07,2025-01-10,3,Private
+PAT-0213,65,Female,O+,147.8,60.9,27.9,124,81,82,37.1,91.9,134.7,Former,No,No,Arthritis,Naproxen,Elective,Sunrise Clinic,Chennai,2025-10-13,2025-10-19,6,Self-Pay
+PAT-0214,26,Female,A+,161.7,66.1,25.3,121,73,67,36.9,97.6,184.7,Current,No,No,Asthma,Albuterol Inhaler,Outpatient,City Care Hospital,Mumbai,2025-03-12,2025-03-12,0,Government
+PAT-0215,40,Male,AB+,175.9,76.7,24.8,112,76,89,36.8,111.5,143.4,Never,No,No,Asthma,Albuterol Inhaler,Elective,Riverfront Medical,Kolkata,2025-05-12,2025-05-14,2,Private
+PAT-0216,54,Male,B+,170,86.8,30,106,74,72,37,88.8,221.6,Never,No,No,Coronary Artery Disease,Atorvastatin,Elective,Pearl Valley Medical,Hyderabad,2025-11-08,2025-11-11,3,Private
+PAT-0217,78,Male,O+,174.2,71.7,23.6,104,85,66,36.9,102,270.7,Never,No,No,Routine Checkup,Multivitamin,Outpatient,Garden City Medical,Bengaluru,2025-03-17,2025-03-17,0,Employer
+PAT-0218,44,Male,O+,172.5,69,23.2,135,76,68,36.5,89.9,178.8,Former,No,No,Arthritis,Naproxen,Emergency,Prime Care Hospital,Ahmedabad,2025-12-17,2025-12-26,9,Self-Pay
+PAT-0219,30,Male,B+,173,62,20.7,101,68,66,36.7,83.8,165.4,Never,No,No,Coronary Artery Disease,Atorvastatin,Elective,Central Health Hub,Hyderabad,2025-05-20,2025-05-25,5,Employer
+PAT-0220,21,Female,O+,155.2,75.6,31.4,107,70,54,36.5,88.4,211.4,Current,No,No,Routine Checkup,Multivitamin,Outpatient,Harbor Health Clinic,Mumbai,2025-04-17,2025-04-17,0,Private
+PAT-0221,24,Female,O+,151.7,52.4,22.8,115,81,76,37.1,92.8,125,Never,No,No,Thyroid Disorder,Levothyroxine,Outpatient,Capital General Hospital,Delhi,2025-02-03,2025-02-03,0,Private
+PAT-0222,36,Male,O+,191.4,109.8,30,121,77,82,37.1,203.8,182.6,Former,Yes,No,Type 2 Diabetes,Metformin,Elective,Sahyadri Care Clinic,Pune,2025-08-25,2025-08-29,4,Employer
+PAT-0223,48,Female,A+,166.7,63.2,22.7,150,109,60,36.8,96,199.4,Never,No,Yes,Thyroid Disorder,Levothyroxine,Outpatient,Harbor Health Clinic,Mumbai,2025-08-31,2025-08-31,0,Employer
+PAT-0224,38,Female,B+,153.3,69.1,29.4,123,72,77,36.2,182.8,236.3,Never,Yes,No,Type 2 Diabetes,Metformin,Outpatient,Sabarmati Health Center,Ahmedabad,2025-06-19,2025-06-19,0,Employer
+PAT-0225,22,Male,B+,173.1,53.9,18,105,72,75,36.7,93.5,236.4,Never,No,No,Coronary Artery Disease,Atorvastatin,Emergency,Northstar Clinic,Delhi,2025-12-31,2026-01-09,9,Private
+PAT-0226,47,Male,O+,166.5,78.8,28.4,145,85,63,36.3,142.8,167.4,Never,Yes,Yes,Hypertension,Amlodipine,Outpatient,Westgate Medical,Ahmedabad,2025-01-17,2025-01-17,0,Employer
+PAT-0227,10,Male,O+,144.9,45.3,21.6,112,74,68,36.8,88.7,206.6,Never,No,No,Asthma,Albuterol Inhaler,Outpatient,Riverfront Medical,Kolkata,2025-05-21,2025-05-21,0,Private
+PAT-0228,61,Female,O+,151.3,61.8,27,126,80,61,36.8,204.6,178.8,Former,Yes,No,Type 2 Diabetes,Metformin,Outpatient,TechPark Health Center,Bengaluru,2025-06-27,2025-06-27,0,Self-Pay
+PAT-0229,82,Male,B+,174,92,30.4,111,63,63,36.8,101.8,153.6,Never,No,No,Asthma,Albuterol Inhaler,Elective,TechPark Health Center,Bengaluru,2025-12-13,2025-12-18,5,Employer
+PAT-0230,45,Male,B+,183.8,101.9,30.2,105,74,71,36.7,70.6,157.9,Never,No,No,Asthma,Albuterol Inhaler,Elective,Civic Medical Hub,Pune,2025-07-12,2025-07-14,2,Private
+PAT-0231,36,Male,O+,172.9,69.5,23.2,110,68,68,37.2,99.4,125,Current,No,No,Routine Checkup,Multivitamin,Urgent,Western Heights Hospital,Pune,2025-11-01,2025-11-06,5,Employer
+PAT-0232,38,Male,B+,166.4,86,31.1,121,80,70,36.7,112.4,170.3,Never,No,No,Arthritis,Naproxen,Outpatient,Southview Hospital,Bengaluru,2025-02-18,2025-02-18,0,Self-Pay
+PAT-0233,40,Female,B+,163.8,67.8,25.3,162,104,79,36.8,80.6,169.2,Never,No,Yes,Hypertension,Amlodipine,Emergency,Westgate Medical,Ahmedabad,2025-04-28,2025-05-06,8,Government
+PAT-0234,27,Female,AB+,158.5,45.6,18.2,118,83,80,36.8,101.4,160.7,Former,No,No,Migraine,Sumatriptan,Elective,City Care Hospital,Mumbai,2025-03-13,2025-03-14,1,Private
+PAT-0235,33,Female,A+,164.4,60.8,22.5,128,72,72,36.9,105.7,190.4,Never,No,No,Arthritis,Naproxen,Urgent,Civic Medical Hub,Pune,2025-03-21,2025-03-22,1,Employer
+PAT-0236,5,Female,O+,121.1,47.2,32.2,152,102,96,36.6,114.4,151.1,Never,No,Yes,Hypertension,Amlodipine,Elective,City Care Hospital,Mumbai,2025-11-04,2025-11-11,7,Self-Pay
+PAT-0237,5,Female,A+,130.9,54,31.5,117,77,78,37.7,93.1,183.5,Never,No,No,Coronary Artery Disease,Atorvastatin,Outpatient,Prime Care Hospital,Ahmedabad,2025-07-21,2025-07-21,0,Government
+PAT-0238,37,Female,AB-,171.3,73,24.9,133,80,79,36.5,152.8,139.1,Never,Yes,No,Type 2 Diabetes,Metformin,Elective,Capital General Hospital,Delhi,2025-03-16,2025-03-17,1,Private
+PAT-0239,42,Female,A+,165.1,61.3,22.5,109,73,78,36.4,99.5,189.9,Never,No,No,Routine Checkup,Multivitamin,Urgent,Westside Medical Center,Mumbai,2025-05-20,2025-05-23,3,Government
+PAT-0240,45,Female,A+,164.5,59.5,22,129,70,80,36.8,113.7,200.9,Current,No,No,Routine Checkup,Multivitamin,Elective,Sunrise Clinic,Chennai,2025-03-05,2025-03-08,3,Employer
+PAT-0241,23,Male,A+,165.3,99.2,36.3,120,69,66,37,108.3,213.7,Never,No,No,Routine Checkup,Multivitamin,Elective,Central Health Hub,Hyderabad,2025-09-03,2025-09-09,6,Self-Pay
+PAT-0242,56,Female,A+,161.7,80.1,30.6,101,82,81,36.9,91.8,245.6,Former,No,No,Routine Checkup,Multivitamin,Urgent,Heritage Care Center,Kolkata,2025-02-01,2025-02-02,1,Employer
+PAT-0243,69,Male,O-,176.2,82.5,26.6,113,71,54,37.3,75.5,220.2,Never,No,No,Thyroid Disorder,Levothyroxine,Urgent,Eastern General Hospital,Kolkata,2025-03-25,2025-04-01,7,Self-Pay
+PAT-0244,66,Female,B+,174.3,81,26.7,121,78,66,36.7,81.1,156.2,Never,No,No,Asthma,Albuterol Inhaler,Outpatient,Southview Hospital,Bengaluru,2025-12-29,2025-12-29,0,Private
+PAT-0245,46,Male,O-,176.5,61.8,19.8,112,88,67,37.3,100.8,160.8,Never,No,No,Routine Checkup,Multivitamin,Elective,Eastern General Hospital,Kolkata,2025-01-23,2025-01-28,5,Private
+PAT-0246,43,Male,AB+,169.4,83,28.9,117,80,74,36.5,86.7,173.8,Current,No,No,Coronary Artery Disease,Atorvastatin,Outpatient,Prime Care Hospital,Ahmedabad,2025-02-05,2025-02-05,0,Government
+PAT-0247,36,Male,B+,176.3,60.8,19.6,114,60,86,36.8,82.5,161,Never,No,No,Asthma,Albuterol Inhaler,Outpatient,Marina Medical Center,Chennai,2025-01-18,2025-01-18,0,Employer
+PAT-0248,30,Male,O+,178.4,87,27.3,104,70,54,36.8,102,220.9,Never,No,No,Coronary Artery Disease,Atorvastatin,Outpatient,Capital General Hospital,Delhi,2025-10-14,2025-10-14,0,Private
+PAT-0249,65,Female,O-,165.9,52.1,18.9,102,77,76,36.4,200.6,142.5,Never,Yes,No,Routine Checkup,Multivitamin,Elective,City Care Hospital,Mumbai,2025-01-06,2025-01-13,7,Self-Pay
+PAT-0250,66,Male,O+,175.6,77,25,126,72,78,36.6,74,155.5,Current,No,No,Asthma,Albuterol Inhaler,Emergency,Southview Hospital,Bengaluru,2025-06-19,2025-06-29,10,Private
+PAT-0251,36,Male,O-,175.2,81.3,26.5,109,82,79,37.3,97.1,142.6,Former,No,No,Routine Checkup,Multivitamin,Emergency,Pearl Valley Medical,Hyderabad,2025-11-03,2025-11-05,2,Government
+PAT-0252,51,Female,B+,156.7,53,21.6,107,71,93,36.7,86.5,272.6,Never,No,No,Routine Checkup,Multivitamin,Emergency,TechPark Health Center,Bengaluru,2025-10-24,2025-11-04,11,Private
+PAT-0253,21,Female,AB+,159.8,78.8,30.9,127,77,82,36.9,90.3,198.3,Never,No,No,Routine Checkup,Multivitamin,Emergency,Pearl Valley Medical,Hyderabad,2025-06-19,2025-06-21,2,Government
+PAT-0254,79,Male,B-,168.9,87.3,30.6,96,75,61,37.2,96.2,210.2,Former,No,No,Arthritis,Naproxen,Elective,TechPark Health Center,Bengaluru,2025-08-08,2025-08-12,4,Private
+PAT-0255,43,Male,A+,166.1,66.1,24,165,85,65,37.2,90.1,130.2,Never,No,Yes,Hypertension,Amlodipine,Outpatient,Capital General Hospital,Delhi,2025-02-26,2025-02-26,0,Government
+PAT-0256,38,Female,A+,165.8,62,22.6,123,82,77,36.4,92.5,153.9,Never,No,No,Migraine,Sumatriptan,Outpatient,Marina Medical Center,Chennai,2025-05-29,2025-05-29,0,Government
+PAT-0257,61,Male,B+,157.7,61.1,24.6,101,73,66,37.1,178.8,216.9,Former,Yes,No,Type 2 Diabetes,Metformin,Urgent,Capital General Hospital,Delhi,2025-11-23,2025-11-27,4,Self-Pay
+PAT-0258,62,Male,B+,187.9,91.8,26,117,82,67,36.2,79.6,190.6,Former,No,No,Coronary Artery Disease,Atorvastatin,Outpatient,Sahyadri Care Clinic,Pune,2025-09-30,2025-09-30,0,Private
+PAT-0259,12,Male,A+,154,52.5,22.1,115,76,72,36.9,84.4,183.9,Never,No,No,Coronary Artery Disease,Atorvastatin,Emergency,Heritage Care Center,Kolkata,2025-07-05,2025-07-08,3,Private
+PAT-0260,50,Male,O+,171,46.9,16,120,79,96,36.7,97.4,183.1,Never,No,No,Thyroid Disorder,Levothyroxine,Outpatient,TechPark Health Center,Bengaluru,2025-01-21,2025-01-21,0,Self-Pay
+PAT-0261,55,Female,O-,155.8,69.2,28.5,116,64,69,36.1,152.6,216.3,Current,Yes,No,Type 2 Diabetes,Metformin,Elective,Westgate Medical,Ahmedabad,2025-11-29,2025-12-05,6,Employer
+PAT-0262,53,Female,O+,163.8,55.4,20.6,130,86,59,36.8,93.9,217,Never,No,Yes,Hypertension,Amlodipine,Outpatient,Westgate Medical,Ahmedabad,2025-01-03,2025-01-03,0,Government
+PAT-0263,27,Female,A+,180.3,63.1,19.4,107,88,78,36.3,83.1,153.2,Never,No,No,Migraine,Sumatriptan,Elective,Deccan Care Hospital,Hyderabad,2025-01-12,2025-01-17,5,Employer
+PAT-0264,41,Male,O+,177.7,90.1,28.5,100,60,69,36.8,185.8,205.4,Never,Yes,No,Routine Checkup,Multivitamin,Elective,Sabarmati Health Center,Ahmedabad,2025-07-11,2025-07-15,4,Employer
+PAT-0265,19,Female,O+,153.9,42.5,17.9,112,75,71,36.8,110.7,166.1,Never,No,No,Routine Checkup,Multivitamin,Elective,Northstar Clinic,Delhi,2025-11-21,2025-11-22,1,Private
+PAT-0266,24,Male,O+,174.6,90.4,29.7,154,82,84,37.1,100.5,201.5,Former,No,Yes,Asthma,Albuterol Inhaler,Outpatient,Metro Lifeline Institute,Delhi,2025-06-23,2025-06-23,0,Employer
+PAT-0267,26,Female,B+,155.3,61.1,25.3,119,72,76,37,91.1,200.1,Never,No,No,Asthma,Albuterol Inhaler,Urgent,Westgate Medical,Ahmedabad,2025-05-26,2025-05-31,5,Private
+PAT-0268,46,Male,B+,174.5,67.3,22.1,152,92,76,36.6,107.9,206.2,Current,No,Yes,Hypertension,Amlodipine,Outpatient,Coastal General Hospital,Chennai,2025-07-02,2025-07-02,0,Private
+PAT-0269,45,Male,B-,180.7,96.7,29.6,111,77,64,36.7,108.1,161.1,Current,No,No,Thyroid Disorder,Levothyroxine,Emergency,Central Health Hub,Hyderabad,2025-02-02,2025-02-10,8,Private
+PAT-0270,44,Female,A+,151.5,59.5,25.9,132,76,66,36.8,91.8,178,Never,No,No,Asthma,Albuterol Inhaler,Emergency,Westgate Medical,Ahmedabad,2025-07-15,2025-07-20,5,Government
+PAT-0271,61,Female,A+,160.1,63.7,24.9,115,87,67,37,107.5,177.8,Former,No,No,Coronary Artery Disease,Atorvastatin,Emergency,Sahyadri Care Clinic,Pune,2025-04-14,2025-04-16,2,Government
+PAT-0272,52,Female,A-,169.8,86.9,30.1,143,93,81,36.4,185.6,217,Former,Yes,Yes,Hypertension,Amlodipine,Elective,Southview Hospital,Bengaluru,2025-02-20,2025-02-25,5,Government
+PAT-0273,78,Other,O+,168.6,85.8,30.2,132,68,64,37,89.9,221.6,Never,No,No,Arthritis,Naproxen,Elective,Prime Care Hospital,Ahmedabad,2025-03-03,2025-03-05,2,Employer
+PAT-0274,42,Male,A+,158.9,64.3,25.5,127,84,90,36.5,109.1,206.5,Never,No,No,Arthritis,Naproxen,Elective,Capital General Hospital,Delhi,2025-09-01,2025-09-06,5,Private
+PAT-0275,41,Male,B+,176.9,98.4,31.4,119,85,79,36.9,207.3,166,Former,Yes,No,Type 2 Diabetes,Metformin,Outpatient,Sunrise Clinic,Chennai,2025-04-20,2025-04-20,0,Private
+PAT-0276,56,Female,O+,157,72.4,29.4,157,89,64,37,100.2,159,Never,No,Yes,Hypertension,Amlodipine,Elective,Central Health Hub,Hyderabad,2025-11-23,2025-11-26,3,Government
+PAT-0277,12,Male,B+,165,43.6,16,111,66,82,37.6,195.4,152.8,Never,Yes,No,Coronary Artery Disease,Atorvastatin,Outpatient,Sunrise Clinic,Chennai,2025-05-24,2025-05-24,0,Self-Pay
+PAT-0278,42,Female,O+,159.6,72.7,28.5,126,71,81,36.9,100.9,144.9,Former,No,No,Thyroid Disorder,Levothyroxine,Elective,Pearl Valley Medical,Hyderabad,2025-01-03,2025-01-09,6,Government
+PAT-0279,43,Male,O+,184.5,77,22.6,125,67,70,36.9,120.9,191.1,Former,Yes,No,Type 2 Diabetes,Metformin,Elective,City Care Hospital,Mumbai,2025-12-21,2025-12-27,6,Government
+PAT-0280,58,Male,B-,162.6,72.2,27.3,115,82,70,37.7,84.7,153.6,Never,No,No,Arthritis,Naproxen,Elective,Pearl Valley Medical,Hyderabad,2025-02-27,2025-02-28,1,Government
+PAT-0281,60,Male,B+,171.2,86.6,29.5,152,95,65,37.1,102,190.7,Never,No,Yes,Hypertension,Amlodipine,Outpatient,Eastern General Hospital,Kolkata,2025-10-16,2025-10-16,0,Employer
+PAT-0282,25,Male,O+,165.7,59.1,21.5,114,70,91,36.9,92.7,177.8,Never,No,No,Coronary Artery Disease,Atorvastatin,Elective,Sunrise Clinic,Chennai,2025-01-16,2025-01-20,4,Employer
+PAT-0283,56,Male,O+,173.6,75.4,25,106,68,90,36.5,84.7,216.1,Former,No,No,Arthritis,Naproxen,Outpatient,Westside Medical Center,Mumbai,2025-06-18,2025-06-18,0,Private
+PAT-0284,59,Male,O+,173.8,80.8,26.7,126,63,67,36.8,96.3,234.4,Never,No,No,Routine Checkup,Multivitamin,Urgent,Sabarmati Health Center,Ahmedabad,2025-10-27,2025-10-31,4,Employer
+PAT-0285,46,Male,O+,183,81.6,24.4,163,96,71,36.6,215.1,148.1,Never,Yes,Yes,Hypertension,Amlodipine,Emergency,Heritage Care Center,Kolkata,2025-06-18,2025-06-26,8,Private
+PAT-0286,49,Female,B+,164.3,80.9,30,137,87,81,36.4,119.9,200.1,Never,No,Yes,Hypertension,Amlodipine,Emergency,Metro Lifeline Institute,Delhi,2025-06-06,2025-06-12,6,Government
+PAT-0287,26,Male,B+,170.6,67.7,23.3,107,76,69,36.6,234,176.3,Current,Yes,No,Type 2 Diabetes,Metformin,Outpatient,Sabarmati Health Center,Ahmedabad,2025-02-24,2025-02-24,0,Self-Pay
+PAT-0288,55,Female,AB+,174.1,77.5,25.6,133,81,76,37,108.3,197.7,Current,No,No,Routine Checkup,Multivitamin,Outpatient,Prime Care Hospital,Ahmedabad,2025-07-28,2025-07-28,0,Self-Pay
+PAT-0289,73,Female,O+,170.5,83.8,28.8,156,80,70,36.3,80.9,153,Never,No,Yes,Hypertension,Amlodipine,Outpatient,Capital General Hospital,Delhi,2025-03-08,2025-03-08,0,Private
+PAT-0290,49,Male,B+,160.8,64.3,24.9,156,96,68,37,103.7,173.2,Never,No,Yes,Arthritis,Naproxen,Outpatient,Garden City Medical,Bengaluru,2025-10-05,2025-10-05,0,Employer
+PAT-0291,27,Female,B+,156,67.6,27.8,125,78,75,36.7,104.2,168.7,Current,No,No,Thyroid Disorder,Levothyroxine,Outpatient,Eastern General Hospital,Kolkata,2025-08-01,2025-08-01,0,Employer
+PAT-0292,70,Male,A+,180.4,89.4,27.5,112,73,62,36.4,184.6,142.9,Never,Yes,No,Type 2 Diabetes,Metformin,Outpatient,Eastern General Hospital,Kolkata,2025-09-20,2025-09-20,0,Private
+PAT-0293,56,Male,A+,187.5,87.7,24.9,153,96,69,36.3,77.7,181.4,Former,No,Yes,Hypertension,Amlodipine,Outpatient,Metro Lifeline Institute,Delhi,2025-04-04,2025-04-04,0,Employer
+PAT-0294,62,Female,O+,157.3,62.4,25.2,101,74,95,37.1,96.3,221.5,Current,No,No,Migraine,Sumatriptan,Emergency,Sahyadri Care Clinic,Pune,2025-07-29,2025-08-06,8,Self-Pay
+PAT-0295,33,Male,O+,181.9,61.8,18.7,110,67,76,37.2,113.1,171.1,Never,No,No,Arthritis,Naproxen,Elective,Westgate Medical,Ahmedabad,2025-12-06,2025-12-12,6,Self-Pay
+PAT-0296,37,Female,O+,151.9,51,22.1,115,77,60,36.5,110.8,171.9,Current,No,No,Asthma,Albuterol Inhaler,Outpatient,Westgate Medical,Ahmedabad,2025-01-28,2025-01-28,0,Private
+PAT-0297,64,Female,O-,169.8,79.3,27.5,101,84,85,37,112.3,188.7,Never,No,No,Migraine,Sumatriptan,Outpatient,Westside Medical Center,Mumbai,2025-02-17,2025-02-17,0,Private
+PAT-0298,62,Female,B+,165.6,82.1,29.9,98,69,72,36.9,138.8,188.4,Current,Yes,No,Type 2 Diabetes,Metformin,Outpatient,Pearl Valley Medical,Hyderabad,2025-02-10,2025-02-10,0,Self-Pay
+PAT-0299,39,Female,A-,164.4,78,28.9,117,73,82,37.1,99,184.7,Current,No,No,Migraine,Sumatriptan,Elective,Capital General Hospital,Delhi,2025-07-29,2025-07-30,1,Private
+PAT-0300,6,Male,O-,136.1,54.4,29.4,122,79,68,36.6,71.2,170.8,Never,No,No,Asthma,Albuterol Inhaler,Outpatient,Heritage Care Center,Kolkata,2025-07-09,2025-07-09,0,Employer
+PAT-0301,42,Female,AB+,154.8,71.8,30,122,68,79,36.7,109.9,243,Current,No,No,Routine Checkup,Multivitamin,Outpatient,Westgate Medical,Ahmedabad,2025-02-10,2025-02-10,0,Government
+PAT-0302,54,Female,O+,177.5,84,26.7,103,75,77,36.6,95.5,179.9,Former,No,No,Coronary Artery Disease,Atorvastatin,Elective,Northstar Clinic,Delhi,2025-02-14,2025-02-21,7,Government
+PAT-0303,39,Female,B+,157.4,58.7,23.7,115,71,76,36.8,83.2,178.8,Never,No,No,Arthritis,Naproxen,Emergency,Westgate Medical,Ahmedabad,2025-11-13,2025-11-19,6,Government
+PAT-0304,49,Male,O+,182.8,84.2,25.2,168,99,66,36.9,105.6,216.1,Never,No,Yes,Routine Checkup,Multivitamin,Emergency,City Care Hospital,Mumbai,2025-10-23,2025-10-28,5,Private
+PAT-0305,41,Male,B+,168.1,78.1,27.6,171,96,77,36.7,88.4,154.6,Current,No,Yes,Hypertension,Amlodipine,Emergency,Sunrise Clinic,Chennai,2025-04-15,2025-04-23,8,Private
+PAT-0306,35,Male,O+,175.4,93,30.2,113,71,80,37.1,70,244.6,Former,No,No,Migraine,Sumatriptan,Elective,Marina Medical Center,Chennai,2025-04-07,2025-04-10,3,Private
+PAT-0307,44,Male,B+,178,73.5,23.2,123,64,77,36.8,94,179,Former,No,No,Thyroid Disorder,Levothyroxine,Outpatient,Marina Medical Center,Chennai,2025-06-01,2025-06-01,0,Private
+PAT-0308,29,Female,B+,158.8,58,23,125,84,76,36.6,91.7,158.6,Former,No,No,Routine Checkup,Multivitamin,Outpatient,Coastal General Hospital,Chennai,2025-07-27,2025-07-27,0,Employer
+PAT-0309,54,Male,B+,179.8,80.8,25,108,71,65,36.4,94.7,204.1,Former,No,No,Asthma,Albuterol Inhaler,Outpatient,Prime Care Hospital,Ahmedabad,2025-03-07,2025-03-07,0,Self-Pay
+PAT-0310,37,Male,O-,175.3,104.9,34.1,138,80,74,36.8,106.7,183.5,Current,No,Yes,Routine Checkup,Multivitamin,Urgent,Southview Hospital,Bengaluru,2025-04-25,2025-05-01,6,Employer
+PAT-0311,40,Male,A-,173.4,85.8,28.5,120,74,80,36.9,70,168,Never,No,No,Migraine,Sumatriptan,Outpatient,Southview Hospital,Bengaluru,2025-01-16,2025-01-16,0,Employer
+PAT-0312,50,Male,O+,167.2,74.7,26.7,137,100,65,37.1,160.4,204.1,Never,Yes,Yes,Hypertension,Amlodipine,Outpatient,Westgate Medical,Ahmedabad,2025-02-01,2025-02-01,0,Private
+PAT-0313,34,Male,B+,170.3,48.4,16.7,130,77,67,36.3,107.6,147.6,Never,No,No,Arthritis,Naproxen,Outpatient,Marina Medical Center,Chennai,2025-02-21,2025-02-21,0,Private
+PAT-0314,54,Female,O+,152.2,59.1,25.5,109,74,79,36.7,96.5,186.3,Current,No,No,Routine Checkup,Multivitamin,Urgent,Sunrise Clinic,Chennai,2025-03-17,2025-03-18,1,Private
+PAT-0315,69,Female,O+,166.9,67.3,24.2,124,81,74,37,109.3,159.9,Never,No,No,Routine Checkup,Multivitamin,Urgent,Sabarmati Health Center,Ahmedabad,2025-11-05,2025-11-09,4,Government
+PAT-0316,38,Male,A+,161.2,62.1,23.9,113,71,73,36.8,105.3,186.4,Never,No,No,Routine Checkup,Multivitamin,Outpatient,Southview Hospital,Bengaluru,2025-08-24,2025-08-24,0,Employer
+PAT-0317,5,Male,O-,132.3,46.7,26.7,130,68,61,36.7,94.1,200.7,Never,No,No,Asthma,Albuterol Inhaler,Outpatient,Prime Care Hospital,Ahmedabad,2025-04-20,2025-04-20,0,Employer
+PAT-0318,49,Female,A+,161.3,85.1,32.7,161,91,64,36.9,84.6,202.8,Former,No,Yes,Hypertension,Amlodipine,Urgent,TechPark Health Center,Bengaluru,2025-09-07,2025-09-13,6,Government
+PAT-0319,35,Female,A+,162.5,77.5,29.3,120,74,76,36.6,82.9,125,Never,No,No,Routine Checkup,Multivitamin,Elective,Eastern General Hospital,Kolkata,2025-03-02,2025-03-03,1,Employer
+PAT-0320,57,Female,A+,164.6,66.3,24.5,127,66,70,37.4,101.7,205,Former,No,No,Routine Checkup,Multivitamin,Outpatient,Coastal General Hospital,Chennai,2025-07-25,2025-07-25,0,Employer
+PAT-0321,41,Male,O+,179.3,97.4,30.3,134,73,79,37.5,198.5,144.5,Current,Yes,No,Routine Checkup,Multivitamin,Outpatient,Riverfront Medical,Kolkata,2025-04-06,2025-04-06,0,Private
+PAT-0322,39,Male,O+,172.9,91.7,30.7,156,97,69,37,191.1,147.9,Never,Yes,Yes,Hypertension,Amlodipine,Outpatient,Southview Hospital,Bengaluru,2025-03-04,2025-03-04,0,Employer
+PAT-0323,50,Male,A+,184.6,82.5,24.2,128,70,82,36.3,95.7,202.4,Current,No,No,Migraine,Sumatriptan,Emergency,Northstar Clinic,Delhi,2025-02-04,2025-02-10,6,Employer
+PAT-0324,68,Female,O+,160.2,68.2,26.6,112,79,61,37.1,83.9,172.6,Current,No,No,Migraine,Sumatriptan,Elective,Sahyadri Care Clinic,Pune,2025-03-14,2025-03-16,2,Government
+PAT-0325,32,Female,B-,156.2,54.2,22.2,170,106,70,36.9,90.1,180.9,Current,No,Yes,Asthma,Albuterol Inhaler,Elective,Western Heights Hospital,Pune,2025-09-01,2025-09-02,1,Private
+PAT-0326,16,Female,O+,145,60.3,28.7,123,73,76,36.1,107.4,125,Never,No,No,Asthma,Albuterol Inhaler,Elective,Garden City Medical,Bengaluru,2025-12-17,2025-12-19,2,Government
+PAT-0327,31,Female,A+,162.7,74.5,28.1,152,87,54,36.9,105.2,185.6,Current,No,Yes,Thyroid Disorder,Levothyroxine,Elective,Harbor Health Clinic,Mumbai,2025-09-30,2025-10-02,2,Private
+PAT-0328,31,Male,O+,170.8,64.9,22.2,124,68,77,36.3,177.1,189.8,Never,Yes,No,Type 2 Diabetes,Metformin,Emergency,City Care Hospital,Mumbai,2025-06-26,2025-06-30,4,Employer
+PAT-0329,21,Male,O+,168.2,62.7,22.2,122,80,68,37.1,103.1,187.4,Never,No,No,Asthma,Albuterol Inhaler,Elective,TechPark Health Center,Bengaluru,2025-07-30,2025-08-04,5,Government
+PAT-0330,5,Male,A+,136.6,44.2,23.7,134,74,90,36.7,71.6,199.2,Never,No,No,Coronary Artery Disease,Atorvastatin,Urgent,Harbor Health Clinic,Mumbai,2025-09-30,2025-10-07,7,Self-Pay
+PAT-0331,48,Female,B+,158.5,72.2,28.7,130,100,87,37.5,104.3,171.4,Current,No,Yes,Asthma,Albuterol Inhaler,Outpatient,Heritage Care Center,Kolkata,2025-11-13,2025-11-13,0,Government
+PAT-0332,37,Female,A+,151.6,76.6,33.3,109,79,62,36.2,80,173.1,Never,No,No,Arthritis,Naproxen,Urgent,Eastern General Hospital,Kolkata,2025-06-14,2025-06-16,2,Private
+PAT-0333,29,Male,A+,176.5,123,39.5,132,78,68,36.4,90.2,190.5,Current,No,No,Arthritis,Naproxen,Outpatient,Harbor Health Clinic,Mumbai,2025-04-26,2025-04-26,0,Private
+PAT-0334,55,Male,B+,171.5,93.5,31.8,159,84,79,37.3,97.7,180.2,Never,No,Yes,Migraine,Sumatriptan,Outpatient,Westgate Medical,Ahmedabad,2025-06-08,2025-06-08,0,Government
+PAT-0335,66,Female,B+,165.8,76.1,27.7,130,96,87,36.8,110.1,176.6,Never,No,Yes,Routine Checkup,Multivitamin,Outpatient,Sabarmati Health Center,Ahmedabad,2025-12-31,2025-12-31,0,Government
+PAT-0336,33,Female,O+,163.6,67.3,25.1,111,75,77,36.5,120,212.8,Current,Yes,No,Type 2 Diabetes,Metformin,Outpatient,Pearl Valley Medical,Hyderabad,2025-12-13,2025-12-13,0,Employer
+PAT-0337,56,Other,B+,169.7,80.5,28,124,88,79,37.6,165.4,185.2,Former,Yes,No,Routine Checkup,Multivitamin,Urgent,TechPark Health Center,Bengaluru,2025-03-21,2025-03-25,4,Employer
+PAT-0338,19,Male,B+,181.3,71.9,21.9,117,68,77,36.9,93.5,130.1,Never,No,No,Asthma,Albuterol Inhaler,Outpatient,Central Health Hub,Hyderabad,2025-07-06,2025-07-06,0,Private
+PAT-0339,25,Male,AB+,176.6,88.9,28.5,154,83,79,36.6,184.1,176.7,Never,Yes,Yes,Arthritis,Naproxen,Emergency,Sabarmati Health Center,Ahmedabad,2025-05-25,2025-06-03,9,Employer
+PAT-0340,32,Female,O+,162.2,78.4,29.8,112,82,81,37.2,88.3,243.1,Former,No,No,Arthritis,Naproxen,Elective,TechPark Health Center,Bengaluru,2025-08-21,2025-08-28,7,Employer
+PAT-0341,52,Female,A+,162.1,74.4,28.3,114,76,79,36.5,90.2,271.6,Former,No,No,Routine Checkup,Multivitamin,Urgent,Eastern General Hospital,Kolkata,2025-12-06,2025-12-11,5,Private
+PAT-0342,47,Male,AB-,177.5,76.6,24.3,120,74,67,36.8,78.9,163.6,Current,No,No,Routine Checkup,Multivitamin,Urgent,Harbor Health Clinic,Mumbai,2025-06-26,2025-07-03,7,Private
+PAT-0343,56,Female,A+,176.1,60.4,19.5,141,96,91,37.1,204.1,205.4,Never,Yes,Yes,Hypertension,Amlodipine,Outpatient,Westgate Medical,Ahmedabad,2025-02-02,2025-02-02,0,Government
+PAT-0344,66,Female,O+,162.2,57.6,21.9,172,86,86,36.4,100.2,209,Former,No,Yes,Asthma,Albuterol Inhaler,Urgent,Sahyadri Care Clinic,Pune,2025-05-30,2025-06-06,7,Government
+PAT-0345,8,Male,B-,149.5,55.7,24.9,103,65,85,36.1,98.1,228.1,Never,No,No,Routine Checkup,Multivitamin,Outpatient,Northstar Clinic,Delhi,2025-06-04,2025-06-04,0,Employer
+PAT-0346,48,Male,O-,184.2,65.6,19.3,138,86,72,37.3,83.6,199.1,Former,No,No,Routine Checkup,Multivitamin,Urgent,Civic Medical Hub,Pune,2025-08-07,2025-08-12,5,Private
+PAT-0347,26,Female,A+,160.6,65.2,25.3,113,74,76,36.9,82.3,187.4,Former,No,No,Arthritis,Naproxen,Urgent,Western Heights Hospital,Pune,2025-11-02,2025-11-07,5,Private
+PAT-0348,56,Female,O-,174.8,68.8,22.5,138,94,69,37.2,78.1,191.9,Current,No,Yes,Hypertension,Amlodipine,Outpatient,Metro Lifeline Institute,Delhi,2025-04-28,2025-04-28,0,Private
+PAT-0349,5,Male,O-,125.9,51.3,32.4,108,65,75,37,116.2,222.6,Never,No,No,Migraine,Sumatriptan,Emergency,Riverfront Medical,Kolkata,2025-11-01,2025-11-10,9,Employer
+PAT-0350,70,Male,B+,182,90.1,27.2,129,78,72,36.7,99.3,198.4,Former,No,No,Migraine,Sumatriptan,Elective,Civic Medical Hub,Pune,2025-01-06,2025-01-09,3,Employer
+PAT-0351,53,Male,O+,176.4,98,31.5,138,103,72,37.2,162.3,214.8,Former,Yes,Yes,Type 2 Diabetes,Metformin,Outpatient,Metro Lifeline Institute,Delhi,2025-06-14,2025-06-14,0,Employer
+PAT-0352,32,Female,A+,171.1,46.8,16,128,88,64,36.9,103.3,211.3,Never,No,No,Asthma,Albuterol Inhaler,Urgent,City Care Hospital,Mumbai,2025-06-07,2025-06-08,1,Government
+PAT-0353,51,Other,O+,179.3,66.2,20.6,124,73,79,36.5,70,208.2,Never,No,No,Coronary Artery Disease,Atorvastatin,Outpatient,Coastal General Hospital,Chennai,2025-12-27,2025-12-27,0,Private
+PAT-0354,70,Female,A+,160,71.2,27.8,122,79,78,36.6,107.8,205.7,Never,No,No,Routine Checkup,Multivitamin,Elective,Civic Medical Hub,Pune,2025-07-01,2025-07-04,3,Government
+PAT-0355,55,Male,B-,174.3,72.4,23.8,140,80,71,36.6,96.3,184.1,Never,No,Yes,Thyroid Disorder,Levothyroxine,Outpatient,Pearl Valley Medical,Hyderabad,2025-02-02,2025-02-02,0,Government
+PAT-0356,5,Other,A+,130.3,44.8,26.4,121,68,71,36.4,103.2,125,Never,No,No,Routine Checkup,Multivitamin,Elective,Prime Care Hospital,Ahmedabad,2025-02-24,2025-02-28,4,Employer
+PAT-0357,39,Other,O+,170.4,74.1,25.5,122,70,89,36.7,102.2,169.4,Former,No,No,Asthma,Albuterol Inhaler,Outpatient,Harbor Health Clinic,Mumbai,2025-01-13,2025-01-13,0,Private
+PAT-0358,72,Female,B+,179.3,78.5,24.4,127,67,77,36.8,103.8,166.3,Never,No,No,Asthma,Albuterol Inhaler,Outpatient,Westgate Medical,Ahmedabad,2025-01-30,2025-01-30,0,Government
+PAT-0359,46,Male,B+,173.5,87.9,29.2,122,66,76,36.6,198.9,179.6,Former,Yes,No,Migraine,Sumatriptan,Urgent,Southview Hospital,Bengaluru,2025-03-26,2025-03-31,5,Employer
+PAT-0360,85,Male,O+,167.3,96.3,34.4,138,90,87,37,93.1,191.7,Never,No,Yes,Thyroid Disorder,Levothyroxine,Elective,City Care Hospital,Mumbai,2025-11-04,2025-11-11,7,Private
+PAT-0361,36,Other,O-,167.1,86.2,30.9,113,84,60,36.7,174.8,165.2,Current,Yes,No,Migraine,Sumatriptan,Outpatient,Deccan Care Hospital,Hyderabad,2025-08-16,2025-08-16,0,Private
+PAT-0362,41,Female,O+,153,53.9,23,122,69,89,36.5,71.4,174.7,Current,No,No,Routine Checkup,Multivitamin,Outpatient,Deccan Care Hospital,Hyderabad,2025-05-26,2025-05-26,0,Private
+PAT-0363,42,Male,AB-,163,47.1,17.7,112,70,77,36.5,97.4,134.8,Never,No,No,Asthma,Albuterol Inhaler,Elective,Westgate Medical,Ahmedabad,2025-07-24,2025-07-27,3,Government
+PAT-0364,40,Female,B+,166.9,63.6,22.8,100,80,90,36.6,94.1,149.3,Former,No,No,Arthritis,Naproxen,Outpatient,Westgate Medical,Ahmedabad,2025-02-27,2025-02-27,0,Government
+PAT-0365,49,Male,O+,172,47.9,16.2,116,61,55,37.1,93.9,213.4,Former,No,No,Thyroid Disorder,Levothyroxine,Outpatient,Sahyadri Care Clinic,Pune,2025-11-14,2025-11-14,0,Government
+PAT-0366,31,Female,A+,177.3,93.9,29.9,111,82,78,36.9,94.1,128.3,Former,No,No,Thyroid Disorder,Levothyroxine,Urgent,City Care Hospital,Mumbai,2025-11-11,2025-11-16,5,Government
+PAT-0367,32,Female,O+,149.1,41,18.4,99,73,81,36.6,87.1,149.2,Former,No,No,Routine Checkup,Multivitamin,Emergency,Metro Lifeline Institute,Delhi,2025-10-16,2025-10-23,7,Self-Pay
+PAT-0368,28,Female,A-,164.6,58,21.4,122,80,68,36.8,95.8,143,Former,No,No,Asthma,Albuterol Inhaler,Elective,Westgate Medical,Ahmedabad,2025-02-26,2025-03-04,6,Private
+PAT-0369,45,Female,A-,165.2,47.4,17.4,131,101,71,36.9,81.7,222.2,Never,No,Yes,Hypertension,Amlodipine,Outpatient,Southview Hospital,Bengaluru,2025-06-01,2025-06-01,0,Private
+PAT-0370,51,Female,A-,164.1,92.3,34.3,128,71,90,37.1,169.3,214.3,Former,Yes,No,Type 2 Diabetes,Metformin,Outpatient,Coastal General Hospital,Chennai,2025-02-09,2025-02-09,0,Self-Pay
+PAT-0371,37,Male,O+,175.8,72,23.3,118,88,79,36.6,100.1,214.5,Never,No,No,Coronary Artery Disease,Atorvastatin,Elective,Riverfront Medical,Kolkata,2025-09-02,2025-09-06,4,Self-Pay
+PAT-0372,50,Male,B+,170.3,76.5,26.4,115,66,62,36.9,98.6,150.7,Never,No,No,Routine Checkup,Multivitamin,Emergency,Southview Hospital,Bengaluru,2025-03-27,2025-04-06,10,Government
+PAT-0373,60,Male,A+,162.3,50.3,19.1,122,69,73,36.4,100.1,171.1,Never,No,No,Arthritis,Naproxen,Outpatient,Western Heights Hospital,Pune,2025-12-26,2025-12-26,0,Employer
+PAT-0374,39,Female,O+,160.8,63.3,24.5,130,82,64,36.9,90.7,167.4,Current,No,No,Routine Checkup,Multivitamin,Elective,Westgate Medical,Ahmedabad,2025-06-01,2025-06-05,4,Employer
+PAT-0375,85,Male,O+,177.2,84.8,27,152,92,71,36.1,104.1,189.9,Never,No,Yes,Hypertension,Amlodipine,Outpatient,Marina Medical Center,Chennai,2025-05-09,2025-05-09,0,Private
+PAT-0376,46,Female,O-,171.6,47.1,16,112,79,69,37,82.9,234.5,Current,No,No,Routine Checkup,Multivitamin,Emergency,Pearl Valley Medical,Hyderabad,2025-12-23,2026-01-02,10,Self-Pay
+PAT-0377,30,Male,AB+,179.5,97.4,30.2,138,80,80,36.2,136.2,217.8,Current,Yes,No,Routine Checkup,Multivitamin,Urgent,Westside Medical Center,Mumbai,2025-09-13,2025-09-16,3,Self-Pay
+PAT-0378,80,Male,B-,182.6,110.3,33.1,110,70,81,36.7,96.6,214.5,Former,No,No,Thyroid Disorder,Levothyroxine,Urgent,Sabarmati Health Center,Ahmedabad,2025-05-14,2025-05-18,4,Private
+PAT-0379,54,Male,A+,179.1,78.9,24.6,147,94,98,36.6,86.4,166.5,Current,No,Yes,Hypertension,Amlodipine,Outpatient,Westside Medical Center,Mumbai,2025-02-12,2025-02-12,0,Employer
+PAT-0380,36,Female,O+,174.3,54.6,18,129,71,72,37,76.6,161,Never,No,No,Thyroid Disorder,Levothyroxine,Emergency,Civic Medical Hub,Pune,2025-12-24,2026-01-04,11,Private
+PAT-0381,37,Female,A+,153.8,40.1,17,100,80,82,37.5,89.8,188,Former,No,No,Coronary Artery Disease,Atorvastatin,Urgent,Prime Care Hospital,Ahmedabad,2025-05-09,2025-05-14,5,Private
+PAT-0382,29,Male,O+,171.8,73.5,24.9,122,70,85,36.5,87,158,Never,No,No,Migraine,Sumatriptan,Elective,Central Health Hub,Hyderabad,2025-09-25,2025-09-27,2,Private
+PAT-0383,35,Other,B+,166,97.3,35.3,104,68,78,37,109.8,187,Current,No,No,Arthritis,Naproxen,Urgent,Eastern General Hospital,Kolkata,2025-05-08,2025-05-13,5,Self-Pay
+PAT-0384,43,Female,AB+,163.8,60.6,22.6,137,72,69,37.1,87.9,190.1,Never,No,No,Asthma,Albuterol Inhaler,Urgent,TechPark Health Center,Bengaluru,2025-03-01,2025-03-05,4,Self-Pay
+PAT-0385,26,Male,AB+,179.5,72.4,22.5,121,78,87,37,87.5,181.9,Former,No,No,Migraine,Sumatriptan,Urgent,Deccan Care Hospital,Hyderabad,2025-04-30,2025-05-01,1,Employer
+PAT-0386,36,Female,B+,164.3,64.8,24,107,75,76,37.7,121.2,254.7,Never,No,No,Routine Checkup,Multivitamin,Urgent,Civic Medical Hub,Pune,2025-05-01,2025-05-02,1,Government
+PAT-0387,64,Male,O+,162.3,88,33.4,110,76,67,37,223.1,233.2,Current,Yes,No,Migraine,Sumatriptan,Outpatient,Westside Medical Center,Mumbai,2025-06-23,2025-06-23,0,Self-Pay
+PAT-0388,53,Male,O+,183.2,77.8,23.2,169,96,78,36.6,76.5,161.9,Former,No,Yes,Hypertension,Amlodipine,Outpatient,Prime Care Hospital,Ahmedabad,2025-11-11,2025-11-11,0,Government
+PAT-0389,11,Female,A+,153,58.6,25,104,85,81,36.7,93.2,211.5,Never,No,No,Arthritis,Naproxen,Outpatient,Prime Care Hospital,Ahmedabad,2025-07-05,2025-07-05,0,Private
+PAT-0390,23,Male,A+,170.4,93.6,32.2,118,72,83,36.1,96.7,202.7,Never,No,No,Arthritis,Naproxen,Urgent,Coastal General Hospital,Chennai,2025-03-19,2025-03-26,7,Self-Pay
+PAT-0391,51,Male,O-,184.2,77.4,22.8,130,70,66,37.6,176.4,193,Never,Yes,No,Type 2 Diabetes,Metformin,Urgent,Garden City Medical,Bengaluru,2025-01-16,2025-01-20,4,Employer
+PAT-0392,39,Female,B+,161.2,49.9,19.2,106,79,71,37.2,103.5,171.6,Former,No,No,Migraine,Sumatriptan,Emergency,Western Heights Hospital,Pune,2025-08-07,2025-08-14,7,Employer
+PAT-0393,47,Female,B+,163.5,55.9,20.9,132,66,90,37.2,82,210.3,Never,No,No,Asthma,Albuterol Inhaler,Elective,Heritage Care Center,Kolkata,2025-04-14,2025-04-19,5,Private
+PAT-0394,41,Female,O+,159.1,64.5,25.5,126,70,80,37.1,177.3,146,Former,Yes,No,Arthritis,Naproxen,Outpatient,Coastal General Hospital,Chennai,2025-08-12,2025-08-12,0,Private
+PAT-0395,46,Male,A+,179.7,72.9,22.6,99,63,91,36.8,80.6,245.4,Never,No,No,Routine Checkup,Multivitamin,Urgent,Riverfront Medical,Kolkata,2025-01-19,2025-01-20,1,Private
+PAT-0396,42,Female,O+,173.3,75.1,25,122,61,61,37.4,84.8,147,Never,No,No,Arthritis,Naproxen,Outpatient,Northstar Clinic,Delhi,2025-01-08,2025-01-08,0,Employer
+PAT-0397,41,Male,O+,192.8,64.5,17.4,170,96,82,36.5,91.3,230.7,Never,No,Yes,Arthritis,Naproxen,Outpatient,Riverfront Medical,Kolkata,2025-02-25,2025-02-25,0,Government
+PAT-0398,74,Male,A+,175.3,68,22.1,117,77,78,37.1,97.7,195.5,Never,No,No,Routine Checkup,Multivitamin,Outpatient,Westgate Medical,Ahmedabad,2025-05-09,2025-05-09,0,Private
+PAT-0399,41,Female,B+,168,72.6,25.7,155,96,72,36.2,209.6,205.3,Current,Yes,Yes,Arthritis,Naproxen,Urgent,Deccan Care Hospital,Hyderabad,2025-10-04,2025-10-05,1,Employer
+PAT-0400,46,Male,O+,173.9,76.7,25.4,156,98,66,36.4,182.3,183.9,Never,Yes,Yes,Hypertension,Amlodipine,Outpatient,Southview Hospital,Bengaluru,2025-10-06,2025-10-06,0,Private
+PAT-0401,63,Female,O+,154.6,58.3,24.4,139,97,79,36.7,85.5,170.5,Never,No,Yes,Hypertension,Amlodipine,Outpatient,Metro Lifeline Institute,Delhi,2025-12-04,2025-12-04,0,Government
+PAT-0402,41,Male,O-,176,87.8,28.3,116,77,64,36.1,102.4,181.6,Never,No,No,Thyroid Disorder,Levothyroxine,Elective,Deccan Care Hospital,Hyderabad,2025-03-17,2025-03-21,4,Employer
+PAT-0403,28,Female,B+,145.2,46.5,22.1,123,63,78,37,82.3,163.1,Never,No,No,Arthritis,Naproxen,Outpatient,Prime Care Hospital,Ahmedabad,2025-04-30,2025-04-30,0,Employer
+PAT-0404,65,Male,A+,163.7,62.7,23.4,148,88,66,37.3,94.2,195.8,Never,No,Yes,Asthma,Albuterol Inhaler,Emergency,Capital General Hospital,Delhi,2025-08-05,2025-08-17,12,Self-Pay
+PAT-0405,65,Female,AB-,157.5,70.9,28.6,99,79,75,36.7,202.8,180.3,Never,Yes,No,Arthritis,Naproxen,Outpatient,Deccan Care Hospital,Hyderabad,2025-10-19,2025-10-19,0,Self-Pay
+PAT-0406,25,Male,A+,177.4,81.8,26,100,74,74,37,109.4,184.4,Current,No,No,Migraine,Sumatriptan,Outpatient,Coastal General Hospital,Chennai,2025-11-26,2025-11-26,0,Private
+PAT-0407,53,Other,AB+,167.8,70.3,25,138,102,78,37,89.2,171.6,Current,No,Yes,Arthritis,Naproxen,Elective,Sunrise Clinic,Chennai,2025-09-02,2025-09-09,7,Employer
+PAT-0408,31,Female,B+,154.9,60.7,25.3,106,68,73,37,107,142.4,Never,No,No,Arthritis,Naproxen,Elective,Sabarmati Health Center,Ahmedabad,2025-02-25,2025-02-26,1,Private
+PAT-0409,66,Male,O+,188.3,81.6,23,114,68,81,37,98.1,154.7,Former,No,No,Routine Checkup,Multivitamin,Emergency,City Care Hospital,Mumbai,2025-07-17,2025-07-27,10,Private
+PAT-0410,54,Female,A+,157,59.4,24.1,129,88,70,36.4,102.6,193.4,Never,No,No,Migraine,Sumatriptan,Outpatient,Northstar Clinic,Delhi,2025-06-07,2025-06-07,0,Private
+PAT-0411,49,Female,A+,155.5,55.7,23,127,76,64,37.1,99.5,193.4,Former,No,No,Routine Checkup,Multivitamin,Elective,Civic Medical Hub,Pune,2025-08-31,2025-09-03,3,Private
+PAT-0412,32,Male,A+,167.1,82,29.4,113,82,68,36.6,85.1,154,Former,No,No,Arthritis,Naproxen,Elective,Metro Lifeline Institute,Delhi,2025-07-27,2025-07-28,1,Employer
+PAT-0413,54,Female,B+,157.7,59.2,23.8,116,76,78,37,79.6,231.7,Never,No,No,Arthritis,Naproxen,Urgent,Coastal General Hospital,Chennai,2025-09-02,2025-09-08,6,Self-Pay
+PAT-0414,21,Female,O+,162.3,54.1,20.5,122,70,64,37.1,94.9,149.9,Never,No,No,Routine Checkup,Multivitamin,Emergency,Capital General Hospital,Delhi,2025-09-04,2025-09-14,10,Private
+PAT-0415,85,Female,A+,146.8,46.2,21.4,115,73,57,36.8,101,158.1,Never,No,No,Routine Checkup,Multivitamin,Emergency,Central Health Hub,Hyderabad,2025-07-11,2025-07-20,9,Government
+PAT-0416,70,Female,AB+,164.1,50.2,18.6,153,90,65,37.2,101,235.7,Current,No,Yes,Coronary Artery Disease,Atorvastatin,Elective,Marina Medical Center,Chennai,2025-03-16,2025-03-20,4,Self-Pay
+PAT-0417,50,Male,O-,163.9,63.6,23.7,149,102,66,36.7,174.7,167,Former,Yes,Yes,Hypertension,Amlodipine,Outpatient,Metro Lifeline Institute,Delhi,2025-03-06,2025-03-06,0,Private
+PAT-0418,52,Female,AB+,162.3,85.4,32.4,161,94,77,37.2,93.8,167,Current,No,Yes,Hypertension,Amlodipine,Elective,Westside Medical Center,Mumbai,2025-10-28,2025-10-30,2,Employer
+PAT-0419,44,Male,O-,170.5,82.7,28.4,113,84,62,36.9,101.1,145,Current,No,No,Asthma,Albuterol Inhaler,Outpatient,Westgate Medical,Ahmedabad,2025-10-07,2025-10-07,0,Employer
+PAT-0420,39,Female,A+,158.4,58.5,23.3,113,88,86,37.2,220.8,181.6,Former,Yes,No,Type 2 Diabetes,Metformin,Elective,Westside Medical Center,Mumbai,2025-02-14,2025-02-21,7,Employer
+PAT-0421,18,Female,O+,152.2,51.2,22.1,116,63,85,37.2,97.9,246.2,Never,No,No,Asthma,Albuterol Inhaler,Outpatient,Sunrise Clinic,Chennai,2025-10-31,2025-10-31,0,Employer
+PAT-0422,27,Male,O+,180.5,87.5,26.9,105,71,78,37.2,106.5,191.3,Never,No,No,Arthritis,Naproxen,Elective,Westside Medical Center,Mumbai,2025-10-23,2025-10-24,1,Government
+PAT-0423,53,Female,O+,152,46.8,20.3,145,101,94,36.8,90.8,177.4,Never,No,Yes,Hypertension,Amlodipine,Urgent,Central Health Hub,Hyderabad,2025-08-04,2025-08-10,6,Self-Pay
+PAT-0424,8,Female,A+,140.1,52.5,26.7,103,81,68,36.8,78.6,193.3,Never,No,No,Coronary Artery Disease,Atorvastatin,Urgent,Civic Medical Hub,Pune,2025-12-30,2025-12-31,1,Government
+PAT-0425,55,Male,O-,195.8,104.9,27.4,130,76,89,37.1,105.1,190.8,Never,No,No,Arthritis,Naproxen,Urgent,Metro Lifeline Institute,Delhi,2025-01-06,2025-01-10,4,Private
+PAT-0426,65,Female,O+,168.3,79.2,28,151,98,83,36.7,95,181.5,Former,No,Yes,Hypertension,Amlodipine,Outpatient,Sunrise Clinic,Chennai,2025-11-19,2025-11-19,0,Private
+PAT-0427,52,Female,A+,162.5,67.4,25.5,147,87,68,36.3,75,176.5,Current,No,Yes,Hypertension,Amlodipine,Elective,Metro Lifeline Institute,Delhi,2025-07-16,2025-07-19,3,Private
+PAT-0428,39,Male,O+,181.8,81.6,24.7,108,85,75,37,99,190.5,Current,No,No,Routine Checkup,Multivitamin,Emergency,Sabarmati Health Center,Ahmedabad,2025-08-30,2025-09-11,12,Private
+PAT-0429,44,Female,AB+,149.9,53.2,23.7,143,89,79,36.8,91.1,137.2,Never,No,Yes,Hypertension,Amlodipine,Urgent,Sahyadri Care Clinic,Pune,2025-07-23,2025-07-30,7,Private
+PAT-0430,48,Male,A-,165.7,66.1,24.1,126,73,71,36.7,83.8,140.1,Former,No,No,Routine Checkup,Multivitamin,Outpatient,Southview Hospital,Bengaluru,2025-10-10,2025-10-10,0,Employer
+PAT-0431,60,Female,B+,161.8,71.2,27.2,161,83,65,36.7,91.8,232.3,Current,No,Yes,Hypertension,Amlodipine,Elective,Eastern General Hospital,Kolkata,2025-11-06,2025-11-10,4,Self-Pay
+PAT-0432,5,Female,A+,134.7,29,16,126,69,86,36.9,100.9,181,Never,No,No,Migraine,Sumatriptan,Emergency,Harbor Health Clinic,Mumbai,2025-10-31,2025-11-06,6,Employer
+PAT-0433,57,Female,O+,171.2,86.7,29.6,114,72,73,36.5,77.3,166.4,Former,No,No,Asthma,Albuterol Inhaler,Urgent,Civic Medical Hub,Pune,2025-01-07,2025-01-10,3,Employer
+PAT-0434,16,Female,B-,158,65,26,122,72,77,36.8,99.7,207.2,Never,No,No,Asthma,Albuterol Inhaler,Outpatient,Deccan Care Hospital,Hyderabad,2025-03-25,2025-03-25,0,Private
+PAT-0435,29,Female,O+,162.5,58.4,22.1,124,78,77,36.8,70,178.4,Former,No,No,Arthritis,Naproxen,Outpatient,TechPark Health Center,Bengaluru,2025-12-18,2025-12-18,0,Employer
+PAT-0436,34,Male,O+,169.7,73.7,25.6,111,76,70,36.9,102.3,154.2,Current,No,No,Thyroid Disorder,Levothyroxine,Elective,Pearl Valley Medical,Hyderabad,2025-06-24,2025-06-25,1,Employer
+PAT-0437,43,Female,A-,166.3,88.8,32.1,123,74,92,37.4,90.8,174.1,Never,No,No,Routine Checkup,Multivitamin,Outpatient,Prime Care Hospital,Ahmedabad,2025-10-21,2025-10-21,0,Employer
+PAT-0438,35,Male,A+,171,84.7,29,111,84,75,36.8,93.9,208.4,Former,No,No,Routine Checkup,Multivitamin,Emergency,Sabarmati Health Center,Ahmedabad,2025-04-24,2025-05-01,7,Government
+PAT-0439,48,Male,A+,172.5,64.1,21.5,115,85,78,36.7,101.8,192,Current,No,No,Coronary Artery Disease,Atorvastatin,Urgent,Deccan Care Hospital,Hyderabad,2025-10-05,2025-10-11,6,Private
+PAT-0440,53,Female,A+,160.5,79,30.7,137,89,78,37.3,174.8,212.8,Former,Yes,Yes,Thyroid Disorder,Levothyroxine,Elective,Capital General Hospital,Delhi,2025-01-14,2025-01-15,1,Self-Pay
+PAT-0441,33,Male,A+,185.8,99.4,28.8,125,76,70,37,89.3,145.1,Never,No,No,Routine Checkup,Multivitamin,Outpatient,Westside Medical Center,Mumbai,2025-11-16,2025-11-16,0,Government
+PAT-0442,39,Female,O+,163.8,66.7,24.9,116,78,68,36.5,98,228.8,Never,No,No,Asthma,Albuterol Inhaler,Urgent,Civic Medical Hub,Pune,2025-07-08,2025-07-14,6,Government
+PAT-0443,30,Female,B+,162.4,62.8,23.8,132,76,55,36.7,98.8,180.2,Never,No,No,Migraine,Sumatriptan,Elective,Coastal General Hospital,Chennai,2025-02-27,2025-03-03,4,Private
+PAT-0444,31,Male,A+,173.1,76.3,25.5,118,82,68,37.2,146.7,219.1,Never,Yes,No,Migraine,Sumatriptan,Outpatient,Deccan Care Hospital,Hyderabad,2025-01-23,2025-01-23,0,Private
+PAT-0445,41,Male,O+,161.8,57.5,22,143,83,88,36.5,95.9,182,Former,No,Yes,Thyroid Disorder,Levothyroxine,Emergency,Civic Medical Hub,Pune,2025-12-25,2025-12-27,2,Government
+PAT-0446,53,Female,O+,156.8,45.8,18.6,104,74,83,36.7,77.2,210.4,Former,No,No,Routine Checkup,Multivitamin,Outpatient,Heritage Care Center,Kolkata,2025-08-18,2025-08-18,0,Employer
+PAT-0447,6,Female,A+,141.3,53.1,26.6,127,74,81,36.5,100.7,161.7,Never,No,No,Arthritis,Naproxen,Outpatient,Southview Hospital,Bengaluru,2025-01-02,2025-01-02,0,Private
+PAT-0448,55,Female,O+,158.4,40.1,16,124,67,67,36.2,107,180.9,Never,No,No,Migraine,Sumatriptan,Outpatient,Sahyadri Care Clinic,Pune,2025-12-04,2025-12-04,0,Government
+PAT-0449,5,Male,A+,128.4,43.7,26.5,115,74,76,36.8,85.1,160.9,Never,No,No,Coronary Artery Disease,Atorvastatin,Elective,Marina Medical Center,Chennai,2025-10-24,2025-10-31,7,Self-Pay
+PAT-0450,52,Female,B+,145.7,62.4,29.4,102,81,67,36.4,91.3,169.5,Never,No,No,Routine Checkup,Multivitamin,Urgent,Capital General Hospital,Delhi,2025-11-16,2025-11-20,4,Employer
+PAT-0451,63,Male,A+,176.2,96.6,31.1,132,81,77,36.6,115.5,232.9,Never,No,No,Routine Checkup,Multivitamin,Outpatient,Westgate Medical,Ahmedabad,2025-08-18,2025-08-18,0,Self-Pay
+PAT-0452,57,Female,O-,171.5,90.3,30.7,124,83,76,36.8,80.8,216.3,Former,No,No,Routine Checkup,Multivitamin,Urgent,Civic Medical Hub,Pune,2025-11-03,2025-11-06,3,Employer
+PAT-0453,24,Male,B+,164.1,51.4,19.1,113,80,57,36.3,106.3,157.9,Former,No,No,Arthritis,Naproxen,Emergency,Capital General Hospital,Delhi,2025-11-26,2025-11-28,2,Government
+PAT-0454,53,Male,A+,188.6,71.6,20.1,98,78,81,36.9,77.6,245.2,Never,No,No,Routine Checkup,Multivitamin,Elective,Capital General Hospital,Delhi,2025-09-22,2025-09-25,3,Self-Pay
+PAT-0455,14,Male,AB+,157.1,62.8,25.4,122,76,81,36.2,102.4,176.4,Never,No,No,Routine Checkup,Multivitamin,Urgent,Northstar Clinic,Delhi,2025-12-19,2025-12-25,6,Employer
+PAT-0456,30,Male,A+,166.6,83.5,30.1,114,69,57,36.9,184.7,165.7,Never,Yes,No,Type 2 Diabetes,Metformin,Urgent,Riverfront Medical,Kolkata,2025-10-07,2025-10-09,2,Private
+PAT-0457,25,Male,O+,165,85,31.2,131,88,81,36.6,157.6,195.7,Current,Yes,No,Type 2 Diabetes,Metformin,Elective,Westgate Medical,Ahmedabad,2025-06-26,2025-06-29,3,Employer
+PAT-0458,74,Female,A+,172.8,90.1,30.2,116,75,71,36.4,139.6,213.4,Former,Yes,No,Migraine,Sumatriptan,Urgent,Prime Care Hospital,Ahmedabad,2025-08-15,2025-08-20,5,Private
+PAT-0459,47,Male,B+,176,98.2,31.7,121,78,101,37.2,145.7,183.1,Never,Yes,No,Type 2 Diabetes,Metformin,Urgent,Riverfront Medical,Kolkata,2025-09-12,2025-09-17,5,Self-Pay
+PAT-0460,79,Female,O+,145.3,37.4,17.7,124,85,81,36.6,189,187.9,Former,Yes,No,Type 2 Diabetes,Metformin,Outpatient,Harbor Health Clinic,Mumbai,2025-07-09,2025-07-09,0,Government
+PAT-0461,43,Female,A+,166,53,19.2,114,74,76,37.1,78.6,169.3,Never,No,No,Thyroid Disorder,Levothyroxine,Urgent,Coastal General Hospital,Chennai,2025-10-27,2025-10-31,4,Private
+PAT-0462,65,Male,B+,177.6,64.3,20.4,107,67,54,36.4,166.3,200.9,Former,Yes,No,Asthma,Albuterol Inhaler,Elective,City Care Hospital,Mumbai,2025-07-11,2025-07-12,1,Private
+PAT-0463,43,Male,B+,168.5,80.2,28.2,164,95,79,36.1,73.3,161.1,Never,No,Yes,Hypertension,Amlodipine,Outpatient,Sahyadri Care Clinic,Pune,2025-12-06,2025-12-06,0,Private
+PAT-0464,23,Female,O+,169,81,28.4,123,77,77,36.7,95,193.9,Former,No,No,Migraine,Sumatriptan,Outpatient,Northstar Clinic,Delhi,2025-06-02,2025-06-02,0,Government
+PAT-0465,79,Female,B+,151.2,56.6,24.8,105,68,82,36.7,107.4,190.8,Never,No,No,Asthma,Albuterol Inhaler,Elective,Coastal General Hospital,Chennai,2025-09-04,2025-09-06,2,Employer
+PAT-0466,17,Female,A+,154.1,57.1,24,95,66,74,37.2,92.1,137.6,Never,No,No,Asthma,Albuterol Inhaler,Elective,Westgate Medical,Ahmedabad,2025-07-19,2025-07-24,5,Government
+PAT-0467,41,Female,A+,165.4,65.8,24.1,95,75,60,36.8,95.5,178.6,Never,No,No,Routine Checkup,Multivitamin,Elective,Sabarmati Health Center,Ahmedabad,2025-03-22,2025-03-26,4,Private
+PAT-0468,49,Male,O+,183.5,118.6,35.2,124,71,76,36.7,87.1,183.9,Current,No,No,Thyroid Disorder,Levothyroxine,Elective,Central Health Hub,Hyderabad,2025-11-03,2025-11-08,5,Private
+PAT-0469,39,Female,B+,166.4,95.4,34.5,111,87,65,36.6,108.2,176.5,Current,No,No,Arthritis,Naproxen,Emergency,Sabarmati Health Center,Ahmedabad,2025-03-16,2025-03-22,6,Self-Pay
+PAT-0470,52,Other,B-,173,100.5,33.6,112,68,79,36.8,227.4,166.3,Current,Yes,No,Type 2 Diabetes,Metformin,Elective,Sahyadri Care Clinic,Pune,2025-03-22,2025-03-29,7,Private
+PAT-0471,24,Male,B+,164.2,48.8,18.1,112,75,77,37,70,206.3,Never,No,No,Arthritis,Naproxen,Urgent,Central Health Hub,Hyderabad,2025-10-22,2025-10-26,4,Employer
+PAT-0472,30,Male,B-,170.2,65.2,22.5,112,75,76,36.8,93.5,204.2,Never,No,No,Coronary Artery Disease,Atorvastatin,Urgent,Garden City Medical,Bengaluru,2025-08-14,2025-08-20,6,Private
+PAT-0473,44,Female,O+,163.5,64.4,24.1,101,80,78,36.6,81.8,176,Former,No,No,Arthritis,Naproxen,Urgent,Pearl Valley Medical,Hyderabad,2025-02-24,2025-02-26,2,Private
+PAT-0474,51,Female,B+,173.9,67.2,22.2,167,89,94,36.2,104.5,233.5,Never,No,Yes,Asthma,Albuterol Inhaler,Urgent,Sunrise Clinic,Chennai,2025-11-01,2025-11-05,4,Employer
+PAT-0475,16,Female,O+,162.2,59.7,22.7,105,75,64,36.8,79.3,139.9,Never,No,No,Routine Checkup,Multivitamin,Outpatient,Deccan Care Hospital,Hyderabad,2025-01-17,2025-01-17,0,Private
+PAT-0476,54,Female,B+,160.8,65.1,25.2,116,74,86,36.6,121.2,189.7,Never,Yes,No,Type 2 Diabetes,Metformin,Elective,Marina Medical Center,Chennai,2025-08-14,2025-08-18,4,Self-Pay
+PAT-0477,54,Male,A-,175.6,117.7,38.2,137,75,88,36.6,99.2,235.6,Never,No,No,Coronary Artery Disease,Atorvastatin,Outpatient,Marina Medical Center,Chennai,2025-07-25,2025-07-25,0,Private
+PAT-0478,29,Female,B+,166.8,77.5,27.9,112,81,75,36.7,113,171.8,Never,No,No,Arthritis,Naproxen,Urgent,Harbor Health Clinic,Mumbai,2025-05-04,2025-05-06,2,Employer
+PAT-0479,27,Female,A+,152.6,58,24.9,111,88,78,37.1,101.9,153.1,Current,No,No,Routine Checkup,Multivitamin,Outpatient,Central Health Hub,Hyderabad,2025-08-11,2025-08-11,0,Self-Pay
+PAT-0480,56,Male,O+,175.1,81.6,26.6,121,76,59,37,91.4,168.6,Current,No,No,Coronary Artery Disease,Atorvastatin,Elective,Northstar Clinic,Delhi,2025-06-22,2025-06-24,2,Private
+PAT-0481,41,Male,A+,173.5,67.3,22.4,118,81,74,36.2,102.8,202.4,Former,No,No,Asthma,Albuterol Inhaler,Outpatient,Pearl Valley Medical,Hyderabad,2025-07-12,2025-07-12,0,Government
+PAT-0482,13,Male,AB+,158.9,57.1,22.6,133,83,77,36.1,82.5,153.9,Never,No,Yes,Routine Checkup,Multivitamin,Urgent,Riverfront Medical,Kolkata,2025-09-21,2025-09-23,2,Government
+PAT-0483,66,Female,B+,158.6,55.3,22,130,84,71,37.2,100.5,180.6,Never,No,No,Routine Checkup,Multivitamin,Emergency,Marina Medical Center,Chennai,2025-05-18,2025-05-28,10,Private
+PAT-0484,37,Male,B+,170.4,67.5,23.2,122,79,63,36.4,103.5,205.1,Never,No,No,Asthma,Albuterol Inhaler,Outpatient,Pearl Valley Medical,Hyderabad,2025-03-05,2025-03-05,0,Private
+PAT-0485,24,Female,O+,161.3,65.2,25.1,97,76,78,37.3,91,190.2,Never,No,No,Arthritis,Naproxen,Outpatient,TechPark Health Center,Bengaluru,2025-09-09,2025-09-09,0,Government
+PAT-0486,42,Female,O+,149.9,57.9,25.8,108,73,69,36.3,97,212.9,Current,No,No,Thyroid Disorder,Levothyroxine,Outpatient,Sabarmati Health Center,Ahmedabad,2025-12-21,2025-12-21,0,Employer
+PAT-0487,55,Female,A+,155.3,60,24.9,148,92,72,36.9,85.3,207.9,Former,No,Yes,Hypertension,Amlodipine,Outpatient,Westgate Medical,Ahmedabad,2025-10-12,2025-10-12,0,Private
+PAT-0488,45,Female,O+,166.7,67.2,24.2,128,60,75,37.4,90.6,209.6,Former,No,No,Routine Checkup,Multivitamin,Elective,Civic Medical Hub,Pune,2025-05-09,2025-05-15,6,Government
+PAT-0489,59,Male,A+,163.6,53.4,20,115,77,65,36.7,158.8,205.9,Former,Yes,No,Type 2 Diabetes,Metformin,Outpatient,City Care Hospital,Mumbai,2025-05-21,2025-05-21,0,Government
+PAT-0490,48,Female,B+,158.2,40,16,108,69,54,36.2,108,232.7,Never,No,No,Routine Checkup,Multivitamin,Emergency,Garden City Medical,Bengaluru,2025-08-03,2025-08-05,2,Private
+PAT-0491,49,Female,B+,157.2,65.8,26.6,118,88,82,36.6,198.9,173.8,Never,Yes,No,Type 2 Diabetes,Metformin,Elective,Sahyadri Care Clinic,Pune,2025-01-24,2025-01-30,6,Employer
+PAT-0492,38,Male,AB+,177.1,79.1,25.2,136,74,87,36.9,73.9,125,Former,No,No,Arthritis,Naproxen,Emergency,Southview Hospital,Bengaluru,2025-06-11,2025-06-20,9,Self-Pay
+PAT-0493,41,Female,A+,169.9,66.6,23.1,144,83,68,37.3,109.9,187.5,Current,No,Yes,Hypertension,Amlodipine,Elective,Civic Medical Hub,Pune,2025-03-12,2025-03-19,7,Private
+PAT-0494,85,Female,O+,161,65.9,25.4,108,73,74,36.8,92.1,190,Current,No,No,Routine Checkup,Multivitamin,Outpatient,Central Health Hub,Hyderabad,2025-10-25,2025-10-25,0,Self-Pay
+PAT-0495,30,Male,O+,173,116.6,39,118,72,61,36.6,93.1,227.1,Never,No,No,Routine Checkup,Multivitamin,Outpatient,Sahyadri Care Clinic,Pune,2025-02-20,2025-02-20,0,Government
+PAT-0496,50,Female,B-,162.2,64.3,24.4,117,67,71,36.8,93.6,215.7,Former,No,No,Asthma,Albuterol Inhaler,Emergency,Metro Lifeline Institute,Delhi,2025-02-02,2025-02-11,9,Self-Pay
+PAT-0497,56,Male,O+,170,75.1,26,120,81,99,36.7,109.5,176.7,Never,No,No,Arthritis,Naproxen,Outpatient,Westgate Medical,Ahmedabad,2025-12-24,2025-12-24,0,Private
+PAT-0498,62,Female,A+,163.7,66.7,24.9,99,73,59,36.6,129.2,178.3,Never,Yes,No,Type 2 Diabetes,Metformin,Elective,Harbor Health Clinic,Mumbai,2025-11-22,2025-11-27,5,Private
+PAT-0499,73,Female,O-,159.9,53.2,20.8,112,75,75,37.4,82.9,190.5,Never,No,No,Thyroid Disorder,Levothyroxine,Elective,Pearl Valley Medical,Hyderabad,2025-01-22,2025-01-29,7,Government
+PAT-0500,36,Male,A+,183.7,86.1,25.5,111,83,84,36.1,91.4,173.9,Former,No,No,Migraine,Sumatriptan,Emergency,Prime Care Hospital,Ahmedabad,2025-08-28,2025-09-06,9,Government
+PAT-0501,38,Male,B+,178.3,67,21.1,119,82,78,36.3,108.7,181.7,Never,No,No,Asthma,Albuterol Inhaler,Outpatient,Westgate Medical,Ahmedabad,2025-09-22,2025-09-22,0,Private
+PAT-0502,47,Male,A+,177.5,58.7,18.6,116,69,93,36.5,98.6,152.1,Never,No,No,Routine Checkup,Multivitamin,Urgent,Eastern General Hospital,Kolkata,2025-01-14,2025-01-18,4,Self-Pay
+PAT-0503,29,Female,O+,157.8,51.3,20.6,112,71,54,36.5,100.6,182.6,Never,No,No,Arthritis,Naproxen,Elective,City Care Hospital,Mumbai,2025-08-20,2025-08-22,2,Employer
+PAT-0504,28,Male,B+,175.2,83.8,27.3,110,60,66,36.3,92.8,172.6,Never,No,No,Migraine,Sumatriptan,Outpatient,Sabarmati Health Center,Ahmedabad,2025-09-20,2025-09-20,0,Government
+PAT-0505,36,Female,A+,150.7,62.7,27.6,143,85,67,36.6,94.5,162.5,Former,No,Yes,Migraine,Sumatriptan,Outpatient,Capital General Hospital,Delhi,2025-05-29,2025-05-29,0,Employer
+PAT-0506,59,Female,AB+,151.1,66.5,29.1,151,103,72,36.7,105.2,209.4,Never,No,Yes,Hypertension,Amlodipine,Urgent,Sabarmati Health Center,Ahmedabad,2025-03-05,2025-03-06,1,Self-Pay
+PAT-0507,29,Female,AB+,160.6,67.9,26.3,123,88,86,37,92.8,141.6,Never,No,No,Coronary Artery Disease,Atorvastatin,Urgent,Sabarmati Health Center,Ahmedabad,2025-11-30,2025-12-04,4,Employer
+PAT-0508,55,Male,B-,171.2,89.4,30.5,160,101,71,36.2,86.2,211.6,Never,No,Yes,Hypertension,Amlodipine,Outpatient,Westside Medical Center,Mumbai,2025-06-05,2025-06-05,0,Self-Pay
+PAT-0509,65,Female,AB+,155.2,72.8,30.2,95,75,57,36.8,75.9,247.4,Former,No,No,Asthma,Albuterol Inhaler,Outpatient,Prime Care Hospital,Ahmedabad,2025-08-21,2025-08-21,0,Private
+PAT-0510,33,Male,O+,173.4,95.1,31.6,133,88,94,36.6,104.2,179.8,Never,No,No,Coronary Artery Disease,Atorvastatin,Elective,Metro Lifeline Institute,Delhi,2025-06-08,2025-06-12,4,Private
+PAT-0511,57,Male,A+,163.1,76.8,28.9,160,106,72,36.4,90.2,187.1,Current,No,Yes,Hypertension,Amlodipine,Emergency,Deccan Care Hospital,Hyderabad,2025-07-23,2025-08-01,9,Private
+PAT-0512,57,Female,B+,164.3,67.7,25.1,140,90,73,36.6,188.4,228.4,Never,Yes,Yes,Type 2 Diabetes,Metformin,Urgent,City Care Hospital,Mumbai,2025-11-05,2025-11-11,6,Private
+PAT-0513,57,Male,A-,169.4,68.9,24,124,80,62,36.6,81.2,206,Never,No,No,Migraine,Sumatriptan,Outpatient,Harbor Health Clinic,Mumbai,2025-12-13,2025-12-13,0,Private
+PAT-0514,7,Male,B+,143.2,52.5,25.6,118,78,82,37.5,77.9,143.6,Never,No,No,Migraine,Sumatriptan,Elective,Western Heights Hospital,Pune,2025-01-30,2025-02-02,3,Self-Pay
+PAT-0515,31,Male,O+,184.2,77.8,22.9,109,75,66,36.7,84.6,213.6,Never,No,No,Migraine,Sumatriptan,Elective,Harbor Health Clinic,Mumbai,2025-07-22,2025-07-24,2,Government
+PAT-0516,37,Female,A+,161.4,72.1,27.7,110,84,81,36.5,92.1,175,Never,No,No,Asthma,Albuterol Inhaler,Elective,Western Heights Hospital,Pune,2025-02-19,2025-02-22,3,Private
+PAT-0517,51,Female,B+,165.9,83.2,30.2,133,89,88,36.6,113.2,205.5,Current,No,Yes,Thyroid Disorder,Levothyroxine,Outpatient,Sahyadri Care Clinic,Pune,2025-07-22,2025-07-22,0,Government
+PAT-0518,56,Female,A+,145.8,47.1,22.2,126,80,70,36.6,70.8,214,Never,No,No,Arthritis,Naproxen,Elective,City Care Hospital,Mumbai,2025-08-30,2025-08-31,1,Self-Pay
+PAT-0519,69,Female,B+,156.9,69.6,28.3,115,68,57,36.8,226,195,Former,Yes,No,Routine Checkup,Multivitamin,Urgent,Northstar Clinic,Delhi,2025-08-20,2025-08-27,7,Employer
+PAT-0520,36,Male,B+,182.4,85.4,25.7,114,75,69,36.5,104.9,183.4,Never,No,No,Routine Checkup,Multivitamin,Emergency,Southview Hospital,Bengaluru,2025-06-15,2025-06-22,7,Employer
+PAT-0521,54,Female,O+,162.9,61.9,23.3,146,102,87,37.6,90.9,199.7,Never,No,Yes,Hypertension,Amlodipine,Elective,Northstar Clinic,Delhi,2025-04-16,2025-04-18,2,Private
+PAT-0522,21,Female,B+,157.7,53.9,21.7,138,91,68,37.1,88.1,172.6,Former,No,Yes,Hypertension,Amlodipine,Urgent,TechPark Health Center,Bengaluru,2025-09-26,2025-09-27,1,Private
+PAT-0523,57,Female,A+,166.1,67.9,24.6,133,96,70,36.7,96.3,176.2,Current,No,Yes,Hypertension,Amlodipine,Outpatient,Pearl Valley Medical,Hyderabad,2025-09-06,2025-09-06,0,Private
+PAT-0524,45,Female,O+,166.5,81.9,29.5,116,71,80,36.9,97.7,201.1,Current,No,No,Routine Checkup,Multivitamin,Urgent,Northstar Clinic,Delhi,2025-09-18,2025-09-24,6,Employer
+PAT-0525,12,Male,A+,164.7,54.6,20.1,119,75,62,37.1,89.9,187.3,Never,No,No,Asthma,Albuterol Inhaler,Elective,Sunrise Clinic,Chennai,2025-09-24,2025-09-27,3,Employer
+PAT-0526,21,Male,A+,159.9,61.4,24,113,65,66,36.7,99.2,154.7,Former,No,No,Asthma,Albuterol Inhaler,Outpatient,Southview Hospital,Bengaluru,2025-05-02,2025-05-02,0,Government
+PAT-0527,24,Male,O+,171.4,76.9,26.2,161,106,77,37.1,120.5,173.5,Former,No,Yes,Migraine,Sumatriptan,Outpatient,Prime Care Hospital,Ahmedabad,2025-02-22,2025-02-22,0,Private
+PAT-0528,9,Female,A+,154.9,56.7,23.6,113,68,72,36.1,73.3,161.1,Never,No,No,Asthma,Albuterol Inhaler,Outpatient,Southview Hospital,Bengaluru,2025-12-27,2025-12-27,0,Employer
+PAT-0529,56,Male,AB-,178,81.1,25.6,120,71,75,37.2,91.8,225.2,Never,No,No,Arthritis,Naproxen,Outpatient,Westside Medical Center,Mumbai,2025-02-03,2025-02-03,0,Private
+PAT-0530,54,Female,B+,162.9,63.4,23.9,127,69,66,36.9,82.3,195.9,Current,No,No,Routine Checkup,Multivitamin,Elective,Metro Lifeline Institute,Delhi,2025-08-17,2025-08-22,5,Employer
+PAT-0531,44,Male,O+,172.6,88.9,29.8,121,79,76,37.6,136.9,171.4,Never,Yes,No,Type 2 Diabetes,Metformin,Elective,City Care Hospital,Mumbai,2025-12-18,2025-12-20,2,Government
+PAT-0532,10,Other,A+,158.3,61.3,24.5,123,79,91,36.6,103.2,183.8,Never,No,No,Routine Checkup,Multivitamin,Outpatient,Garden City Medical,Bengaluru,2025-03-31,2025-03-31,0,Private
+PAT-0533,46,Male,O+,177.5,72,22.9,130,92,71,36.5,87.2,176.5,Never,No,Yes,Thyroid Disorder,Levothyroxine,Outpatient,Heritage Care Center,Kolkata,2025-05-03,2025-05-03,0,Government
+PAT-0534,35,Female,O+,157.4,65.1,26.3,102,77,63,37.1,91.2,138.3,Current,No,No,Routine Checkup,Multivitamin,Outpatient,Deccan Care Hospital,Hyderabad,2025-11-22,2025-11-22,0,Government
+PAT-0535,37,Female,O+,166.3,57,20.6,121,87,69,36.9,222.2,179.7,Never,Yes,No,Type 2 Diabetes,Metformin,Outpatient,Eastern General Hospital,Kolkata,2025-05-15,2025-05-15,0,Self-Pay
+PAT-0536,52,Male,A+,194.8,72.2,19,125,70,85,37,81,211.9,Never,No,No,Thyroid Disorder,Levothyroxine,Outpatient,Coastal General Hospital,Chennai,2025-10-15,2025-10-15,0,Private
+PAT-0537,19,Female,O+,154.7,61.3,25.6,109,82,59,36.9,95.3,125,Never,No,No,Arthritis,Naproxen,Outpatient,Southview Hospital,Bengaluru,2025-06-21,2025-06-21,0,Self-Pay
+PAT-0538,45,Female,AB+,154.8,68.7,28.7,114,74,70,37.6,110.1,163.7,Never,No,No,Routine Checkup,Multivitamin,Urgent,Pearl Valley Medical,Hyderabad,2025-07-27,2025-07-29,2,Employer
+PAT-0539,53,Male,AB+,160.1,67.8,26.5,113,66,79,36.8,104.2,227.5,Former,No,No,Asthma,Albuterol Inhaler,Elective,Harbor Health Clinic,Mumbai,2025-07-20,2025-07-25,5,Private
+PAT-0540,53,Male,A+,170.4,88.5,30.5,169,96,79,36.9,170.4,196.7,Never,Yes,Yes,Routine Checkup,Multivitamin,Emergency,Capital General Hospital,Delhi,2025-04-19,2025-04-29,10,Government
+PAT-0541,5,Female,B+,128.3,37.9,23,109,73,75,36.3,91.3,191.6,Never,No,No,Routine Checkup,Multivitamin,Outpatient,Civic Medical Hub,Pune,2025-08-05,2025-08-05,0,Employer
+PAT-0542,41,Male,O+,167.3,65.8,23.5,111,82,82,36.6,167.4,185.4,Never,Yes,No,Type 2 Diabetes,Metformin,Outpatient,Westside Medical Center,Mumbai,2025-01-22,2025-01-22,0,Private
+PAT-0543,33,Male,A+,177.5,91.5,29,141,93,74,36.8,90,199.6,Current,No,Yes,Hypertension,Amlodipine,Outpatient,Pearl Valley Medical,Hyderabad,2025-04-26,2025-04-26,0,Employer
+PAT-0544,33,Female,O+,163.3,77.7,29.1,116,78,95,37.3,87.2,158.1,Never,No,No,Thyroid Disorder,Levothyroxine,Elective,Riverfront Medical,Kolkata,2025-04-14,2025-04-15,1,Private
+PAT-0545,55,Female,B+,158,58,23.2,114,81,73,37.8,183,212.7,Never,Yes,No,Type 2 Diabetes,Metformin,Elective,Sabarmati Health Center,Ahmedabad,2025-03-25,2025-03-27,2,Employer
+PAT-0546,14,Male,O+,159.3,58.8,23.2,123,74,77,37.1,71.6,164.3,Never,No,No,Thyroid Disorder,Levothyroxine,Outpatient,Sunrise Clinic,Chennai,2025-03-28,2025-03-28,0,Private
+PAT-0547,21,Male,B+,178.3,61.7,19.4,107,84,75,37.1,73.8,198.3,Current,No,No,Coronary Artery Disease,Atorvastatin,Outpatient,Deccan Care Hospital,Hyderabad,2025-01-22,2025-01-22,0,Government
+PAT-0548,43,Female,A+,156.2,72.7,29.8,105,66,66,36.9,96.3,198.8,Former,No,No,Routine Checkup,Multivitamin,Elective,Marina Medical Center,Chennai,2025-07-16,2025-07-17,1,Employer
+PAT-0549,58,Female,AB-,160.2,60.1,23.4,109,75,78,37.7,90.4,238.6,Never,No,No,Asthma,Albuterol Inhaler,Urgent,Western Heights Hospital,Pune,2025-05-06,2025-05-12,6,Employer
+PAT-0550,45,Female,A+,155.4,50.7,21,111,87,73,36.6,83.3,201.1,Never,No,No,Thyroid Disorder,Levothyroxine,Outpatient,Southview Hospital,Bengaluru,2025-11-28,2025-11-28,0,Government
+PAT-0551,58,Female,A+,157.4,63.8,25.8,113,76,93,36.7,78.7,204.3,Never,No,No,Asthma,Albuterol Inhaler,Outpatient,Central Health Hub,Hyderabad,2025-08-08,2025-08-08,0,Self-Pay
+PAT-0552,75,Female,O+,157.1,66.6,27,119,76,79,37.1,157.5,215.2,Current,Yes,No,Routine Checkup,Multivitamin,Outpatient,Southview Hospital,Bengaluru,2025-02-15,2025-02-15,0,Employer
+PAT-0553,47,Female,O-,168.5,55.5,19.5,107,74,87,37.3,98.2,165.4,Current,No,No,Arthritis,Naproxen,Elective,Heritage Care Center,Kolkata,2025-06-03,2025-06-04,1,Employer
+PAT-0554,59,Female,O+,171.9,77.9,26.4,105,88,66,36.8,146.4,176.5,Former,Yes,No,Type 2 Diabetes,Metformin,Elective,Sabarmati Health Center,Ahmedabad,2025-03-10,2025-03-14,4,Private
+PAT-0555,46,Female,O+,164.8,79,29.1,117,68,57,36.5,163.6,146.7,Never,Yes,No,Type 2 Diabetes,Metformin,Elective,Sunrise Clinic,Chennai,2025-01-11,2025-01-17,6,Private
+PAT-0556,54,Female,A+,179.1,103,32.1,130,88,70,37,74.9,208.4,Former,No,Yes,Arthritis,Naproxen,Urgent,Pearl Valley Medical,Hyderabad,2025-12-10,2025-12-15,5,Employer
+PAT-0557,43,Female,O+,153.7,52.8,22.4,123,80,61,36.8,99.9,125,Never,No,No,Asthma,Albuterol Inhaler,Elective,Garden City Medical,Bengaluru,2025-07-25,2025-07-28,3,Employer
+PAT-0558,39,Female,A+,157.5,42.8,17.3,125,76,54,36.4,112.1,173.6,Former,No,No,Migraine,Sumatriptan,Outpatient,Prime Care Hospital,Ahmedabad,2025-06-22,2025-06-22,0,Government
+PAT-0559,29,Female,A+,164,54.8,20.4,118,76,77,37.7,96.5,199,Never,No,No,Migraine,Sumatriptan,Outpatient,Central Health Hub,Hyderabad,2025-04-01,2025-04-01,0,Private
+PAT-0560,42,Male,O+,162.5,57.3,21.7,122,78,87,37.3,70,243.3,Former,No,No,Coronary Artery Disease,Atorvastatin,Elective,Coastal General Hospital,Chennai,2025-03-12,2025-03-15,3,Private
+PAT-0561,85,Male,O+,176.1,77.9,25.1,103,70,66,36.4,89.7,215.8,Never,No,No,Asthma,Albuterol Inhaler,Elective,Central Health Hub,Hyderabad,2025-07-03,2025-07-07,4,Private
+PAT-0562,47,Female,O+,158.2,64.3,25.7,126,76,72,36.5,89.1,162.8,Never,No,No,Thyroid Disorder,Levothyroxine,Elective,Capital General Hospital,Delhi,2025-12-09,2025-12-11,2,Self-Pay
+PAT-0563,83,Male,A+,181.4,81,24.6,100,66,76,37.4,158.6,179.9,Former,Yes,No,Type 2 Diabetes,Metformin,Outpatient,Pearl Valley Medical,Hyderabad,2025-08-16,2025-08-16,0,Employer
+PAT-0564,9,Male,B+,148.4,40.2,18.3,112,71,72,37.1,82.9,125,Never,No,No,Arthritis,Naproxen,Elective,Eastern General Hospital,Kolkata,2025-09-11,2025-09-14,3,Private
+PAT-0565,37,Female,O+,160.6,74.9,29,168,100,80,36.8,102.7,166.4,Never,No,Yes,Asthma,Albuterol Inhaler,Elective,Sunrise Clinic,Chennai,2025-02-16,2025-02-23,7,Employer
+PAT-0566,43,Female,O+,160.8,78.1,30.2,159,90,78,36.1,159.8,179.7,Former,Yes,Yes,Hypertension,Amlodipine,Urgent,Central Health Hub,Hyderabad,2025-10-08,2025-10-12,4,Private
+PAT-0567,68,Female,O+,156.3,45.4,18.6,159,95,70,36.3,96.6,165.9,Former,No,Yes,Arthritis,Naproxen,Outpatient,Southview Hospital,Bengaluru,2025-09-30,2025-09-30,0,Government
+PAT-0568,56,Male,O+,162.7,54,20.4,130,92,74,37.1,115.9,175.2,Never,No,Yes,Hypertension,Amlodipine,Outpatient,Capital General Hospital,Delhi,2025-10-22,2025-10-22,0,Government
+PAT-0569,52,Male,AB+,157.1,87,35.3,107,85,89,36.9,152.7,243.7,Never,Yes,No,Routine Checkup,Multivitamin,Emergency,Garden City Medical,Bengaluru,2025-05-06,2025-05-09,3,Employer
+PAT-0570,78,Female,B+,163.1,72.3,27.2,102,78,58,37,182.7,146,Never,Yes,No,Type 2 Diabetes,Metformin,Urgent,Metro Lifeline Institute,Delhi,2025-10-12,2025-10-18,6,Government
+PAT-0571,37,Male,B+,169,51.2,17.9,114,61,90,37,94,146.7,Never,No,No,Asthma,Albuterol Inhaler,Outpatient,Garden City Medical,Bengaluru,2025-09-23,2025-09-23,0,Employer
+PAT-0572,63,Female,O+,148.2,50.1,22.8,135,77,89,36.8,90.4,170.7,Current,No,No,Arthritis,Naproxen,Urgent,Capital General Hospital,Delhi,2025-09-18,2025-09-25,7,Private
+PAT-0573,43,Male,A+,187.7,130.5,37,98,70,73,37.4,82.9,197.6,Never,No,No,Asthma,Albuterol Inhaler,Outpatient,City Care Hospital,Mumbai,2025-01-19,2025-01-19,0,Employer
+PAT-0574,55,Male,A+,181.5,98.9,30,143,96,61,36.8,89.2,146.2,Current,No,Yes,Hypertension,Amlodipine,Emergency,Coastal General Hospital,Chennai,2025-10-26,2025-11-06,11,Employer
+PAT-0575,59,Female,B+,154.2,59.2,24.9,115,60,86,36.5,180.6,217.8,Never,Yes,No,Asthma,Albuterol Inhaler,Outpatient,Sunrise Clinic,Chennai,2025-10-10,2025-10-10,0,Private
+PAT-0576,45,Female,A-,168.5,55,19.4,117,74,67,36.2,156.3,214.8,Never,Yes,No,Type 2 Diabetes,Metformin,Urgent,Harbor Health Clinic,Mumbai,2025-09-03,2025-09-10,7,Self-Pay
+PAT-0577,38,Male,A+,170.2,84.6,29.2,127,79,78,37.2,103.1,158.5,Never,No,No,Migraine,Sumatriptan,Urgent,Northstar Clinic,Delhi,2025-05-15,2025-05-21,6,Government
+PAT-0578,6,Male,B+,129.3,32.3,19.3,124,68,79,37.2,109.5,170.5,Never,No,No,Coronary Artery Disease,Atorvastatin,Emergency,Sahyadri Care Clinic,Pune,2025-04-18,2025-04-21,3,Private
+PAT-0579,51,Female,O-,168.6,63.2,22.2,107,71,81,36.8,161.8,201.3,Former,Yes,No,Coronary Artery Disease,Atorvastatin,Elective,Heritage Care Center,Kolkata,2025-01-19,2025-01-24,5,Private
+PAT-0580,57,Male,O+,173,78.5,26.2,138,84,85,36.4,86.8,231.3,Current,No,Yes,Hypertension,Amlodipine,Urgent,Metro Lifeline Institute,Delhi,2025-04-27,2025-04-29,2,Government
+PAT-0581,23,Male,AB+,170.8,98.1,33.6,132,66,86,36.4,102.3,210.4,Never,No,No,Routine Checkup,Multivitamin,Urgent,Sahyadri Care Clinic,Pune,2025-07-11,2025-07-15,4,Government
+PAT-0582,71,Male,A+,172.9,48.4,16.2,112,71,75,36.3,105.2,207.2,Never,No,No,Arthritis,Naproxen,Elective,Central Health Hub,Hyderabad,2025-11-01,2025-11-05,4,Self-Pay
+PAT-0583,25,Male,O+,175.1,66.8,21.8,122,69,80,36.7,72.4,189.5,Former,No,No,Migraine,Sumatriptan,Outpatient,Eastern General Hospital,Kolkata,2025-12-11,2025-12-11,0,Government
+PAT-0584,44,Female,O+,168.3,68.7,24.3,118,78,72,36.2,80.5,185.8,Never,No,No,Asthma,Albuterol Inhaler,Outpatient,Heritage Care Center,Kolkata,2025-10-17,2025-10-17,0,Employer
+PAT-0585,66,Male,A+,185,70.9,20.7,155,100,65,36.7,81.2,182.1,Never,No,Yes,Thyroid Disorder,Levothyroxine,Urgent,Metro Lifeline Institute,Delhi,2025-09-15,2025-09-22,7,Government
+PAT-0586,39,Female,AB+,144.5,72.5,34.7,120,69,70,37.2,92.7,194.5,Never,No,No,Asthma,Albuterol Inhaler,Emergency,Eastern General Hospital,Kolkata,2025-12-05,2025-12-09,4,Private
+PAT-0587,23,Female,A+,164.2,65.2,24.2,128,72,84,36.7,95.5,152.8,Current,No,No,Coronary Artery Disease,Atorvastatin,Outpatient,City Care Hospital,Mumbai,2025-03-26,2025-03-26,0,Self-Pay
+PAT-0588,20,Male,B+,176.5,103.9,33.4,139,84,86,37.5,90.1,204.9,Current,No,Yes,Arthritis,Naproxen,Outpatient,Metro Lifeline Institute,Delhi,2025-04-08,2025-04-08,0,Self-Pay
+PAT-0589,26,Female,O+,155.9,66.4,27.3,150,91,90,36.5,81.1,178.1,Never,No,Yes,Hypertension,Amlodipine,Urgent,TechPark Health Center,Bengaluru,2025-11-23,2025-11-30,7,Private
+PAT-0590,39,Female,O+,162.4,67,25.4,110,78,68,36.7,120,198.3,Never,Yes,No,Type 2 Diabetes,Metformin,Urgent,Deccan Care Hospital,Hyderabad,2025-05-30,2025-06-02,3,Private
+PAT-0591,34,Male,O+,172.2,72.4,24.4,116,70,86,37.1,100.1,153.1,Never,No,No,Routine Checkup,Multivitamin,Emergency,Western Heights Hospital,Pune,2025-11-04,2025-11-16,12,Government
+PAT-0592,82,Other,A+,159.5,58.7,23.1,143,87,65,36.5,116.3,177.7,Never,No,Yes,Migraine,Sumatriptan,Emergency,Deccan Care Hospital,Hyderabad,2025-09-03,2025-09-07,4,Employer
+PAT-0593,27,Female,AB+,161.1,75.3,29,120,85,79,37,79.7,198.2,Never,No,No,Coronary Artery Disease,Atorvastatin,Urgent,Northstar Clinic,Delhi,2025-12-03,2025-12-08,5,Self-Pay
+PAT-0594,62,Male,O+,177.1,75.7,24.1,128,74,89,36.9,188.9,173.8,Former,Yes,No,Coronary Artery Disease,Atorvastatin,Urgent,TechPark Health Center,Bengaluru,2025-08-09,2025-08-11,2,Employer
+PAT-0595,30,Female,AB-,158.8,44.5,17.6,125,81,72,36.8,85.7,186.7,Never,No,No,Routine Checkup,Multivitamin,Elective,Sunrise Clinic,Chennai,2025-11-17,2025-11-21,4,Private
+PAT-0596,71,Male,A+,176.8,55.9,17.9,105,65,71,36.8,145,201,Former,Yes,No,Type 2 Diabetes,Metformin,Elective,Coastal General Hospital,Chennai,2025-08-07,2025-08-10,3,Private
+PAT-0597,68,Female,O+,162.9,59,22.2,138,74,89,36.9,79.5,228.3,Never,No,No,Migraine,Sumatriptan,Outpatient,Westgate Medical,Ahmedabad,2025-02-25,2025-02-25,0,Government
+PAT-0598,53,Female,B+,159.3,76.3,30.1,138,77,78,37.3,198.9,164.5,Former,Yes,No,Arthritis,Naproxen,Outpatient,Harbor Health Clinic,Mumbai,2025-06-22,2025-06-22,0,Government
+PAT-0599,38,Female,AB-,162.9,51.7,19.5,120,60,98,37,109.3,137.3,Never,No,No,Asthma,Albuterol Inhaler,Urgent,TechPark Health Center,Bengaluru,2025-06-12,2025-06-17,5,Government
+PAT-0600,45,Female,AB+,169.8,69.9,24.2,105,72,79,36.7,95.8,221.2,Never,No,No,Arthritis,Naproxen,Outpatient,Northstar Clinic,Delhi,2025-04-12,2025-04-12,0,Employer
+PAT-0601,57,Female,O+,156.5,65.8,26.9,122,70,73,36.6,96.7,191.1,Never,No,No,Arthritis,Naproxen,Outpatient,Western Heights Hospital,Pune,2025-01-16,2025-01-16,0,Employer
+PAT-0602,46,Female,O+,173.4,82.3,27.4,150,89,69,36.8,193.4,154.2,Never,Yes,Yes,Hypertension,Amlodipine,Elective,Sunrise Clinic,Chennai,2025-02-02,2025-02-04,2,Private
+PAT-0603,51,Female,A+,161.9,76.6,29.2,101,81,62,36.6,90.4,151.2,Never,No,No,Asthma,Albuterol Inhaler,Elective,Sabarmati Health Center,Ahmedabad,2025-12-03,2025-12-05,2,Self-Pay
+PAT-0604,46,Male,O+,177.7,79.9,25.3,136,97,66,36.7,105.3,185.9,Former,No,Yes,Thyroid Disorder,Levothyroxine,Emergency,Capital General Hospital,Delhi,2025-09-18,2025-09-24,6,Self-Pay
+PAT-0605,77,Male,AB+,155,71.5,29.8,117,80,89,36.9,84.6,171.5,Former,No,No,Coronary Artery Disease,Atorvastatin,Outpatient,Riverfront Medical,Kolkata,2025-05-22,2025-05-22,0,Government
+PAT-0606,26,Female,O+,173.7,86.2,28.6,132,73,78,36.4,75.1,168.8,Former,No,No,Routine Checkup,Multivitamin,Elective,Deccan Care Hospital,Hyderabad,2025-04-05,2025-04-12,7,Government
+PAT-0607,22,Female,O+,158.7,67.7,26.9,112,71,72,36.7,111.2,205.1,Former,No,No,Thyroid Disorder,Levothyroxine,Elective,Prime Care Hospital,Ahmedabad,2025-08-22,2025-08-27,5,Government
+PAT-0608,28,Male,O+,167.7,73.4,26.1,108,81,80,36.7,86.5,141.1,Former,No,No,Arthritis,Naproxen,Elective,Northstar Clinic,Delhi,2025-06-02,2025-06-03,1,Employer
+PAT-0609,52,Male,B+,168.4,76.2,26.9,149,94,65,36.1,99.4,218,Never,No,Yes,Migraine,Sumatriptan,Elective,Sunrise Clinic,Chennai,2025-01-14,2025-01-18,4,Government
+PAT-0610,65,Male,O-,160.3,80.3,31.2,114,75,87,36.9,104,182.2,Never,No,No,Arthritis,Naproxen,Elective,Marina Medical Center,Chennai,2025-12-01,2025-12-08,7,Government
+PAT-0611,53,Male,O+,176.3,84.2,27.1,164,94,97,36.2,160.4,180.6,Current,Yes,Yes,Hypertension,Amlodipine,Outpatient,Harbor Health Clinic,Mumbai,2025-08-03,2025-08-03,0,Employer
+PAT-0612,46,Male,B+,175,49,16,103,83,75,36.5,180.5,207.7,Never,Yes,No,Coronary Artery Disease,Atorvastatin,Outpatient,Capital General Hospital,Delhi,2025-08-20,2025-08-20,0,Private
+PAT-0613,48,Female,A+,162.2,69.2,26.3,125,75,85,37.3,84,238.1,Current,No,No,Routine Checkup,Multivitamin,Elective,Civic Medical Hub,Pune,2025-06-23,2025-06-28,5,Private
+PAT-0614,7,Male,O+,135,58,31.8,121,71,65,37.9,156.6,144.3,Never,Yes,No,Coronary Artery Disease,Atorvastatin,Emergency,Pearl Valley Medical,Hyderabad,2025-05-02,2025-05-08,6,Private
+PAT-0615,37,Male,A+,162,73.9,28.2,114,69,96,36.4,82.1,190.6,Never,No,No,Migraine,Sumatriptan,Emergency,Capital General Hospital,Delhi,2025-06-03,2025-06-06,3,Employer
+PAT-0616,42,Female,B+,163.8,66.8,24.9,125,72,96,36.5,70,177.5,Former,No,No,Migraine,Sumatriptan,Outpatient,Eastern General Hospital,Kolkata,2025-09-30,2025-09-30,0,Government
+PAT-0617,35,Male,A+,170.8,52.6,18,110,78,67,37.3,70,197.9,Never,No,No,Routine Checkup,Multivitamin,Elective,Marina Medical Center,Chennai,2025-10-19,2025-10-22,3,Government
+PAT-0618,52,Male,O+,172.9,76.4,25.6,105,63,63,36.5,111.9,192.6,Never,No,No,Asthma,Albuterol Inhaler,Emergency,Sahyadri Care Clinic,Pune,2025-03-05,2025-03-09,4,Employer
+PAT-0619,57,Female,B+,160.4,58.7,22.8,148,89,82,36.8,89.4,178.2,Former,No,Yes,Hypertension,Amlodipine,Elective,Prime Care Hospital,Ahmedabad,2025-02-17,2025-02-24,7,Private
+PAT-0620,28,Male,B-,167.6,58.1,20.7,105,88,78,36.9,104.8,216.1,Current,No,No,Routine Checkup,Multivitamin,Elective,City Care Hospital,Mumbai,2025-10-22,2025-10-23,1,Government
+PAT-0621,80,Female,B+,155.1,50.4,21,156,100,68,37.1,90.7,190.4,Current,No,Yes,Hypertension,Amlodipine,Outpatient,Sahyadri Care Clinic,Pune,2025-07-22,2025-07-22,0,Private
+PAT-0622,39,Female,O+,161.4,63.8,24.5,101,74,66,37.2,95.2,127.8,Never,No,No,Routine Checkup,Multivitamin,Urgent,Civic Medical Hub,Pune,2025-07-01,2025-07-07,6,Private
+PAT-0623,38,Female,B+,153.9,55.3,23.3,110,69,75,37.1,77.9,183.1,Never,No,No,Asthma,Albuterol Inhaler,Urgent,Southview Hospital,Bengaluru,2025-01-13,2025-01-18,5,Employer
+PAT-0624,73,Male,O+,180,103.8,32,130,78,63,36.5,100.3,215.7,Never,No,No,Routine Checkup,Multivitamin,Urgent,Riverfront Medical,Kolkata,2025-08-24,2025-08-26,2,Private
+PAT-0625,43,Male,O+,162.1,72.7,27.7,164,86,83,37.1,90.3,177.5,Never,No,Yes,Thyroid Disorder,Levothyroxine,Elective,Pearl Valley Medical,Hyderabad,2025-02-12,2025-02-18,6,Private
+PAT-0626,37,Female,O+,166.9,71.1,25.5,101,72,69,36.5,83.3,172.5,Current,No,No,Arthritis,Naproxen,Outpatient,Civic Medical Hub,Pune,2025-11-27,2025-11-27,0,Government
+PAT-0627,38,Female,A+,163.1,50.8,19.1,125,82,80,36.4,107.2,145.8,Never,No,No,Routine Checkup,Multivitamin,Urgent,Riverfront Medical,Kolkata,2025-02-25,2025-03-04,7,Employer
+PAT-0628,59,Male,AB+,177.1,66.9,21.3,134,88,67,37.4,79.6,153.6,Former,No,Yes,Hypertension,Amlodipine,Urgent,Westside Medical Center,Mumbai,2025-01-14,2025-01-21,7,Private
+PAT-0629,49,Female,B+,162.8,58.3,22,120,83,67,36.7,82.5,191,Current,No,No,Asthma,Albuterol Inhaler,Urgent,Sunrise Clinic,Chennai,2025-03-17,2025-03-23,6,Private
+PAT-0630,40,Female,A-,164.5,53.3,19.7,115,73,95,36.8,99.1,168.7,Never,No,No,Asthma,Albuterol Inhaler,Elective,Prime Care Hospital,Ahmedabad,2025-04-03,2025-04-09,6,Self-Pay
+PAT-0631,46,Male,O+,163.2,80,30,125,77,79,36.4,120.2,221.2,Never,Yes,No,Asthma,Albuterol Inhaler,Outpatient,Deccan Care Hospital,Hyderabad,2025-04-10,2025-04-10,0,Government
+PAT-0632,70,Female,A+,158.8,68.7,27.2,118,80,61,36.6,90.8,220.3,Former,No,No,Coronary Artery Disease,Atorvastatin,Elective,Pearl Valley Medical,Hyderabad,2025-01-19,2025-01-23,4,Employer
+PAT-0633,5,Female,A+,145,45.3,21.5,112,71,62,37.2,97.3,163,Never,No,No,Routine Checkup,Multivitamin,Outpatient,Westgate Medical,Ahmedabad,2025-07-11,2025-07-11,0,Self-Pay
+PAT-0634,44,Male,B+,162.2,55.2,21,109,71,62,37.7,98.2,201.2,Former,No,No,Routine Checkup,Multivitamin,Elective,Marina Medical Center,Chennai,2025-11-27,2025-12-04,7,Employer
+PAT-0635,39,Male,A-,174.2,78.5,25.9,123,79,74,37.7,185.2,158.4,Never,Yes,No,Type 2 Diabetes,Metformin,Emergency,Harbor Health Clinic,Mumbai,2025-11-30,2025-12-10,10,Employer
+PAT-0636,31,Male,O-,177.7,69.5,22,118,69,87,37.1,87.2,168.6,Current,No,No,Thyroid Disorder,Levothyroxine,Urgent,Metro Lifeline Institute,Delhi,2025-07-29,2025-08-05,7,Employer
+PAT-0637,21,Female,B+,167,76,27.3,116,75,69,36.7,103,169.6,Never,No,No,Coronary Artery Disease,Atorvastatin,Urgent,Coastal General Hospital,Chennai,2025-09-26,2025-10-03,7,Private
+PAT-0638,24,Female,A-,162,77.9,29.7,134,81,75,36.9,98.3,159,Current,No,No,Arthritis,Naproxen,Urgent,Sahyadri Care Clinic,Pune,2025-09-25,2025-10-01,6,Private
+PAT-0639,25,Female,A+,161.7,78.4,30,147,90,65,36.6,102.4,160.4,Current,No,Yes,Hypertension,Amlodipine,Outpatient,Coastal General Hospital,Chennai,2025-05-07,2025-05-07,0,Government
+PAT-0640,34,Female,O+,160.2,59.2,23.1,116,66,77,37.4,92.3,172,Never,No,No,Migraine,Sumatriptan,Outpatient,Sahyadri Care Clinic,Pune,2025-09-18,2025-09-18,0,Government
+PAT-0641,41,Female,AB-,158.4,59.4,23.7,107,77,68,36.7,92.5,157.8,Never,No,No,Asthma,Albuterol Inhaler,Emergency,Eastern General Hospital,Kolkata,2025-05-23,2025-06-04,12,Employer
+PAT-0642,39,Male,O+,187.9,104.9,29.7,116,80,69,36.8,114.1,179,Never,No,No,Routine Checkup,Multivitamin,Emergency,Garden City Medical,Bengaluru,2025-06-19,2025-06-22,3,Private
+PAT-0643,48,Male,B+,164,65.2,24.2,120,85,87,36.5,92.7,194.4,Never,No,No,Asthma,Albuterol Inhaler,Urgent,Pearl Valley Medical,Hyderabad,2025-09-12,2025-09-17,5,Employer
+PAT-0644,23,Male,A+,177.9,75.9,24,121,72,89,37,103.3,165.6,Former,No,No,Arthritis,Naproxen,Elective,Central Health Hub,Hyderabad,2025-01-09,2025-01-16,7,Private
+PAT-0645,50,Female,AB+,164.4,85.7,31.7,108,61,67,37,96.4,174.1,Current,No,No,Migraine,Sumatriptan,Elective,Heritage Care Center,Kolkata,2025-09-25,2025-09-30,5,Employer
+PAT-0646,34,Other,A-,166.8,70.3,25.3,112,80,70,37.2,95.1,145.7,Never,No,No,Migraine,Sumatriptan,Outpatient,Westside Medical Center,Mumbai,2025-12-12,2025-12-12,0,Self-Pay
+PAT-0647,57,Female,B+,146.6,60.5,28.2,137,92,55,36.8,117.3,181.2,Never,No,Yes,Asthma,Albuterol Inhaler,Outpatient,Metro Lifeline Institute,Delhi,2025-08-08,2025-08-08,0,Private
+PAT-0648,47,Male,B+,168.7,74.7,26.2,117,67,82,36.1,108.5,199.6,Never,No,No,Routine Checkup,Multivitamin,Elective,Central Health Hub,Hyderabad,2025-08-28,2025-08-29,1,Private
+PAT-0649,15,Male,B+,155.7,67.1,27.7,107,81,71,36.6,88.4,179.1,Never,No,No,Asthma,Albuterol Inhaler,Elective,Metro Lifeline Institute,Delhi,2025-04-04,2025-04-11,7,Private
+PAT-0650,39,Male,A+,184.2,54.3,16,118,84,71,36.6,91.3,182.8,Never,No,No,Migraine,Sumatriptan,Urgent,Garden City Medical,Bengaluru,2025-03-18,2025-03-23,5,Employer
+PAT-0651,53,Female,O+,158.6,70.3,27.9,111,74,84,37.2,140.8,177.9,Current,Yes,No,Routine Checkup,Multivitamin,Outpatient,City Care Hospital,Mumbai,2025-02-06,2025-02-06,0,Private
+PAT-0652,37,Female,A+,154.8,38.3,16,109,82,86,36.7,99.5,182.6,Current,No,No,Migraine,Sumatriptan,Urgent,Coastal General Hospital,Chennai,2025-07-14,2025-07-20,6,Self-Pay
+PAT-0653,55,Male,O+,169.7,72.3,25.1,105,70,82,36.4,99.3,218.8,Never,No,No,Asthma,Albuterol Inhaler,Outpatient,Garden City Medical,Bengaluru,2025-07-07,2025-07-07,0,Private
+PAT-0654,62,Male,O+,187.3,90.7,25.9,131,84,54,36.4,112.2,238.8,Never,No,No,Thyroid Disorder,Levothyroxine,Elective,City Care Hospital,Mumbai,2025-08-15,2025-08-19,4,Employer
+PAT-0655,57,Male,O+,168.5,70.4,24.8,130,98,71,37.3,81.3,185.6,Never,No,Yes,Routine Checkup,Multivitamin,Elective,Riverfront Medical,Kolkata,2025-08-02,2025-08-05,3,Private
+PAT-0656,40,Male,B+,164.9,49.3,18.1,119,76,68,36.6,96.3,173.3,Former,No,No,Coronary Artery Disease,Atorvastatin,Outpatient,Capital General Hospital,Delhi,2025-01-22,2025-01-22,0,Government
+PAT-0657,30,Male,A+,180.9,101.2,30.9,107,79,77,36.9,168.6,125,Never,Yes,No,Type 2 Diabetes,Metformin,Outpatient,Deccan Care Hospital,Hyderabad,2025-08-26,2025-08-26,0,Government
+PAT-0658,26,Other,A+,170.3,67.5,23.3,141,80,59,36.6,101.9,166.3,Never,No,Yes,Thyroid Disorder,Levothyroxine,Emergency,Marina Medical Center,Chennai,2025-11-06,2025-11-15,9,Private
+PAT-0659,55,Male,A+,172,47.6,16.1,149,93,72,36.6,77.6,159.8,Former,No,Yes,Hypertension,Amlodipine,Outpatient,Central Health Hub,Hyderabad,2025-07-15,2025-07-15,0,Private
+PAT-0660,46,Male,B+,176.9,71.1,22.7,127,65,76,36.7,102.4,179.5,Never,No,No,Arthritis,Naproxen,Elective,Garden City Medical,Bengaluru,2025-10-24,2025-10-26,2,Employer
+PAT-0661,71,Male,A+,179.7,54.7,16.9,119,73,71,36.6,100.1,212,Never,No,No,Thyroid Disorder,Levothyroxine,Outpatient,Southview Hospital,Bengaluru,2025-07-14,2025-07-14,0,Private
+PAT-0662,53,Female,O-,171.1,73.2,25,119,84,105,37.3,120,148.5,Never,Yes,No,Asthma,Albuterol Inhaler,Elective,Pearl Valley Medical,Hyderabad,2025-07-25,2025-07-28,3,Employer
+PAT-0663,16,Male,A+,155.8,68.8,28.3,106,74,66,36.3,95.8,226.3,Never,No,No,Arthritis,Naproxen,Outpatient,Prime Care Hospital,Ahmedabad,2025-10-29,2025-10-29,0,Private
+PAT-0664,60,Female,O+,158.3,59.5,23.7,112,70,67,36.4,76.4,216,Former,No,No,Asthma,Albuterol Inhaler,Emergency,Pearl Valley Medical,Hyderabad,2025-09-27,2025-10-08,11,Employer
+PAT-0665,39,Male,A+,174.2,68.5,22.6,98,78,76,36.5,75.6,201,Former,No,No,Routine Checkup,Multivitamin,Emergency,Southview Hospital,Bengaluru,2025-07-16,2025-07-23,7,Employer
+PAT-0666,51,Female,O+,158.1,40,16,114,69,71,36.6,108.1,205,Never,No,No,Migraine,Sumatriptan,Elective,Sahyadri Care Clinic,Pune,2025-06-26,2025-06-30,4,Private
+PAT-0667,75,Male,A+,181.8,52.9,16,124,65,66,36.5,105.5,181.1,Never,No,No,Thyroid Disorder,Levothyroxine,Elective,Heritage Care Center,Kolkata,2025-08-26,2025-08-31,5,Private
+PAT-0668,31,Male,AB+,175,85.3,27.9,121,68,80,37,77.6,154.6,Current,No,No,Arthritis,Naproxen,Outpatient,TechPark Health Center,Bengaluru,2025-06-30,2025-06-30,0,Government
+PAT-0669,59,Female,A+,166.5,78.3,28.2,158,93,69,36.8,152,167,Never,Yes,Yes,Type 2 Diabetes,Metformin,Urgent,Heritage Care Center,Kolkata,2025-03-23,2025-03-28,5,Employer
+PAT-0670,27,Male,O+,174.9,59.1,19.3,100,73,70,36.4,85.2,185,Current,No,No,Routine Checkup,Multivitamin,Elective,Central Health Hub,Hyderabad,2025-11-04,2025-11-10,6,Employer
+PAT-0671,52,Female,O-,168.5,68.8,24.2,134,96,72,36.5,112.4,141.2,Former,No,Yes,Hypertension,Amlodipine,Elective,Prime Care Hospital,Ahmedabad,2025-01-17,2025-01-20,3,Government
+PAT-0672,37,Male,O-,177.2,92.3,29.4,131,74,69,37.3,93.8,176,Current,No,No,Thyroid Disorder,Levothyroxine,Urgent,Southview Hospital,Bengaluru,2025-02-01,2025-02-05,4,Self-Pay
+PAT-0673,68,Female,A+,165.5,69,25.2,106,69,55,36.4,82.7,206.8,Former,No,No,Asthma,Albuterol Inhaler,Outpatient,Westgate Medical,Ahmedabad,2025-02-05,2025-02-05,0,Employer
+PAT-0674,8,Female,O+,143.3,58.7,28.6,120,79,67,36.7,94.4,152.7,Never,No,No,Routine Checkup,Multivitamin,Urgent,Sunrise Clinic,Chennai,2025-02-21,2025-02-23,2,Government
+PAT-0675,31,Female,A-,159.3,55.4,21.8,109,68,74,36.5,105.5,125,Current,No,No,Arthritis,Naproxen,Outpatient,City Care Hospital,Mumbai,2025-03-15,2025-03-15,0,Private
+PAT-0676,52,Female,B-,164.8,62.7,23.1,177,88,90,36.7,91.8,194.6,Never,No,Yes,Hypertension,Amlodipine,Outpatient,Sunrise Clinic,Chennai,2025-05-22,2025-05-22,0,Self-Pay
+PAT-0677,31,Female,O+,167,68.5,24.6,136,81,90,36.6,91.3,182.6,Never,No,No,Migraine,Sumatriptan,Outpatient,Northstar Clinic,Delhi,2025-03-09,2025-03-09,0,Self-Pay
+PAT-0678,29,Male,A+,173.9,73,24.1,99,81,75,36.9,121.4,194.9,Never,No,No,Asthma,Albuterol Inhaler,Urgent,Riverfront Medical,Kolkata,2025-10-06,2025-10-13,7,Government
+PAT-0679,45,Male,B-,155,41.3,17.2,119,84,63,36.6,184.9,197.4,Former,Yes,No,Asthma,Albuterol Inhaler,Elective,Harbor Health Clinic,Mumbai,2025-08-28,2025-09-04,7,Private
+PAT-0680,63,Male,B-,183.8,92.3,27.3,139,98,75,36.5,99.2,125,Current,No,Yes,Hypertension,Amlodipine,Outpatient,Civic Medical Hub,Pune,2025-02-18,2025-02-18,0,Private
+PAT-0681,54,Female,B+,177.5,83.7,26.6,132,77,82,36.7,95.1,203.3,Never,No,No,Thyroid Disorder,Levothyroxine,Urgent,City Care Hospital,Mumbai,2025-12-29,2026-01-03,5,Self-Pay
+PAT-0682,45,Male,O-,176.6,85.3,27.4,104,68,85,36.7,103.6,201.2,Current,No,No,Migraine,Sumatriptan,Urgent,Sabarmati Health Center,Ahmedabad,2025-01-04,2025-01-06,2,Private
+PAT-0683,59,Male,O+,170.9,66.3,22.7,128,61,84,36.3,146.4,208.6,Former,Yes,No,Coronary Artery Disease,Atorvastatin,Outpatient,Pearl Valley Medical,Hyderabad,2025-03-02,2025-03-02,0,Employer
+PAT-0684,13,Male,O-,161,54.3,20.9,95,77,65,36.6,94.4,183.8,Never,No,No,Thyroid Disorder,Levothyroxine,Outpatient,Westgate Medical,Ahmedabad,2025-03-19,2025-03-19,0,Private
+PAT-0685,47,Female,O-,159.9,42.4,16.6,114,73,87,37,95.4,218.9,Never,No,No,Routine Checkup,Multivitamin,Urgent,Riverfront Medical,Kolkata,2025-07-14,2025-07-21,7,Government
+PAT-0686,31,Female,AB+,155.3,63,26.1,126,83,89,36.7,104.1,162.2,Never,No,No,Asthma,Albuterol Inhaler,Outpatient,Sahyadri Care Clinic,Pune,2025-11-29,2025-11-29,0,Employer
+PAT-0687,50,Male,AB+,161.8,73,27.9,175,85,83,36.8,108.8,203.3,Current,No,Yes,Arthritis,Naproxen,Urgent,Harbor Health Clinic,Mumbai,2025-04-06,2025-04-07,1,Government
+PAT-0688,23,Male,B+,172,85.5,28.9,119,83,77,36.9,108.8,149.4,Never,No,No,Asthma,Albuterol Inhaler,Outpatient,Deccan Care Hospital,Hyderabad,2025-05-09,2025-05-09,0,Government
+PAT-0689,46,Female,A+,160.4,67.3,26.2,108,78,78,37,99.8,174.1,Never,No,No,Migraine,Sumatriptan,Urgent,Garden City Medical,Bengaluru,2025-07-22,2025-07-25,3,Private
+PAT-0690,56,Male,O-,173.1,92.2,30.8,149,100,64,36.6,113.1,241.8,Current,No,Yes,Hypertension,Amlodipine,Urgent,Deccan Care Hospital,Hyderabad,2025-01-02,2025-01-09,7,Self-Pay
+PAT-0691,43,Male,A+,184.1,93.8,27.7,137,102,71,36.5,89.8,217.9,Never,No,Yes,Routine Checkup,Multivitamin,Urgent,Pearl Valley Medical,Hyderabad,2025-07-02,2025-07-07,5,Employer
+PAT-0692,55,Male,O+,166.2,82.2,29.8,128,81,59,36.6,74.8,205.2,Never,No,No,Thyroid Disorder,Levothyroxine,Outpatient,Civic Medical Hub,Pune,2025-04-20,2025-04-20,0,Government
+PAT-0693,28,Male,A+,161.9,60.9,23.2,120,83,62,37.3,124.2,177.9,Never,Yes,No,Type 2 Diabetes,Metformin,Outpatient,Civic Medical Hub,Pune,2025-04-19,2025-04-19,0,Employer
+PAT-0694,53,Other,A+,167.5,70.1,25,121,86,54,36.3,87.7,168.6,Never,No,No,Migraine,Sumatriptan,Urgent,Sabarmati Health Center,Ahmedabad,2025-01-31,2025-02-02,2,Employer
+PAT-0695,65,Male,O+,187.2,64.5,18.4,123,83,67,37,75.5,150.6,Current,No,No,Asthma,Albuterol Inhaler,Elective,Harbor Health Clinic,Mumbai,2025-01-20,2025-01-27,7,Employer
+PAT-0696,36,Male,O+,180.2,74.4,22.9,121,76,75,36.9,107.1,200.9,Never,No,No,Routine Checkup,Multivitamin,Outpatient,Sunrise Clinic,Chennai,2025-03-25,2025-03-25,0,Employer
+PAT-0697,32,Male,A+,159.3,65,25.6,110,81,75,36.8,97.8,195.9,Former,No,No,Coronary Artery Disease,Atorvastatin,Elective,Prime Care Hospital,Ahmedabad,2025-03-16,2025-03-17,1,Self-Pay
+PAT-0698,51,Male,O+,166.5,92.5,33.4,113,72,70,37,83.3,256.3,Former,No,No,Asthma,Albuterol Inhaler,Elective,City Care Hospital,Mumbai,2025-03-04,2025-03-08,4,Self-Pay
+PAT-0699,23,Male,B+,171,66.8,22.8,129,79,72,36.1,90.7,182.4,Never,No,No,Routine Checkup,Multivitamin,Outpatient,Sabarmati Health Center,Ahmedabad,2025-07-07,2025-07-07,0,Government
+PAT-0700,63,Female,B+,163.9,85.2,31.7,133,85,72,37.7,123.7,173.8,Never,Yes,No,Type 2 Diabetes,Metformin,Emergency,TechPark Health Center,Bengaluru,2025-11-28,2025-12-02,4,Employer
+PAT-0701,56,Male,O+,183.8,67.6,20,160,95,77,36.3,79.2,207.3,Former,No,Yes,Hypertension,Amlodipine,Outpatient,Coastal General Hospital,Chennai,2025-06-01,2025-06-01,0,Employer
+PAT-0702,63,Male,A+,174.7,57.5,18.8,111,69,86,37.4,97,160,Never,No,No,Coronary Artery Disease,Atorvastatin,Urgent,Prime Care Hospital,Ahmedabad,2025-02-19,2025-02-21,2,Employer
+PAT-0703,31,Male,A+,176.4,58.1,18.7,113,74,85,37.1,108.7,159,Never,No,No,Routine Checkup,Multivitamin,Elective,Coastal General Hospital,Chennai,2025-05-29,2025-06-02,4,Private
+PAT-0704,65,Male,O+,186.4,100.1,28.8,132,88,89,36.7,91.1,222.2,Never,No,No,Coronary Artery Disease,Atorvastatin,Emergency,Southview Hospital,Bengaluru,2025-08-01,2025-08-10,9,Private
+PAT-0705,55,Male,O+,170.8,106.4,36.5,134,72,78,36.3,120.9,237.6,Never,Yes,No,Arthritis,Naproxen,Urgent,Central Health Hub,Hyderabad,2025-08-11,2025-08-17,6,Government
+PAT-0706,36,Male,O-,178.9,108.1,33.8,113,69,84,37.4,218.8,169.1,Never,Yes,No,Type 2 Diabetes,Metformin,Outpatient,Eastern General Hospital,Kolkata,2025-11-20,2025-11-20,0,Self-Pay
+PAT-0707,17,Male,B+,168.1,68.2,24.1,105,60,75,36.5,98.5,178,Never,No,No,Migraine,Sumatriptan,Elective,Civic Medical Hub,Pune,2025-02-11,2025-02-14,3,Government
+PAT-0708,66,Male,A+,170.4,47.9,16.5,150,80,83,36.9,92,187,Former,No,Yes,Arthritis,Naproxen,Outpatient,TechPark Health Center,Bengaluru,2025-09-16,2025-09-16,0,Self-Pay
+PAT-0709,42,Male,B+,185.7,80,23.2,97,76,93,36.3,98.5,180.5,Never,No,No,Migraine,Sumatriptan,Emergency,Riverfront Medical,Kolkata,2025-08-10,2025-08-18,8,Private
+PAT-0710,56,Male,A+,163.9,81.7,30.4,162,86,57,36.7,91.6,194.4,Former,No,Yes,Hypertension,Amlodipine,Emergency,Garden City Medical,Bengaluru,2025-01-17,2025-01-28,11,Private
+PAT-0711,12,Male,O+,156.7,73.6,30,133,73,84,37.1,88.8,143.5,Never,No,No,Routine Checkup,Multivitamin,Outpatient,Westside Medical Center,Mumbai,2025-03-02,2025-03-02,0,Self-Pay
+PAT-0712,34,Male,B+,181.4,79.4,24.1,112,72,80,36.9,203.7,139.1,Never,Yes,No,Type 2 Diabetes,Metformin,Outpatient,Sahyadri Care Clinic,Pune,2025-06-13,2025-06-13,0,Private
+PAT-0713,51,Female,O-,155.8,52.2,21.5,110,74,67,37.1,76.2,182.2,Never,No,No,Routine Checkup,Multivitamin,Elective,Metro Lifeline Institute,Delhi,2025-08-27,2025-09-01,5,Private
+PAT-0714,48,Female,A+,163.3,74.3,27.9,147,89,54,36.9,74.5,160.6,Never,No,Yes,Migraine,Sumatriptan,Outpatient,Marina Medical Center,Chennai,2025-09-07,2025-09-07,0,Private
+PAT-0715,41,Female,A+,160.2,70.4,27.4,144,84,74,36.8,110.2,180.7,Never,No,Yes,Migraine,Sumatriptan,Emergency,Sahyadri Care Clinic,Pune,2025-12-26,2025-12-30,4,Employer
+PAT-0716,41,Male,AB+,175.2,80.6,26.3,127,83,76,36.8,116.3,189,Former,No,No,Thyroid Disorder,Levothyroxine,Emergency,Northstar Clinic,Delhi,2025-07-06,2025-07-15,9,Government
+PAT-0717,23,Male,B-,171.4,90.6,30.8,135,69,71,36.9,93.5,125,Current,No,No,Asthma,Albuterol Inhaler,Urgent,TechPark Health Center,Bengaluru,2025-05-04,2025-05-09,5,Employer
+PAT-0718,39,Female,A+,153.5,49.9,21.2,119,78,76,36.6,93.6,178.2,Former,No,No,Asthma,Albuterol Inhaler,Elective,Heritage Care Center,Kolkata,2025-09-21,2025-09-27,6,Government
+PAT-0719,28,Female,O+,165.3,72.7,26.6,133,70,79,36.8,97.2,186.3,Former,No,No,Asthma,Albuterol Inhaler,Outpatient,TechPark Health Center,Bengaluru,2025-08-14,2025-08-14,0,Private
+PAT-0720,50,Female,A+,162.4,79.9,30.3,141,80,103,37.2,212.3,147.7,Current,Yes,Yes,Hypertension,Amlodipine,Elective,TechPark Health Center,Bengaluru,2025-01-01,2025-01-03,2,Government
+PAT-0721,49,Female,A+,158.9,76.4,30.3,125,64,74,37.6,120.7,203.6,Former,Yes,No,Type 2 Diabetes,Metformin,Urgent,Prime Care Hospital,Ahmedabad,2025-02-25,2025-02-26,1,Employer
+PAT-0722,43,Male,O+,181.8,79.9,24.2,127,72,80,36.5,71.2,193.3,Never,No,No,Migraine,Sumatriptan,Outpatient,Prime Care Hospital,Ahmedabad,2025-08-28,2025-08-28,0,Employer
+PAT-0723,30,Female,B+,144.7,62.4,29.8,113,76,73,36.8,110.7,156.7,Former,No,No,Coronary Artery Disease,Atorvastatin,Urgent,Western Heights Hospital,Pune,2025-09-13,2025-09-19,6,Private
+PAT-0724,20,Other,O+,159.1,74.3,29.4,126,74,75,37.3,92.1,221.6,Never,No,No,Arthritis,Naproxen,Urgent,Westgate Medical,Ahmedabad,2025-05-15,2025-05-18,3,Government
+PAT-0725,32,Female,AB+,153.9,73.1,30.9,110,66,74,36.8,82,197.2,Current,No,No,Routine Checkup,Multivitamin,Urgent,Westgate Medical,Ahmedabad,2025-02-17,2025-02-20,3,Private
+PAT-0726,5,Female,B+,125.4,46.3,29.4,112,81,65,36.9,117.1,188.4,Never,No,No,Coronary Artery Disease,Atorvastatin,Urgent,Southview Hospital,Bengaluru,2025-10-01,2025-10-02,1,Private
+PAT-0727,56,Male,A+,184.1,114.5,33.8,165,107,89,36.7,101.1,191,Never,No,Yes,Migraine,Sumatriptan,Outpatient,Garden City Medical,Bengaluru,2025-01-12,2025-01-12,0,Private
+PAT-0728,50,Male,A+,192.2,80.7,21.8,131,64,87,36.3,82.6,203.3,Former,No,No,Migraine,Sumatriptan,Elective,Capital General Hospital,Delhi,2025-04-20,2025-04-27,7,Government
+PAT-0729,78,Male,A+,171.9,80,27.1,99,76,63,37,92.1,188.2,Current,No,No,Coronary Artery Disease,Atorvastatin,Emergency,Garden City Medical,Bengaluru,2025-06-23,2025-07-03,10,Private
+PAT-0730,22,Female,A+,159.8,53.2,20.8,121,61,81,36.5,75.8,125,Never,No,No,Coronary Artery Disease,Atorvastatin,Emergency,TechPark Health Center,Bengaluru,2025-05-03,2025-05-13,10,Employer
+PAT-0731,32,Male,A+,183,79.9,23.9,138,69,77,36.6,90,195.6,Former,No,No,Coronary Artery Disease,Atorvastatin,Elective,Westside Medical Center,Mumbai,2025-09-16,2025-09-23,7,Employer
+PAT-0732,45,Female,A+,161.6,53.1,20.3,122,73,54,36.7,80,180.3,Never,No,No,Migraine,Sumatriptan,Elective,City Care Hospital,Mumbai,2025-09-24,2025-09-30,6,Government
+PAT-0733,58,Female,O-,155.2,67.5,28,126,87,77,36.3,80.7,194,Never,No,No,Routine Checkup,Multivitamin,Outpatient,Deccan Care Hospital,Hyderabad,2025-09-28,2025-09-28,0,Employer
+PAT-0734,13,Male,O+,158.9,79.4,31.4,117,71,74,36.7,154.2,213.1,Never,Yes,No,Asthma,Albuterol Inhaler,Outpatient,Southview Hospital,Bengaluru,2025-07-28,2025-07-28,0,Government
+PAT-0735,50,Female,A+,160.9,70.7,27.3,113,60,64,37,78.2,161.6,Former,No,No,Asthma,Albuterol Inhaler,Emergency,Heritage Care Center,Kolkata,2025-07-09,2025-07-18,9,Self-Pay
+PAT-0736,42,Female,O-,156.6,62.5,25.5,117,70,89,37.6,102.9,204.8,Never,No,No,Coronary Artery Disease,Atorvastatin,Outpatient,Capital General Hospital,Delhi,2025-03-02,2025-03-02,0,Private
+PAT-0737,69,Female,B+,159,67.3,26.6,117,70,81,37.6,99.1,215.8,Never,No,No,Arthritis,Naproxen,Outpatient,Deccan Care Hospital,Hyderabad,2025-09-05,2025-09-05,0,Private
+PAT-0738,58,Male,A+,162.8,64.7,24.4,125,88,70,37,142.5,168.4,Never,Yes,No,Type 2 Diabetes,Metformin,Urgent,Capital General Hospital,Delhi,2025-09-24,2025-09-26,2,Government
+PAT-0739,39,Male,A+,170.7,76.9,26.4,110,73,65,36.9,89.7,194.1,Never,No,No,Coronary Artery Disease,Atorvastatin,Outpatient,Riverfront Medical,Kolkata,2025-01-22,2025-01-22,0,Self-Pay
+PAT-0740,55,Female,O+,157.6,74.6,30,158,105,65,37.1,103.7,174.2,Never,No,Yes,Hypertension,Amlodipine,Urgent,Sunrise Clinic,Chennai,2025-12-10,2025-12-16,6,Private
+PAT-0741,8,Male,B+,143.9,60.1,29,159,100,71,36.4,105.2,137.8,Never,No,Yes,Hypertension,Amlodipine,Outpatient,City Care Hospital,Mumbai,2025-05-29,2025-05-29,0,Government
+PAT-0742,45,Female,O+,161.3,75.8,29.1,116,71,84,37.2,103.1,268.6,Never,No,No,Routine Checkup,Multivitamin,Elective,Northstar Clinic,Delhi,2025-09-18,2025-09-24,6,Employer
+PAT-0743,32,Male,O+,173.4,90,29.9,112,66,70,36.5,90.6,172.8,Never,No,No,Asthma,Albuterol Inhaler,Outpatient,Sahyadri Care Clinic,Pune,2025-01-23,2025-01-23,0,Government
+PAT-0744,62,Female,B+,156.6,66.4,27.1,130,96,66,36.7,79.8,186.9,Current,No,Yes,Hypertension,Amlodipine,Outpatient,Sunrise Clinic,Chennai,2025-02-16,2025-02-16,0,Employer
+PAT-0745,54,Male,AB+,176.7,50,16,153,101,67,37,89.2,222.2,Never,No,Yes,Hypertension,Amlodipine,Urgent,City Care Hospital,Mumbai,2025-04-15,2025-04-19,4,Government
+PAT-0746,40,Male,AB+,185,75.4,22,103,75,75,37.3,86.8,190.4,Current,No,No,Migraine,Sumatriptan,Outpatient,Western Heights Hospital,Pune,2025-08-07,2025-08-07,0,Employer
+PAT-0747,36,Female,O+,155.3,65.8,27.3,145,89,79,37.5,104.6,157.7,Never,No,Yes,Asthma,Albuterol Inhaler,Elective,Marina Medical Center,Chennai,2025-11-15,2025-11-16,1,Private
+PAT-0748,26,Female,A+,146.1,34.2,16,128,67,77,36.2,101.8,207.4,Never,No,No,Routine Checkup,Multivitamin,Elective,Riverfront Medical,Kolkata,2025-10-22,2025-10-28,6,Self-Pay
+PAT-0749,56,Male,AB+,171.8,68.5,23.2,105,63,82,36.6,93.4,191.2,Former,No,No,Thyroid Disorder,Levothyroxine,Outpatient,Harbor Health Clinic,Mumbai,2025-09-18,2025-09-18,0,Government
+PAT-0750,52,Male,B+,175.3,105.5,34.3,138,73,81,37.3,150.4,211.9,Never,Yes,No,Coronary Artery Disease,Atorvastatin,Elective,Deccan Care Hospital,Hyderabad,2025-05-15,2025-05-17,2,Government
+PAT-0751,38,Female,B+,149.9,45.3,20.2,118,77,84,36.5,106.4,198,Former,No,No,Asthma,Albuterol Inhaler,Elective,Riverfront Medical,Kolkata,2025-08-08,2025-08-12,4,Employer
+PAT-0752,20,Male,O+,173,67.5,22.6,115,66,61,37.2,97,135.6,Current,No,No,Coronary Artery Disease,Atorvastatin,Urgent,Central Health Hub,Hyderabad,2025-02-17,2025-02-23,6,Self-Pay
+PAT-0753,52,Female,AB+,181.8,95.3,28.8,113,88,70,36.9,108.4,187.1,Current,No,No,Routine Checkup,Multivitamin,Urgent,Coastal General Hospital,Chennai,2025-06-09,2025-06-16,7,Self-Pay
+PAT-0754,53,Female,AB+,161.8,63.8,24.4,118,88,86,36.5,101.7,153,Never,No,No,Migraine,Sumatriptan,Outpatient,Sahyadri Care Clinic,Pune,2025-01-20,2025-01-20,0,Private
+PAT-0755,58,Female,B+,160.2,61.8,24.1,130,83,66,36.8,86.7,205.3,Never,No,Yes,Hypertension,Amlodipine,Emergency,Riverfront Medical,Kolkata,2025-08-15,2025-08-24,9,Government
+PAT-0756,49,Female,O+,155.4,61,25.3,130,100,56,36.9,95.9,229.1,Never,No,Yes,Hypertension,Amlodipine,Outpatient,Westgate Medical,Ahmedabad,2025-09-19,2025-09-19,0,Government
+PAT-0757,23,Female,A+,149.8,54.4,24.2,132,86,79,36.7,95.6,209.2,Former,No,Yes,Arthritis,Naproxen,Urgent,Westside Medical Center,Mumbai,2025-01-30,2025-02-03,4,Employer
+PAT-0758,53,Male,O+,164.6,68.4,25.2,141,88,74,37.3,156.6,172.6,Current,Yes,Yes,Arthritis,Naproxen,Elective,Harbor Health Clinic,Mumbai,2025-04-20,2025-04-25,5,Employer
+PAT-0759,59,Male,A+,167.8,82.6,29.3,133,81,72,36.9,102.9,182.1,Current,No,Yes,Hypertension,Amlodipine,Elective,Pearl Valley Medical,Hyderabad,2025-06-21,2025-06-26,5,Employer
+PAT-0760,47,Other,O+,160.9,63.3,24.5,134,99,75,37,88.7,205.7,Never,No,Yes,Hypertension,Amlodipine,Outpatient,Deccan Care Hospital,Hyderabad,2025-04-08,2025-04-08,0,Employer
+PAT-0761,35,Male,A+,176.5,65,20.9,120,81,54,37.3,118.4,125,Never,No,No,Coronary Artery Disease,Atorvastatin,Outpatient,Westgate Medical,Ahmedabad,2025-11-20,2025-11-20,0,Private
+PAT-0762,65,Female,O+,166.8,74,26.6,114,76,75,37.1,115.9,178,Never,No,No,Routine Checkup,Multivitamin,Urgent,Sabarmati Health Center,Ahmedabad,2025-06-22,2025-06-26,4,Private
+PAT-0763,19,Female,O+,161.3,51.8,19.9,124,74,85,36.3,111.4,169.4,Never,No,No,Coronary Artery Disease,Atorvastatin,Outpatient,Capital General Hospital,Delhi,2025-07-07,2025-07-07,0,Self-Pay
+PAT-0764,60,Female,AB+,160.2,60.3,23.5,121,74,85,36.3,77.3,216.3,Never,No,No,Routine Checkup,Multivitamin,Emergency,Metro Lifeline Institute,Delhi,2025-06-26,2025-06-29,3,Self-Pay
+PAT-0765,58,Male,B-,175.9,67.9,21.9,120,67,88,37,216.5,200.4,Former,Yes,No,Arthritis,Naproxen,Emergency,Harbor Health Clinic,Mumbai,2025-03-16,2025-03-24,8,Self-Pay
+PAT-0766,50,Male,A+,168.2,69.2,24.5,113,74,68,37.3,110.9,186.2,Current,No,No,Asthma,Albuterol Inhaler,Outpatient,Harbor Health Clinic,Mumbai,2025-12-06,2025-12-06,0,Private
+PAT-0767,79,Female,O+,158.8,67.7,26.8,149,103,74,37.2,103.6,187.4,Never,No,Yes,Coronary Artery Disease,Atorvastatin,Outpatient,Capital General Hospital,Delhi,2025-04-17,2025-04-17,0,Private
+PAT-0768,35,Other,A+,161.9,65,24.8,123,81,81,37.2,84.2,173.6,Never,No,No,Coronary Artery Disease,Atorvastatin,Outpatient,Civic Medical Hub,Pune,2025-04-20,2025-04-20,0,Private
+PAT-0769,31,Male,O+,180.1,58.8,18.1,130,100,86,37.2,87.9,184.7,Never,No,Yes,Coronary Artery Disease,Atorvastatin,Outpatient,Sunrise Clinic,Chennai,2025-01-25,2025-01-25,0,Employer
+PAT-0770,5,Female,B+,128.4,27.8,16.9,126,81,79,37.1,120.7,168.8,Never,Yes,No,Routine Checkup,Multivitamin,Outpatient,Coastal General Hospital,Chennai,2025-04-16,2025-04-16,0,Government
+PAT-0771,74,Female,A+,161.6,60.8,23.3,117,88,86,37,168.5,177.2,Former,Yes,No,Type 2 Diabetes,Metformin,Outpatient,Westgate Medical,Ahmedabad,2025-02-17,2025-02-17,0,Employer
+PAT-0772,75,Other,O+,161,89.2,34.4,117,75,81,36.9,80.1,178.2,Never,No,No,Routine Checkup,Multivitamin,Elective,Coastal General Hospital,Chennai,2025-05-20,2025-05-26,6,Self-Pay
+PAT-0773,57,Male,B+,169.5,80.9,28.2,113,77,63,37.1,103.6,220.3,Never,No,No,Routine Checkup,Multivitamin,Elective,Prime Care Hospital,Ahmedabad,2025-10-24,2025-10-25,1,Government
+PAT-0774,53,Female,O+,162.3,62.7,23.8,114,87,84,36.8,97.7,179.6,Never,No,No,Migraine,Sumatriptan,Elective,Marina Medical Center,Chennai,2025-03-26,2025-03-31,5,Self-Pay
+PAT-0775,73,Male,A+,174.2,54.3,17.9,159,111,71,36.8,93.9,203.4,Never,No,Yes,Arthritis,Naproxen,Outpatient,Northstar Clinic,Delhi,2025-11-04,2025-11-04,0,Private
+PAT-0776,62,Male,O-,173.5,80.8,26.8,130,90,79,37.4,120,213.9,Never,Yes,Yes,Hypertension,Amlodipine,Emergency,Harbor Health Clinic,Mumbai,2025-07-24,2025-07-27,3,Private
+PAT-0777,39,Male,O+,175.2,91.6,29.8,115,82,54,37,78.9,152.3,Never,No,No,Arthritis,Naproxen,Outpatient,Deccan Care Hospital,Hyderabad,2025-04-28,2025-04-28,0,Government
+PAT-0778,68,Female,A+,157.5,61.9,25,152,86,75,36.4,91.3,176.7,Former,No,Yes,Routine Checkup,Multivitamin,Emergency,Garden City Medical,Bengaluru,2025-06-07,2025-06-09,2,Self-Pay
+PAT-0779,36,Female,B-,166,74.7,27.1,123,75,73,36.8,107.9,165.9,Never,No,No,Asthma,Albuterol Inhaler,Outpatient,Sabarmati Health Center,Ahmedabad,2025-01-30,2025-01-30,0,Private
+PAT-0780,47,Male,O+,176.4,90.2,29,130,100,71,36.9,92.8,206,Former,No,Yes,Hypertension,Amlodipine,Outpatient,Metro Lifeline Institute,Delhi,2025-11-22,2025-11-22,0,Employer
+PAT-0781,62,Female,B-,164.1,62.2,23.1,126,62,80,37.2,97.7,218.3,Never,No,No,Routine Checkup,Multivitamin,Urgent,Eastern General Hospital,Kolkata,2025-07-23,2025-07-25,2,Private
+PAT-0782,15,Male,B+,166.2,69.1,25,120,74,68,37.1,99.6,180,Never,No,No,Arthritis,Naproxen,Elective,Metro Lifeline Institute,Delhi,2025-01-05,2025-01-09,4,Self-Pay
+PAT-0783,35,Female,A-,160.2,56.7,22.1,118,71,79,36.4,97.2,191,Former,No,No,Asthma,Albuterol Inhaler,Outpatient,Sabarmati Health Center,Ahmedabad,2025-03-19,2025-03-19,0,Employer
+PAT-0784,45,Other,A+,180.7,59.2,18.1,109,64,86,36.4,104.3,219,Never,No,No,Routine Checkup,Multivitamin,Urgent,Heritage Care Center,Kolkata,2025-07-28,2025-08-03,6,Employer
+PAT-0785,37,Female,O+,150.5,66.8,29.5,97,80,65,37.2,107.2,148.7,Current,No,No,Routine Checkup,Multivitamin,Elective,Heritage Care Center,Kolkata,2025-01-30,2025-01-31,1,Self-Pay
+PAT-0786,50,Female,A+,164.3,85.5,31.7,117,67,90,36.1,181.9,165.3,Never,Yes,No,Type 2 Diabetes,Metformin,Outpatient,Sabarmati Health Center,Ahmedabad,2025-10-23,2025-10-23,0,Self-Pay
+PAT-0787,48,Male,A+,180.4,69.1,21.2,143,102,66,37,96.3,189.5,Current,No,Yes,Migraine,Sumatriptan,Outpatient,Sahyadri Care Clinic,Pune,2025-09-25,2025-09-25,0,Government
+PAT-0788,32,Female,O+,171,62.8,21.5,107,71,70,36.9,100.1,195,Never,No,No,Arthritis,Naproxen,Elective,TechPark Health Center,Bengaluru,2025-11-14,2025-11-21,7,Private
+PAT-0789,74,Female,O-,171.4,95.7,32.6,125,69,63,37.6,117.9,206.7,Never,No,No,Routine Checkup,Multivitamin,Outpatient,Harbor Health Clinic,Mumbai,2025-11-13,2025-11-13,0,Self-Pay
+PAT-0790,25,Male,O+,175.3,71.1,23.1,109,78,68,36.8,99.4,204.7,Never,No,No,Coronary Artery Disease,Atorvastatin,Urgent,Sunrise Clinic,Chennai,2025-04-11,2025-04-17,6,Employer
+PAT-0791,30,Female,A+,162.9,68.7,25.9,123,85,60,37.1,101.8,238.3,Never,No,No,Coronary Artery Disease,Atorvastatin,Urgent,City Care Hospital,Mumbai,2025-06-22,2025-06-26,4,Private
+PAT-0792,20,Male,A+,181.7,92.3,28,109,78,68,37,96.2,213.1,Never,No,No,Arthritis,Naproxen,Outpatient,Southview Hospital,Bengaluru,2025-03-04,2025-03-04,0,Government
+PAT-0793,29,Male,A+,165.3,80.4,29.4,119,74,73,37.2,84.8,125,Current,No,No,Migraine,Sumatriptan,Outpatient,Pearl Valley Medical,Hyderabad,2025-03-30,2025-03-30,0,Government
+PAT-0794,36,Female,A+,152.1,65.8,28.4,106,82,95,36.7,74.5,181.4,Never,No,No,Asthma,Albuterol Inhaler,Urgent,Riverfront Medical,Kolkata,2025-05-19,2025-05-23,4,Private
+PAT-0795,42,Female,O+,159.6,66.1,25.9,121,74,85,36.6,97,145.3,Current,No,No,Routine Checkup,Multivitamin,Outpatient,Westgate Medical,Ahmedabad,2025-06-04,2025-06-04,0,Employer
+PAT-0796,20,Male,A+,170.5,62.5,21.5,111,85,83,36.1,94.4,166.3,Current,No,No,Thyroid Disorder,Levothyroxine,Outpatient,Coastal General Hospital,Chennai,2025-07-16,2025-07-16,0,Self-Pay
+PAT-0797,43,Female,O+,166.5,84,30.3,150,90,76,36.5,88.8,210.4,Current,No,Yes,Hypertension,Amlodipine,Urgent,Northstar Clinic,Delhi,2025-09-08,2025-09-12,4,Employer
+PAT-0798,45,Male,B+,167.8,77.9,27.7,120,60,69,37.1,86.5,168.4,Never,No,No,Routine Checkup,Multivitamin,Elective,Deccan Care Hospital,Hyderabad,2025-03-18,2025-03-25,7,Employer
+PAT-0799,42,Male,O+,180.5,101.1,31,113,76,66,36.7,90.8,213.6,Never,No,No,Routine Checkup,Multivitamin,Elective,Sahyadri Care Clinic,Pune,2025-12-11,2025-12-15,4,Employer
+PAT-0800,38,Other,A+,181.1,68.6,20.9,143,84,62,36.8,85.6,134.2,Current,No,Yes,Thyroid Disorder,Levothyroxine,Urgent,City Care Hospital,Mumbai,2025-12-06,2025-12-13,7,Employer
+PAT-0801,17,Female,A+,162.9,70.1,26.4,124,88,66,36.9,86.6,170.5,Never,No,No,Migraine,Sumatriptan,Emergency,Western Heights Hospital,Pune,2025-01-03,2025-01-11,8,Self-Pay
+PAT-0802,22,Female,O+,159.9,68.5,26.8,106,79,87,36.7,83.3,169.1,Never,No,No,Routine Checkup,Multivitamin,Outpatient,City Care Hospital,Mumbai,2025-10-11,2025-10-11,0,Private
+PAT-0803,17,Other,AB+,149.2,35.9,16.1,108,79,86,37.1,84.5,181.6,Never,No,No,Coronary Artery Disease,Atorvastatin,Outpatient,Westgate Medical,Ahmedabad,2025-10-07,2025-10-07,0,Private
+PAT-0804,33,Male,AB+,177,89,28.4,115,74,63,37,95.4,179.2,Never,No,No,Thyroid Disorder,Levothyroxine,Emergency,Westside Medical Center,Mumbai,2025-02-16,2025-02-18,2,Self-Pay
+PAT-0805,46,Male,O+,175.3,77.4,25.2,155,88,72,37.1,86.4,210.3,Never,No,Yes,Hypertension,Amlodipine,Elective,Harbor Health Clinic,Mumbai,2025-01-18,2025-01-23,5,Private
+PAT-0806,41,Male,A+,181.9,73.4,22.2,138,67,61,37,134.7,178.1,Never,Yes,No,Type 2 Diabetes,Metformin,Emergency,Capital General Hospital,Delhi,2025-06-05,2025-06-08,3,Employer
+PAT-0807,62,Female,B-,158.5,46.4,18.5,118,77,69,37.3,104.4,203.2,Current,No,No,Migraine,Sumatriptan,Outpatient,Central Health Hub,Hyderabad,2025-04-01,2025-04-01,0,Government
+PAT-0808,50,Female,O+,165,61.3,22.5,112,78,76,37.2,152.3,205.7,Never,Yes,No,Type 2 Diabetes,Metformin,Outpatient,Pearl Valley Medical,Hyderabad,2025-01-07,2025-01-07,0,Employer
+PAT-0809,27,Male,O+,173.7,94,31.2,116,73,84,36.5,84.7,178.3,Never,No,No,Asthma,Albuterol Inhaler,Outpatient,Metro Lifeline Institute,Delhi,2025-01-27,2025-01-27,0,Employer
+PAT-0810,42,Female,O+,155.3,38.6,16,111,62,83,37.2,78.7,187.8,Former,No,No,Asthma,Albuterol Inhaler,Outpatient,Prime Care Hospital,Ahmedabad,2025-02-05,2025-02-05,0,Government
+PAT-0811,85,Male,B+,194.3,72.9,19.3,153,87,71,36.1,104.9,186.5,Never,No,Yes,Arthritis,Naproxen,Urgent,Deccan Care Hospital,Hyderabad,2025-07-09,2025-07-13,4,Government
+PAT-0812,70,Female,O+,166.8,80.6,29,144,95,58,36.9,88.9,242,Never,No,Yes,Hypertension,Amlodipine,Urgent,City Care Hospital,Mumbai,2025-09-20,2025-09-24,4,Self-Pay
+PAT-0813,23,Female,AB+,161.6,64.8,24.8,119,79,76,36.5,70,175.9,Current,No,No,Migraine,Sumatriptan,Outpatient,TechPark Health Center,Bengaluru,2025-01-30,2025-01-30,0,Private
+PAT-0814,11,Male,O+,159.9,58.5,22.9,137,75,69,36.4,88.7,179.6,Never,No,No,Routine Checkup,Multivitamin,Outpatient,Harbor Health Clinic,Mumbai,2025-05-01,2025-05-01,0,Private
+PAT-0815,23,Female,O+,161.2,55.3,21.3,117,77,78,36.3,104.3,210.8,Never,No,No,Thyroid Disorder,Levothyroxine,Outpatient,Pearl Valley Medical,Hyderabad,2025-02-22,2025-02-22,0,Self-Pay
+PAT-0816,14,Female,O+,167.9,66.6,23.6,114,83,93,36.3,208.2,126.4,Never,Yes,No,Type 2 Diabetes,Metformin,Outpatient,Westside Medical Center,Mumbai,2025-12-16,2025-12-16,0,Government
+PAT-0817,38,Female,A+,160.7,64.4,24.9,142,91,79,36.8,95.4,149.3,Former,No,Yes,Hypertension,Amlodipine,Emergency,Westside Medical Center,Mumbai,2025-12-23,2026-01-04,12,Self-Pay
+PAT-0818,56,Female,O-,166,53.3,19.3,134,71,81,36.7,204.4,217.3,Current,Yes,No,Type 2 Diabetes,Metformin,Urgent,Westgate Medical,Ahmedabad,2025-07-05,2025-07-10,5,Private
+PAT-0819,55,Male,O+,186.2,102.4,29.5,147,97,71,37.9,98.7,208.5,Never,No,Yes,Hypertension,Amlodipine,Elective,Western Heights Hospital,Pune,2025-01-06,2025-01-07,1,Government
+PAT-0820,10,Male,O+,154.8,54.4,22.7,122,79,62,37,101.9,152,Never,No,No,Arthritis,Naproxen,Outpatient,Heritage Care Center,Kolkata,2025-07-31,2025-07-31,0,Employer
+PAT-0821,45,Female,A+,165,66.5,24.4,120,78,86,36.5,80.3,183.5,Current,No,No,Asthma,Albuterol Inhaler,Urgent,Westside Medical Center,Mumbai,2025-11-27,2025-11-30,3,Government
+PAT-0822,26,Female,B+,165.6,58.2,21.2,130,76,91,36.9,90.7,125,Never,No,No,Routine Checkup,Multivitamin,Outpatient,Coastal General Hospital,Chennai,2025-05-19,2025-05-19,0,Private
+PAT-0823,27,Male,B+,172.7,78.1,26.2,125,84,73,37.7,70,159.7,Never,No,No,Thyroid Disorder,Levothyroxine,Outpatient,Deccan Care Hospital,Hyderabad,2025-04-05,2025-04-05,0,Self-Pay
+PAT-0824,53,Male,A+,170.8,69.2,23.7,127,79,80,37.4,112.9,185.7,Never,No,No,Asthma,Albuterol Inhaler,Outpatient,Southview Hospital,Bengaluru,2025-08-09,2025-08-09,0,Government
+PAT-0825,19,Female,O+,163.1,77.9,29.3,126,74,67,36.9,105.4,161.9,Never,No,No,Migraine,Sumatriptan,Elective,Northstar Clinic,Delhi,2025-04-15,2025-04-20,5,Government
+PAT-0826,10,Male,A+,152.9,66.9,28.6,121,69,66,36.1,113.2,208.7,Never,No,No,Thyroid Disorder,Levothyroxine,Outpatient,Southview Hospital,Bengaluru,2025-09-28,2025-09-28,0,Self-Pay
+PAT-0827,24,Male,O+,174.4,88.4,29.1,145,94,75,36.9,196.4,176,Never,Yes,Yes,Hypertension,Amlodipine,Elective,Sahyadri Care Clinic,Pune,2025-01-21,2025-01-24,3,Private
+PAT-0828,79,Female,B+,171.1,91.4,31.2,95,75,61,36.8,123.8,193.7,Former,No,No,Coronary Artery Disease,Atorvastatin,Emergency,Prime Care Hospital,Ahmedabad,2025-07-27,2025-07-31,4,Private
+PAT-0829,59,Male,O+,168.8,76.5,26.8,114,72,73,36.8,122.3,197.9,Never,Yes,No,Type 2 Diabetes,Metformin,Outpatient,Sunrise Clinic,Chennai,2025-08-09,2025-08-09,0,Private
+PAT-0830,22,Female,AB+,154,62.8,26.5,134,81,74,37.5,89.1,195.2,Never,No,No,Coronary Artery Disease,Atorvastatin,Elective,Riverfront Medical,Kolkata,2025-03-20,2025-03-24,4,Government
+PAT-0831,62,Female,AB+,162.4,68,25.8,141,93,94,36.7,156.8,181.6,Never,Yes,Yes,Hypertension,Amlodipine,Outpatient,Marina Medical Center,Chennai,2025-12-31,2025-12-31,0,Government
+PAT-0832,56,Male,O+,178.2,79.4,25,124,76,81,36.6,173.4,125,Never,Yes,No,Type 2 Diabetes,Metformin,Outpatient,TechPark Health Center,Bengaluru,2025-10-08,2025-10-08,0,Private
+PAT-0833,55,Female,O+,159.9,46.8,18.3,153,93,75,36.2,83.1,199.3,Never,No,Yes,Hypertension,Amlodipine,Outpatient,Sunrise Clinic,Chennai,2025-03-20,2025-03-20,0,Private
+PAT-0834,12,Female,A-,155,58.2,24.2,126,88,65,36.9,93.2,183.7,Never,No,No,Asthma,Albuterol Inhaler,Outpatient,Western Heights Hospital,Pune,2025-02-26,2025-02-26,0,Government
+PAT-0835,42,Male,O-,171.4,68.6,23.4,104,80,81,36.9,81.3,217.6,Former,No,No,Asthma,Albuterol Inhaler,Urgent,Coastal General Hospital,Chennai,2025-08-03,2025-08-06,3,Private
+PAT-0836,52,Female,O+,166.3,52.7,19.1,124,70,55,36.8,72.5,196.1,Former,No,No,Routine Checkup,Multivitamin,Urgent,Coastal General Hospital,Chennai,2025-04-24,2025-04-25,1,Private
+PAT-0837,45,Female,O-,151,44.4,19.5,109,71,77,36.2,75.9,180.1,Never,No,No,Routine Checkup,Multivitamin,Elective,Northstar Clinic,Delhi,2025-04-04,2025-04-06,2,Self-Pay
+PAT-0838,15,Female,A-,158.1,70.4,28.2,129,74,61,37.1,80.3,163.5,Never,No,No,Routine Checkup,Multivitamin,Urgent,City Care Hospital,Mumbai,2025-10-15,2025-10-22,7,Self-Pay
+PAT-0839,85,Male,A-,170.4,62.8,21.6,109,66,59,37,146.6,168.8,Former,Yes,No,Type 2 Diabetes,Metformin,Emergency,Eastern General Hospital,Kolkata,2025-01-07,2025-01-14,7,Private
+PAT-0840,61,Male,O+,179.5,89.8,27.9,116,70,73,36.3,86.4,190.7,Former,No,No,Thyroid Disorder,Levothyroxine,Urgent,Pearl Valley Medical,Hyderabad,2025-04-05,2025-04-12,7,Government
+PAT-0841,5,Female,A+,127.2,53.9,33.3,113,82,54,36.9,179.7,215.3,Never,Yes,No,Type 2 Diabetes,Metformin,Elective,Southview Hospital,Bengaluru,2025-12-09,2025-12-12,3,Employer
+PAT-0842,85,Female,B+,166,78.7,28.6,136,98,77,36.6,100.6,237.1,Current,No,Yes,Coronary Artery Disease,Atorvastatin,Emergency,Harbor Health Clinic,Mumbai,2025-09-16,2025-09-20,4,Employer
+PAT-0843,35,Male,O+,171.2,63.2,21.6,164,97,63,37.3,102.2,206.3,Current,No,Yes,Hypertension,Amlodipine,Urgent,Deccan Care Hospital,Hyderabad,2025-12-31,2026-01-04,4,Private
+PAT-0844,66,Female,O-,161.9,41.9,16,107,85,67,36.3,152.8,201.9,Never,Yes,No,Type 2 Diabetes,Metformin,Urgent,Westgate Medical,Ahmedabad,2025-02-06,2025-02-10,4,Private
+PAT-0845,85,Other,A+,173,61.3,20.5,117,78,80,37,122.1,202.1,Former,No,No,Asthma,Albuterol Inhaler,Outpatient,Eastern General Hospital,Kolkata,2025-12-22,2025-12-22,0,Self-Pay
+PAT-0846,61,Male,O+,171.7,80.4,27.3,135,79,74,37.1,98.2,169.3,Never,No,No,Routine Checkup,Multivitamin,Outpatient,Harbor Health Clinic,Mumbai,2025-03-15,2025-03-15,0,Government
+PAT-0847,10,Male,O+,153.1,66.2,28.2,138,71,82,36.6,102.2,163.4,Never,No,No,Routine Checkup,Multivitamin,Outpatient,Prime Care Hospital,Ahmedabad,2025-04-06,2025-04-06,0,Private
+PAT-0848,46,Female,O+,171.6,101.7,34.5,131,88,80,36.7,147,188.8,Never,Yes,No,Asthma,Albuterol Inhaler,Outpatient,TechPark Health Center,Bengaluru,2025-08-17,2025-08-17,0,Employer
+PAT-0849,72,Male,B+,161.8,48.7,18.6,108,70,79,36.6,96.4,125.7,Never,No,No,Routine Checkup,Multivitamin,Outpatient,Marina Medical Center,Chennai,2025-10-28,2025-10-28,0,Employer
+PAT-0850,68,Female,B+,156.3,53.9,22.1,170,92,71,36.3,103.3,221.4,Never,No,Yes,Asthma,Albuterol Inhaler,Elective,Marina Medical Center,Chennai,2025-11-22,2025-11-28,6,Government
+PAT-0851,16,Other,O+,156.9,84,34.1,126,87,76,37.1,105.4,181.6,Never,No,No,Migraine,Sumatriptan,Urgent,Westgate Medical,Ahmedabad,2025-02-16,2025-02-18,2,Private
+PAT-0852,69,Male,O+,168.5,50.9,17.9,114,75,85,37.4,172.5,215.5,Current,Yes,No,Asthma,Albuterol Inhaler,Outpatient,Coastal General Hospital,Chennai,2025-07-17,2025-07-17,0,Employer
+PAT-0853,48,Female,AB+,164.8,70.1,25.8,144,93,60,36.4,102.3,222.4,Former,No,Yes,Hypertension,Amlodipine,Outpatient,Sahyadri Care Clinic,Pune,2025-03-28,2025-03-28,0,Private
+PAT-0854,28,Female,B+,148.5,53.3,24.2,97,69,84,37.1,107.1,165.8,Current,No,No,Thyroid Disorder,Levothyroxine,Elective,Garden City Medical,Bengaluru,2025-12-01,2025-12-06,5,Employer
+PAT-0855,36,Male,B+,183,79.2,23.6,107,84,74,36.5,100.9,130.3,Never,No,No,Asthma,Albuterol Inhaler,Outpatient,Sahyadri Care Clinic,Pune,2025-04-19,2025-04-19,0,Private
+PAT-0856,58,Female,O+,158.2,84.7,33.8,132,83,80,36.9,121.8,242.5,Never,Yes,Yes,Hypertension,Amlodipine,Urgent,Eastern General Hospital,Kolkata,2025-12-21,2025-12-22,1,Employer
+PAT-0857,68,Male,A+,177,88.7,28.3,129,69,67,36.9,102.6,183.7,Former,No,No,Asthma,Albuterol Inhaler,Urgent,Westside Medical Center,Mumbai,2025-11-20,2025-11-27,7,Private
+PAT-0858,60,Male,O-,182.4,88.4,26.6,135,73,70,36.2,85.4,236.2,Never,No,No,Routine Checkup,Multivitamin,Outpatient,Westgate Medical,Ahmedabad,2025-11-26,2025-11-26,0,Government
+PAT-0859,56,Male,A-,167.7,69.7,24.8,127,72,95,36.9,118.4,224.8,Current,No,No,Migraine,Sumatriptan,Elective,Marina Medical Center,Chennai,2025-06-06,2025-06-13,7,Employer
+PAT-0860,57,Female,A+,163.5,57.1,21.4,114,71,84,37.2,82.9,172.5,Never,No,No,Asthma,Albuterol Inhaler,Urgent,Metro Lifeline Institute,Delhi,2025-04-03,2025-04-09,6,Government
+PAT-0861,75,Male,O+,178.2,117.5,37,135,102,74,36.3,120,213.3,Never,Yes,Yes,Routine Checkup,Multivitamin,Outpatient,Westside Medical Center,Mumbai,2025-02-22,2025-02-22,0,Government
+PAT-0862,16,Female,O+,157.5,62.4,25.2,114,76,77,36.5,113.1,204,Never,No,No,Arthritis,Naproxen,Outpatient,City Care Hospital,Mumbai,2025-09-04,2025-09-04,0,Employer
+PAT-0863,48,Female,A+,162.6,58.5,22.1,116,66,84,36.8,167.4,209.5,Current,Yes,No,Type 2 Diabetes,Metformin,Outpatient,City Care Hospital,Mumbai,2025-01-02,2025-01-02,0,Private
+PAT-0864,54,Female,O+,165.7,50.3,18.3,125,64,74,36.8,120,184.5,Never,Yes,No,Routine Checkup,Multivitamin,Urgent,TechPark Health Center,Bengaluru,2025-09-24,2025-10-01,7,Private
+PAT-0865,45,Male,B+,172.8,70.1,23.5,118,80,63,36.7,78.8,246.9,Never,No,No,Routine Checkup,Multivitamin,Outpatient,Heritage Care Center,Kolkata,2025-02-04,2025-02-04,0,Government
+PAT-0866,31,Female,O+,148.7,35.7,16.1,118,71,75,36.9,97.4,188.3,Never,No,No,Routine Checkup,Multivitamin,Outpatient,Westgate Medical,Ahmedabad,2025-05-02,2025-05-02,0,Private
+PAT-0867,39,Male,O-,166.3,61.7,22.3,114,75,89,36.9,87.9,151.1,Never,No,No,Routine Checkup,Multivitamin,Elective,Harbor Health Clinic,Mumbai,2025-06-26,2025-06-29,3,Employer
+PAT-0868,24,Male,A+,171.4,98.3,33.5,104,68,77,36.9,102.9,177.3,Former,No,No,Routine Checkup,Multivitamin,Outpatient,Westgate Medical,Ahmedabad,2025-03-16,2025-03-16,0,Self-Pay
+PAT-0869,15,Male,O+,167.9,75.2,26.7,117,75,82,36.5,85.1,178.3,Never,No,No,Migraine,Sumatriptan,Urgent,Sabarmati Health Center,Ahmedabad,2025-03-05,2025-03-08,3,Employer
+PAT-0870,62,Female,B-,155.7,60.2,24.8,108,63,85,36.9,96.1,226.3,Current,No,No,Routine Checkup,Multivitamin,Urgent,TechPark Health Center,Bengaluru,2025-01-06,2025-01-13,7,Private
+PAT-0871,35,Female,A+,163.9,58.8,21.9,143,103,74,36.6,102.4,162.2,Never,No,Yes,Hypertension,Amlodipine,Urgent,Westgate Medical,Ahmedabad,2025-08-02,2025-08-04,2,Employer
+PAT-0872,74,Male,O+,171.7,81,27.5,148,93,72,36.8,208.3,175.8,Former,Yes,Yes,Hypertension,Amlodipine,Elective,Marina Medical Center,Chennai,2025-03-10,2025-03-15,5,Government
+PAT-0873,19,Female,O+,160.1,79.8,31.1,121,82,71,36.3,79.2,218.6,Never,No,No,Asthma,Albuterol Inhaler,Elective,Coastal General Hospital,Chennai,2025-09-15,2025-09-20,5,Government
+PAT-0874,54,Male,B+,164.5,85.9,31.7,132,98,74,37.2,91.1,216.5,Never,No,Yes,Hypertension,Amlodipine,Urgent,Westside Medical Center,Mumbai,2025-01-10,2025-01-12,2,Self-Pay
+PAT-0875,42,Male,A+,171.3,78.4,26.7,118,76,82,36.1,164.4,229.4,Never,Yes,No,Type 2 Diabetes,Metformin,Elective,Civic Medical Hub,Pune,2025-11-25,2025-11-30,5,Government
+PAT-0876,56,Female,A+,153.1,73,31.1,133,84,68,36.7,104.1,195.3,Never,No,No,Routine Checkup,Multivitamin,Emergency,Sabarmati Health Center,Ahmedabad,2025-06-23,2025-06-26,3,Self-Pay
+PAT-0877,56,Male,O+,176,81.7,26.4,107,81,54,37.4,98,161.3,Former,No,No,Coronary Artery Disease,Atorvastatin,Emergency,Western Heights Hospital,Pune,2025-08-19,2025-08-25,6,Private
+PAT-0878,33,Female,O-,164.7,64.3,23.7,111,75,68,37.4,82.7,205.6,Never,No,No,Arthritis,Naproxen,Outpatient,Sahyadri Care Clinic,Pune,2025-04-26,2025-04-26,0,Self-Pay
+PAT-0879,44,Female,A+,152.6,59.5,25.6,111,61,68,36.6,120,188.8,Current,Yes,No,Asthma,Albuterol Inhaler,Outpatient,Deccan Care Hospital,Hyderabad,2025-05-01,2025-05-01,0,Private
+PAT-0880,20,Male,A+,164.2,76.5,28.4,120,68,85,37,98,190.5,Former,No,No,Arthritis,Naproxen,Urgent,Metro Lifeline Institute,Delhi,2025-04-30,2025-05-02,2,Government
+PAT-0881,79,Female,A+,165.7,74.6,27.2,110,77,83,37.5,94,198.7,Never,No,No,Routine Checkup,Multivitamin,Elective,Northstar Clinic,Delhi,2025-05-24,2025-05-27,3,Private
+PAT-0882,58,Male,O+,178.7,91,28.5,113,76,81,36.7,166.2,214.2,Never,Yes,No,Type 2 Diabetes,Metformin,Outpatient,Eastern General Hospital,Kolkata,2025-03-26,2025-03-26,0,Self-Pay
+PAT-0883,79,Other,AB+,177.5,75.2,23.9,132,84,86,37,102.9,148.9,Former,No,No,Migraine,Sumatriptan,Emergency,Central Health Hub,Hyderabad,2025-06-12,2025-06-22,10,Employer
+PAT-0884,48,Male,B+,168.6,84.1,29.6,109,71,74,36.5,133.3,200.7,Never,Yes,No,Type 2 Diabetes,Metformin,Urgent,Sabarmati Health Center,Ahmedabad,2025-03-12,2025-03-17,5,Self-Pay
+PAT-0885,42,Female,O+,154.2,70.7,29.7,117,75,86,37.6,92.3,160,Current,No,No,Asthma,Albuterol Inhaler,Outpatient,Pearl Valley Medical,Hyderabad,2025-03-10,2025-03-10,0,Private
+PAT-0886,37,Male,O+,169.4,95.8,33.4,95,76,73,36.7,162.5,179.7,Never,Yes,No,Type 2 Diabetes,Metformin,Outpatient,Pearl Valley Medical,Hyderabad,2025-12-30,2025-12-30,0,Employer
+PAT-0887,48,Female,AB+,156.3,57.1,23.4,111,77,84,36.9,90.2,194.8,Never,No,No,Routine Checkup,Multivitamin,Outpatient,Civic Medical Hub,Pune,2025-05-04,2025-05-04,0,Private
+PAT-0888,58,Male,O+,176.6,68.1,21.8,121,86,86,36.7,111.7,162.7,Never,No,No,Coronary Artery Disease,Atorvastatin,Emergency,Coastal General Hospital,Chennai,2025-03-27,2025-04-06,10,Private
+PAT-0889,43,Male,O+,157.4,59.1,23.9,120,71,60,37,90,203.1,Current,No,No,Asthma,Albuterol Inhaler,Emergency,Northstar Clinic,Delhi,2025-12-06,2025-12-11,5,Employer
+PAT-0890,22,Male,A+,177.9,102,32.2,118,68,79,36.8,175,196.4,Current,Yes,No,Routine Checkup,Multivitamin,Outpatient,Riverfront Medical,Kolkata,2025-09-15,2025-09-15,0,Government
+PAT-0891,56,Male,O+,177.1,78.2,24.9,122,78,95,37,90.2,228.8,Current,No,No,Routine Checkup,Multivitamin,Elective,Heritage Care Center,Kolkata,2025-12-13,2025-12-18,5,Self-Pay
+PAT-0892,5,Female,AB+,125.3,37.2,23.7,110,79,84,37.2,104.5,125,Never,No,No,Routine Checkup,Multivitamin,Urgent,Heritage Care Center,Kolkata,2025-08-05,2025-08-09,4,Private
+PAT-0893,41,Male,O+,180.6,69,21.2,122,78,77,37.3,93.2,134,Never,No,No,Thyroid Disorder,Levothyroxine,Outpatient,Eastern General Hospital,Kolkata,2025-02-19,2025-02-19,0,Government
+PAT-0894,27,Male,O+,171.6,67.7,23,131,78,72,36.6,83,150.2,Former,No,No,Arthritis,Naproxen,Outpatient,Civic Medical Hub,Pune,2025-06-13,2025-06-13,0,Private
+PAT-0895,56,Male,B+,170.6,63.3,21.7,138,88,70,36.8,108.6,211.8,Former,No,Yes,Thyroid Disorder,Levothyroxine,Elective,Central Health Hub,Hyderabad,2025-06-12,2025-06-19,7,Private
+PAT-0896,35,Male,B+,175.8,56.9,18.4,97,64,59,36.7,91.8,177.7,Former,No,No,Migraine,Sumatriptan,Urgent,Harbor Health Clinic,Mumbai,2025-02-08,2025-02-10,2,Private
+PAT-0897,21,Female,O+,161.9,78.1,29.8,122,76,60,37.1,105.9,178.1,Never,No,No,Routine Checkup,Multivitamin,Outpatient,Central Health Hub,Hyderabad,2025-01-09,2025-01-09,0,Self-Pay
+PAT-0898,48,Female,B-,169.4,97.1,33.8,118,70,66,37.4,100.2,221.3,Never,No,No,Asthma,Albuterol Inhaler,Elective,Civic Medical Hub,Pune,2025-11-01,2025-11-04,3,Private
+PAT-0899,60,Male,A+,184.9,86.1,25.2,133,87,81,36.6,79.2,180,Never,No,No,Migraine,Sumatriptan,Outpatient,Pearl Valley Medical,Hyderabad,2025-04-02,2025-04-02,0,Employer
+PAT-0900,39,Female,A-,156.4,82.7,33.8,114,74,70,37.5,101.3,204.8,Current,No,No,Asthma,Albuterol Inhaler,Emergency,Central Health Hub,Hyderabad,2025-05-08,2025-05-16,8,Private
+PAT-0901,38,Female,A+,158.8,40.3,16,142,105,71,37.3,110.1,175.3,Never,No,Yes,Hypertension,Amlodipine,Elective,Western Heights Hospital,Pune,2025-06-02,2025-06-05,3,Employer
+PAT-0902,22,Female,B-,155.7,55.3,22.8,95,70,64,36.8,74.6,142.6,Never,No,No,Arthritis,Naproxen,Outpatient,Marina Medical Center,Chennai,2025-11-18,2025-11-18,0,Government
+PAT-0903,29,Other,A+,173,85.4,28.5,119,76,84,36.2,99.6,176.3,Current,No,No,Routine Checkup,Multivitamin,Elective,Pearl Valley Medical,Hyderabad,2025-07-31,2025-08-05,5,Private
+PAT-0904,54,Female,A+,169.1,79.4,27.8,138,76,67,36.6,118.1,198.3,Former,No,No,Asthma,Albuterol Inhaler,Elective,Eastern General Hospital,Kolkata,2025-02-28,2025-03-05,5,Private
+PAT-0905,64,Male,O+,166.9,54.8,19.7,108,78,102,37.7,94.8,166.5,Former,No,No,Migraine,Sumatriptan,Outpatient,Westgate Medical,Ahmedabad,2025-11-07,2025-11-07,0,Private
+PAT-0906,81,Female,B+,159.6,84.7,33.3,112,76,77,36.7,98.9,241.2,Never,No,No,Routine Checkup,Multivitamin,Emergency,Metro Lifeline Institute,Delhi,2025-11-29,2025-12-11,12,Employer
+PAT-0907,43,Male,AB+,170.5,46.5,16,131,77,64,37.4,94.3,171.8,Never,No,No,Coronary Artery Disease,Atorvastatin,Urgent,Garden City Medical,Bengaluru,2025-04-10,2025-04-12,2,Government
+PAT-0908,61,Male,B+,175.5,71.6,23.2,117,72,76,36.4,183.4,200.3,Current,Yes,No,Type 2 Diabetes,Metformin,Urgent,Westside Medical Center,Mumbai,2025-02-23,2025-02-25,2,Private
+PAT-0909,34,Male,AB+,171.9,56.9,19.3,120,73,71,36.7,88.1,172.2,Never,No,No,Routine Checkup,Multivitamin,Urgent,Heritage Care Center,Kolkata,2025-09-05,2025-09-10,5,Self-Pay
+PAT-0910,39,Male,O+,166.3,80.2,29,124,60,67,36.9,91.4,159.5,Current,No,No,Coronary Artery Disease,Atorvastatin,Outpatient,Coastal General Hospital,Chennai,2025-05-12,2025-05-12,0,Private
+PAT-0911,47,Male,O+,183.7,85,25.2,110,76,95,37.1,99.8,186.7,Never,No,No,Routine Checkup,Multivitamin,Outpatient,City Care Hospital,Mumbai,2025-03-04,2025-03-04,0,Employer
+PAT-0912,26,Female,B+,160,66.8,26.1,120,65,84,37.2,113.8,149,Former,No,No,Asthma,Albuterol Inhaler,Urgent,Eastern General Hospital,Kolkata,2025-01-07,2025-01-14,7,Private
+PAT-0913,47,Female,O+,161.2,86.7,33.4,168,94,74,36.7,94.8,206.7,Current,No,Yes,Hypertension,Amlodipine,Urgent,Coastal General Hospital,Chennai,2025-03-11,2025-03-16,5,Government
+PAT-0914,74,Male,O+,168.2,71.9,25.4,129,73,66,37.2,96.8,146.2,Never,No,No,Migraine,Sumatriptan,Elective,Eastern General Hospital,Kolkata,2025-05-31,2025-06-02,2,Private
+PAT-0915,15,Female,A+,166.2,88.9,32.2,111,81,69,36.7,82.6,221.9,Never,No,No,Coronary Artery Disease,Atorvastatin,Outpatient,Prime Care Hospital,Ahmedabad,2025-10-09,2025-10-09,0,Private
+PAT-0916,33,Female,B-,153.8,40.8,17.2,113,75,63,37.2,103.3,170.8,Former,No,No,Coronary Artery Disease,Atorvastatin,Elective,Capital General Hospital,Delhi,2025-07-26,2025-07-28,2,Private
+PAT-0917,64,Male,O+,168.6,54.5,19.2,125,65,74,36.7,90.6,204.2,Former,No,No,Arthritis,Naproxen,Outpatient,Coastal General Hospital,Chennai,2025-11-28,2025-11-28,0,Employer
+PAT-0918,35,Male,O+,180.2,97.8,30.1,120,73,83,37.1,108,210.1,Never,No,No,Thyroid Disorder,Levothyroxine,Outpatient,Western Heights Hospital,Pune,2025-01-13,2025-01-13,0,Employer
+PAT-0919,24,Male,AB+,183.9,81.7,24.2,117,78,59,37.4,85.5,192.8,Never,No,No,Migraine,Sumatriptan,Outpatient,Pearl Valley Medical,Hyderabad,2025-07-22,2025-07-22,0,Private
+PAT-0920,43,Male,A+,185,105.8,30.9,116,73,73,36.7,263.3,208.4,Never,Yes,No,Type 2 Diabetes,Metformin,Outpatient,Pearl Valley Medical,Hyderabad,2025-12-19,2025-12-19,0,Government
+PAT-0921,34,Female,A+,149.9,52.7,23.5,115,88,89,36.3,91.4,177.6,Current,No,No,Migraine,Sumatriptan,Elective,Eastern General Hospital,Kolkata,2025-04-10,2025-04-15,5,Employer
+PAT-0922,50,Female,O+,157.3,77.7,31.4,123,78,80,36.7,131.7,181.9,Never,Yes,No,Type 2 Diabetes,Metformin,Urgent,Capital General Hospital,Delhi,2025-03-14,2025-03-15,1,Self-Pay
+PAT-0923,62,Female,A+,166.5,73.4,26.5,116,73,82,36.3,92.1,144.6,Former,No,No,Routine Checkup,Multivitamin,Urgent,Harbor Health Clinic,Mumbai,2025-08-14,2025-08-20,6,Private
+PAT-0924,57,Male,A+,169.5,101.8,35.4,119,77,79,36.8,110.8,236,Never,No,No,Asthma,Albuterol Inhaler,Outpatient,Prime Care Hospital,Ahmedabad,2025-01-23,2025-01-23,0,Private
+PAT-0925,45,Male,B-,168.4,67.6,23.8,111,67,79,36.7,89.9,211.3,Never,No,No,Asthma,Albuterol Inhaler,Emergency,Southview Hospital,Bengaluru,2025-05-18,2025-05-23,5,Private
+PAT-0926,47,Male,O+,158.1,64.9,26,105,67,70,36.7,83.6,203.9,Never,No,No,Routine Checkup,Multivitamin,Outpatient,Prime Care Hospital,Ahmedabad,2025-11-08,2025-11-08,0,Private
+PAT-0927,70,Female,O+,159.6,61.9,24.3,139,97,92,36.6,90.7,208.2,Former,No,Yes,Hypertension,Amlodipine,Urgent,Capital General Hospital,Delhi,2025-03-19,2025-03-21,2,Self-Pay
+PAT-0928,45,Female,AB+,153.5,58.5,24.8,120,75,78,36.8,120.7,220,Never,No,No,Routine Checkup,Multivitamin,Elective,Capital General Hospital,Delhi,2025-11-26,2025-11-27,1,Private
+PAT-0929,46,Other,B+,168.8,56.8,19.9,154,89,78,36.9,95,234,Never,No,Yes,Thyroid Disorder,Levothyroxine,Outpatient,City Care Hospital,Mumbai,2025-06-25,2025-06-25,0,Private
+PAT-0930,43,Female,A+,151.2,40.6,17.8,111,77,87,37.2,94.9,187.2,Former,No,No,Asthma,Albuterol Inhaler,Urgent,Sabarmati Health Center,Ahmedabad,2025-09-26,2025-10-03,7,Self-Pay
+PAT-0931,41,Male,B+,163.7,86.4,32.2,113,70,64,37,103.2,158.7,Former,No,No,Coronary Artery Disease,Atorvastatin,Outpatient,Central Health Hub,Hyderabad,2025-01-13,2025-01-13,0,Self-Pay
+PAT-0932,85,Female,B+,152.2,50.5,21.8,123,84,65,36.1,180.6,162,Former,Yes,No,Routine Checkup,Multivitamin,Outpatient,Eastern General Hospital,Kolkata,2025-07-12,2025-07-12,0,Private
+PAT-0933,66,Male,B+,176.8,61.6,19.7,122,71,58,36.7,121.9,208.2,Former,Yes,No,Migraine,Sumatriptan,Elective,Southview Hospital,Bengaluru,2025-08-15,2025-08-20,5,Private
+PAT-0934,44,Male,B+,161.9,74.1,28.3,134,80,54,36.7,88.4,172.7,Current,No,No,Asthma,Albuterol Inhaler,Elective,Southview Hospital,Bengaluru,2025-09-14,2025-09-18,4,Government
+PAT-0935,43,Male,AB+,173.3,80.4,26.8,113,77,73,36.7,101.4,135.4,Former,No,No,Arthritis,Naproxen,Outpatient,Marina Medical Center,Chennai,2025-11-23,2025-11-23,0,Employer
+PAT-0936,43,Male,AB+,160.8,58.6,22.7,122,78,77,36.7,96.9,222.1,Current,No,No,Asthma,Albuterol Inhaler,Outpatient,Garden City Medical,Bengaluru,2025-11-19,2025-11-19,0,Self-Pay
+PAT-0937,60,Female,O+,153.6,85.6,36.3,111,79,77,36.9,192.4,216.8,Former,Yes,No,Type 2 Diabetes,Metformin,Elective,Pearl Valley Medical,Hyderabad,2025-09-16,2025-09-22,6,Government
+PAT-0938,47,Male,B+,186.4,94.7,27.3,128,84,70,36.9,83.8,203.5,Current,No,No,Coronary Artery Disease,Atorvastatin,Outpatient,Metro Lifeline Institute,Delhi,2025-08-15,2025-08-15,0,Private
+PAT-0939,40,Male,O+,174.2,87.7,28.9,109,75,80,36.7,109.9,197.8,Current,No,No,Coronary Artery Disease,Atorvastatin,Emergency,Civic Medical Hub,Pune,2025-05-07,2025-05-17,10,Employer
+PAT-0940,20,Female,O+,164.1,86.3,32,117,73,74,36.7,100.7,156.2,Never,No,No,Thyroid Disorder,Levothyroxine,Elective,Sahyadri Care Clinic,Pune,2025-03-01,2025-03-06,5,Employer
+PAT-0941,63,Female,A+,173.7,92.6,30.7,113,73,78,37.3,103.7,225.7,Current,No,No,Asthma,Albuterol Inhaler,Outpatient,Prime Care Hospital,Ahmedabad,2025-11-20,2025-11-20,0,Government
+PAT-0942,45,Female,O+,157.4,71,28.7,112,71,81,36.8,94.6,210.7,Never,No,No,Routine Checkup,Multivitamin,Outpatient,Sunrise Clinic,Chennai,2025-10-11,2025-10-11,0,Private
+PAT-0943,35,Male,O+,177.1,83.3,26.6,130,83,60,36.8,104.6,235.8,Never,No,No,Coronary Artery Disease,Atorvastatin,Outpatient,Central Health Hub,Hyderabad,2025-07-18,2025-07-18,0,Government
+PAT-0944,28,Male,O+,168.2,81.2,28.7,114,75,71,36.8,155.4,139,Never,Yes,No,Type 2 Diabetes,Metformin,Urgent,Harbor Health Clinic,Mumbai,2025-07-31,2025-08-01,1,Private
+PAT-0945,46,Female,O+,150.3,60.1,26.6,105,77,72,36.7,101.7,189,Current,No,No,Migraine,Sumatriptan,Elective,Riverfront Medical,Kolkata,2025-08-23,2025-08-30,7,Private
+PAT-0946,29,Male,AB+,182.5,88.3,26.5,130,92,73,36.7,90.4,227.2,Never,No,Yes,Hypertension,Amlodipine,Elective,Sahyadri Care Clinic,Pune,2025-05-08,2025-05-14,6,Self-Pay
+PAT-0947,53,Female,B+,157.1,77.2,31.3,102,71,81,36.5,70,204.1,Former,No,No,Arthritis,Naproxen,Urgent,City Care Hospital,Mumbai,2025-12-25,2025-12-26,1,Private
+PAT-0948,22,Female,O+,149.3,54.1,24.3,114,73,80,36.9,83.3,185.7,Former,No,No,Migraine,Sumatriptan,Urgent,Sahyadri Care Clinic,Pune,2025-07-18,2025-07-22,4,Private
+PAT-0949,80,Female,AB+,151.8,49.9,21.7,138,60,78,36.1,101.3,176.6,Never,No,No,Routine Checkup,Multivitamin,Outpatient,Eastern General Hospital,Kolkata,2025-02-08,2025-02-08,0,Government
+PAT-0950,58,Female,A+,163.9,84,31.3,116,63,89,36.1,102.6,274.2,Never,No,No,Arthritis,Naproxen,Elective,City Care Hospital,Mumbai,2025-06-18,2025-06-22,4,Self-Pay
+PAT-0951,11,Female,A+,159.7,63.1,24.7,115,71,72,36.4,80.5,187.1,Never,No,No,Arthritis,Naproxen,Elective,Sabarmati Health Center,Ahmedabad,2025-05-05,2025-05-10,5,Employer
+PAT-0952,16,Male,B+,162.8,88.5,33.4,131,80,81,37.2,83.7,202,Never,No,No,Asthma,Albuterol Inhaler,Outpatient,Heritage Care Center,Kolkata,2025-11-24,2025-11-24,0,Government
+PAT-0953,22,Male,O+,191.3,103.9,28.4,132,71,72,37.1,194.5,181,Never,Yes,No,Type 2 Diabetes,Metformin,Outpatient,Westside Medical Center,Mumbai,2025-09-13,2025-09-13,0,Government
+PAT-0954,52,Male,A+,157.6,70.4,28.3,131,79,75,36.7,102.1,231.8,Former,No,No,Arthritis,Naproxen,Outpatient,Metro Lifeline Institute,Delhi,2025-02-15,2025-02-15,0,Private
+PAT-0955,44,Female,O+,159.9,67,26.2,144,97,72,37,85.2,161.7,Never,No,Yes,Hypertension,Amlodipine,Elective,Heritage Care Center,Kolkata,2025-07-31,2025-08-01,1,Private
+PAT-0956,24,Male,B+,158,57,22.8,114,79,85,37.1,93.7,183.9,Current,No,No,Thyroid Disorder,Levothyroxine,Elective,Coastal General Hospital,Chennai,2025-02-21,2025-02-24,3,Government
+PAT-0957,33,Other,A+,162.3,83.4,31.7,116,88,59,36.8,86,162.9,Former,No,No,Thyroid Disorder,Levothyroxine,Outpatient,TechPark Health Center,Bengaluru,2025-09-30,2025-09-30,0,Employer
+PAT-0958,33,Female,O+,164.2,47.1,17.5,119,72,87,37.3,81.1,213.9,Never,No,No,Migraine,Sumatriptan,Outpatient,Coastal General Hospital,Chennai,2025-08-12,2025-08-12,0,Government
+PAT-0959,42,Female,AB+,163.5,64.4,24.1,109,72,77,36.7,92.9,151.6,Never,No,No,Asthma,Albuterol Inhaler,Elective,Metro Lifeline Institute,Delhi,2025-11-29,2025-12-06,7,Government
+PAT-0960,47,Male,B+,164.1,88.6,32.9,141,90,66,36.9,151.2,196.5,Never,Yes,Yes,Hypertension,Amlodipine,Outpatient,Heritage Care Center,Kolkata,2025-11-16,2025-11-16,0,Employer
+PAT-0961,23,Female,B+,163,49.2,18.5,102,75,74,36.9,104.4,162.2,Never,No,No,Routine Checkup,Multivitamin,Emergency,City Care Hospital,Mumbai,2025-09-29,2025-10-10,11,Private
+PAT-0962,56,Male,B+,170.5,84.1,28.9,105,70,77,36.4,96.7,193.3,Former,No,No,Routine Checkup,Multivitamin,Elective,Northstar Clinic,Delhi,2025-05-10,2025-05-12,2,Private
+PAT-0963,19,Male,AB+,161.2,75.2,28.9,97,81,59,36.8,100.6,249.6,Former,No,No,Migraine,Sumatriptan,Elective,Civic Medical Hub,Pune,2025-08-30,2025-09-02,3,Self-Pay
+PAT-0964,51,Male,A+,174.5,94.2,30.9,148,95,78,36.7,77.8,201.2,Never,No,Yes,Routine Checkup,Multivitamin,Emergency,Deccan Care Hospital,Hyderabad,2025-02-25,2025-03-03,6,Government
+PAT-0965,67,Female,AB-,165.8,88.8,32.3,124,72,54,36.4,157.5,196.1,Never,Yes,No,Type 2 Diabetes,Metformin,Outpatient,Riverfront Medical,Kolkata,2025-07-01,2025-07-01,0,Self-Pay
+PAT-0966,54,Male,A+,179.9,74.5,23,141,87,99,37.1,173,166.3,Current,Yes,Yes,Thyroid Disorder,Levothyroxine,Outpatient,Pearl Valley Medical,Hyderabad,2025-01-22,2025-01-22,0,Self-Pay
+PAT-0967,42,Male,B+,157.7,78.2,31.4,132,80,73,36.5,77.2,224.2,Never,No,No,Routine Checkup,Multivitamin,Outpatient,Prime Care Hospital,Ahmedabad,2025-03-08,2025-03-08,0,Self-Pay
+PAT-0968,40,Male,O+,160.9,80,30.9,148,86,67,36.5,80.3,196.2,Never,No,Yes,Routine Checkup,Multivitamin,Outpatient,Deccan Care Hospital,Hyderabad,2025-07-17,2025-07-17,0,Self-Pay
+PAT-0969,31,Female,O+,150.1,47.5,21.1,128,70,84,36.9,78,150.9,Never,No,No,Asthma,Albuterol Inhaler,Elective,Garden City Medical,Bengaluru,2025-03-03,2025-03-08,5,Employer
+PAT-0970,69,Female,O+,155.5,53.7,22.2,125,74,75,37.3,221.1,158.5,Former,Yes,No,Routine Checkup,Multivitamin,Outpatient,Sahyadri Care Clinic,Pune,2025-08-18,2025-08-18,0,Private
+PAT-0971,52,Male,B+,171.5,68.8,23.4,160,84,63,36.3,81.2,181.6,Never,No,Yes,Coronary Artery Disease,Atorvastatin,Outpatient,Sahyadri Care Clinic,Pune,2025-08-14,2025-08-14,0,Private
+PAT-0972,33,Female,O+,168.7,63.2,22.2,120,75,70,37.1,112.3,206.2,Current,No,No,Routine Checkup,Multivitamin,Elective,Coastal General Hospital,Chennai,2025-01-20,2025-01-25,5,Government
+PAT-0973,56,Female,B+,166.8,90.5,32.5,111,77,63,36.9,91.8,214.2,Never,No,No,Thyroid Disorder,Levothyroxine,Elective,TechPark Health Center,Bengaluru,2025-03-26,2025-03-29,3,Employer
+PAT-0974,41,Female,A+,159.8,70.4,27.6,106,76,67,37.1,77,185.8,Former,No,No,Routine Checkup,Multivitamin,Outpatient,Sahyadri Care Clinic,Pune,2025-02-26,2025-02-26,0,Government
+PAT-0975,13,Male,A+,173,92.8,31,131,76,73,37.2,73.1,176.5,Never,No,No,Routine Checkup,Multivitamin,Outpatient,Northstar Clinic,Delhi,2025-12-07,2025-12-07,0,Private
+PAT-0976,26,Male,B+,184.2,77.4,22.8,133,69,85,36.5,86.1,198.8,Never,No,No,Asthma,Albuterol Inhaler,Outpatient,Southview Hospital,Bengaluru,2025-05-17,2025-05-17,0,Private
+PAT-0977,42,Female,AB+,175.1,84.1,27.4,109,80,70,37,71.3,135.6,Never,No,No,Routine Checkup,Multivitamin,Elective,Prime Care Hospital,Ahmedabad,2025-10-29,2025-11-02,4,Employer
+PAT-0978,34,Male,O+,180.1,80.8,24.9,123,79,82,36.7,220.5,164.9,Never,Yes,No,Routine Checkup,Multivitamin,Urgent,TechPark Health Center,Bengaluru,2025-04-17,2025-04-24,7,Private
+PAT-0979,56,Female,B+,155.4,58.6,24.3,106,77,59,36.1,145.2,145.2,Never,Yes,No,Type 2 Diabetes,Metformin,Urgent,Westgate Medical,Ahmedabad,2025-03-18,2025-03-25,7,Private
+PAT-0980,67,Female,A+,166.8,73.3,26.3,104,72,82,36.3,91.8,192.5,Never,No,No,Asthma,Albuterol Inhaler,Urgent,Sabarmati Health Center,Ahmedabad,2025-04-19,2025-04-20,1,Government
+PAT-0981,55,Female,B+,160.3,47,18.3,151,80,54,36.5,164.8,179.4,Never,Yes,Yes,Routine Checkup,Multivitamin,Urgent,Westside Medical Center,Mumbai,2025-06-30,2025-07-05,5,Private
+PAT-0982,54,Male,B+,171.9,85,28.8,103,60,65,37.5,79.4,145.3,Never,No,No,Routine Checkup,Multivitamin,Urgent,Sabarmati Health Center,Ahmedabad,2025-03-16,2025-03-18,2,Private
+PAT-0983,61,Female,O+,167.1,58.9,21.1,131,71,70,36.9,84.8,179.9,Never,No,No,Asthma,Albuterol Inhaler,Outpatient,Coastal General Hospital,Chennai,2025-01-14,2025-01-14,0,Employer
+PAT-0984,39,Male,B-,171.3,60.1,20.5,138,76,79,36.7,105.9,196.3,Former,No,No,Routine Checkup,Multivitamin,Outpatient,Central Health Hub,Hyderabad,2025-01-31,2025-01-31,0,Private
+PAT-0985,43,Female,A-,149.1,60.8,27.3,128,68,76,36.7,80.4,187.3,Former,No,No,Coronary Artery Disease,Atorvastatin,Elective,Coastal General Hospital,Chennai,2025-01-02,2025-01-07,5,Government
+PAT-0986,44,Female,O+,147.3,59.1,27.2,122,76,94,36.5,98.2,192.9,Never,No,No,Arthritis,Naproxen,Outpatient,Sahyadri Care Clinic,Pune,2025-03-26,2025-03-26,0,Employer
+PAT-0987,37,Female,B+,171.5,54.3,18.5,115,74,61,36.5,90.5,156.1,Never,No,No,Coronary Artery Disease,Atorvastatin,Elective,Marina Medical Center,Chennai,2025-01-31,2025-02-01,1,Self-Pay
+PAT-0988,66,Male,B+,172.5,109.3,36.7,127,68,81,37,95.4,172.8,Never,No,No,Asthma,Albuterol Inhaler,Elective,Garden City Medical,Bengaluru,2025-07-17,2025-07-21,4,Employer
+PAT-0989,42,Female,O+,159.8,61.5,24.1,135,76,68,36.4,73.7,198.8,Current,No,No,Migraine,Sumatriptan,Elective,Western Heights Hospital,Pune,2025-01-22,2025-01-28,6,Government
+PAT-0990,58,Male,B+,173.2,73.5,24.5,104,74,93,36.5,100.6,183.3,Never,No,No,Arthritis,Naproxen,Urgent,Heritage Care Center,Kolkata,2025-09-21,2025-09-24,3,Self-Pay
+PAT-0991,41,Male,O-,167.8,80,28.4,118,78,63,37,99,178.8,Never,No,No,Routine Checkup,Multivitamin,Outpatient,Marina Medical Center,Chennai,2025-02-13,2025-02-13,0,Private
+PAT-0992,51,Female,AB+,159.1,78.7,31.1,130,71,87,37.5,99.8,221.3,Never,No,No,Asthma,Albuterol Inhaler,Urgent,Sahyadri Care Clinic,Pune,2025-06-01,2025-06-08,7,Private
+PAT-0993,21,Female,O+,151,59.5,26.1,107,74,86,36.4,99.4,180.9,Current,No,No,Coronary Artery Disease,Atorvastatin,Elective,Sunrise Clinic,Chennai,2025-12-19,2025-12-24,5,Employer
+PAT-0994,46,Female,A+,161.6,41.8,16,113,68,68,36.9,86.7,189.5,Current,No,No,Routine Checkup,Multivitamin,Outpatient,Riverfront Medical,Kolkata,2025-01-23,2025-01-23,0,Self-Pay
+PAT-0995,44,Female,A+,144,52.3,25.2,124,65,74,36.7,95.6,180.1,Never,No,No,Arthritis,Naproxen,Elective,Eastern General Hospital,Kolkata,2025-01-06,2025-01-10,4,Government
+PAT-0996,58,Female,O-,167.7,77.3,27.5,118,72,69,36.2,157.9,135.7,Never,Yes,No,Type 2 Diabetes,Metformin,Outpatient,Marina Medical Center,Chennai,2025-01-03,2025-01-03,0,Government
+PAT-0997,13,Male,O+,169.3,68.5,23.9,121,73,71,36.9,91.1,186.4,Never,No,No,Routine Checkup,Multivitamin,Elective,Northstar Clinic,Delhi,2025-05-08,2025-05-13,5,Self-Pay
+PAT-0998,39,Female,B+,151.8,44.4,19.3,108,75,80,36.5,93.2,168.8,Current,No,No,Routine Checkup,Multivitamin,Emergency,Western Heights Hospital,Pune,2025-09-10,2025-09-22,12,Employer
+PAT-0999,44,Male,O+,166.8,64.6,23.2,114,65,64,36.3,124,214.7,Never,No,No,Thyroid Disorder,Levothyroxine,Outpatient,Southview Hospital,Bengaluru,2025-12-27,2025-12-27,0,Employer
+PAT-1000,35,Female,B+,154.3,51.9,21.8,101,66,72,36.7,100,187.2,Never,No,No,Routine Checkup,Multivitamin,Urgent,Westside Medical Center,Mumbai,2025-01-10,2025-01-17,7,Private

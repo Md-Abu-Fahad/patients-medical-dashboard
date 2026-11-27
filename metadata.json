@@ -1,0 +1,6 @@
+{
+  "name": "Medical Data Analytics Dashboard",
+  "description": "Healthcare statistics and patient analytics dashboard built with Python, Turso SQLite, PySpark, Databricks, Streamlit, and Plotly.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

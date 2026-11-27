@@ -1,0 +1,51 @@
+# Dependencies
+node_modules/
+
+# Build & distribution outputs
+build/
+dist/
+coverage/
+.vite/
+
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Local SQLite database files
+*.db
+*.sqlite
+*.sqlite3
+
+# PySpark / Spark temporary files
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Environment variables & secrets (NEVER commit real credentials)
+.env
+.env.local
+.env.*
+!.env.example
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs & temporary files
+*.log
+*.tmp
+*.bak
